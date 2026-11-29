@@ -33,7 +33,7 @@ Fervo priced its initial public offering at $27 a share on 12 May 2026 and sold 
 
 Fervo's pilot well pair, Project Red in Nevada, is the only enhanced geothermal system with a public monthly production record. Its wellhead temperature read 347 °F at its 2024 plateau and 316 °F in July 2026. We track it every month against a forecast registered on 19 November 2026.
 
-[Open the Project Red tracker ](https://zemanium.com/fervo-project-red)
+[Read the Fervo Energy guide](https://zemanium.com/guides/fervo-energy) · [Open the Project Red tracker ](https://zemanium.com/fervo-project-red)
 
 03 / Record
 
