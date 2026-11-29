@@ -2891,6 +2891,8 @@ Paper 1 · preprint, version 1
 
 Figure 1 of the paper: the 21-well record, read at source on 20 November 2026. The well record is public: [superhot-well-record on GitHub](https://github.com/tonizemani2/superhot-well-record), data and text CC BY 4.0.
 
+Paper 1, web edition of 23 November 2026: every result, with the model stated in words. [Open the PDF ](https://zemanium.com/papers/zemani-2026-superhot-multi-break-casing-failure-v1-web.pdf)
+
 Paper 2 · preprint, version 1
 
 ## Designing casing for the quench.
@@ -2908,6 +2910,8 @@ At 450 °C, creep relaxes the compression a casing string builds on heat-up, so 
 
 Figure 1 of the paper: the load reversal that governs superhot casing. Cemented stress-free at 60 °C, heated to 450 °C, held 302 days, quenched ([MODEL]).
 
+Paper 2, web edition of 27 November 2026: every result, with the rules and the joint stated in words. [Open the PDF ](https://zemanium.com/papers/zemani-2026-superhot-casing-quench-rules-v1-web.pdf)
+
 The argument behind the papers
 
 ## Why this is the problem worth solving.
@@ -2916,7 +2920,7 @@ Our thesis, [Energy After Singularity](https://zemanium.com/energy-after-singula
 
 ## Read, check, reuse.
 
-Each paper ships as PDF, HTML and DOCX with a deposit of every registration, input, per-well output and score. The PDFs post to Zenodo and EarthArXiv with their DOIs; this page carries each DOI as it goes live. Until then, write to [toni@zemanium.com](mailto:toni@zemanium.com) for a copy.
+Both papers read above in their web editions. The full preprints add the equations, inputs and design values, with a deposit of every registration, input, per-well output and score; they post to Zenodo and EarthArXiv with their DOIs, and this page carries each DOI as it goes live. Reviewers who want the full preprint before then can write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 Text, figures and data CC BY 4.0; deposit code MIT. Corrections to the well record are welcome: a row is only as good as the document behind it. [All open models, records and drawings ](https://zemanium.com/open/)
 
