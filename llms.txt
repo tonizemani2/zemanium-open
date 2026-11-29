@@ -34,6 +34,7 @@ Text, figures and simulation records: CC BY 4.0. Code: MIT. Hardware drawings: p
 
 - [Closed-loop geothermal: how it works and what it costs](https://zemanium.com/guides/closed-loop-geothermal.md): How closed-loop geothermal systems work for power and for heat pumps: U-loop, coaxial and ground loops, Eavor's Geretsried results and NLR's cost figures.
 - [Enhanced geothermal systems (EGS): how they work](https://zemanium.com/guides/enhanced-geothermal-systems.md): How enhanced geothermal systems make power from hot dry rock, where the technology stands in 2026, and the four limits engineers are working on.
+- [Fervo Energy (FRVO): stock, IPO, Cape Station and wells](https://zemanium.com/guides/fervo-energy.md): Fervo Energy stock (Nasdaq: FRVO): IPO price and date, Cape Station first power and phases, 900 MW contracted, and the Project Red monthly well record.
 - [Geothermal vs nuclear, fusion and space solar compared](https://zemanium.com/guides/firm-clean-power-compared.md): Which clean energy source runs 24/7 and when: next-generation geothermal, small modular reactors, fusion and space-based solar, with sources.
 - [Geothermal companies 2026: developers, startups, stocks](https://zemanium.com/guides/geothermal-companies.md): The geothermal companies building power plants in 2026: next-generation developers such as Fervo, Sage, XGS, Eavor, Quaise and Mazama, and the listed producers.
 - [Cost of geothermal energy in 2026: $67 to $111 per MWh](https://zemanium.com/guides/geothermal-electricity-cost.md): New geothermal power costs $67 to $111 per MWh in 2026 and a well $4.8m to $9.4m. What sets the price, how LCOE works, and a free model for your own case.
@@ -45,6 +46,7 @@ Text, figures and simulation records: CC BY 4.0. Code: MIT. Hardware drawings: p
 - [Geothermal stocks 2026: listed producers and output](https://zemanium.com/guides/geothermal-stocks.md): Every listed geothermal power company, its ticker and capacity, Fervo (FRVO) and Ormat (ORA), and Nevada plant output from the state record.
 - [Geothermal wells: depth, cost and lifespan in 2026](https://zemanium.com/guides/geothermal-wells.md): How deep geothermal power wells go, what one costs to drill ($4.8m to $9.4m at Cape Station), and how fast they cool, from public drilling and well records.
 - [Is geothermal energy renewable? The field records](https://zemanium.com/guides/is-geothermal-energy-renewable.md): Yes: geothermal heat is renewable, and single reservoirs can cool. Nevada's well records show field by field how fast, with the data to check.
+- [Quaise Energy: stock, funding and millimetre-wave drilling](https://zemanium.com/guides/quaise-energy.md): Is Quaise Energy public? Quaise stock and funding ($280m to date), the Google 50 MW deal, Project Obsidian in Oregon and how millimetre-wave drilling works.
 - [Superhot rock geothermal: wells above 375 °C](https://zemanium.com/guides/superhot-rock-geothermal.md): What superhot rock geothermal is, what wells have reached above 375 °C, and what fails first at that temperature: casing, cement, electronics and logging tools.
 
 ## Site
