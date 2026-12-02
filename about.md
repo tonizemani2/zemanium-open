@@ -57,7 +57,7 @@ Toni Zemani founded Zemanium in 2026 and leads its engineering and research. He 
 
 - the conduction model that matches the Nevada regulator's record of Fervo's Project Red well pair to 0.51 °F on nine steady months, with forecasts registered and time-stamped on 19 November 2026 and published as [forecast-audit](https://github.com/tonizemani2/forecast-audit) (doi:10.5281/zenodo.24396505);
 - the replay of IDDP-1's production casing through the well's recorded history, which reproduces the 2014 video log in 88 of 128 sampled wells (SIMULATED);
-- Pandora, a casing joint for superhot wells at 450 to 500 °C;
+- Durandal, a casing joint for superhot wells at 450 to 500 °C;
 - the GEOPHIRES-based power-cost model and the [LCOE calculator](https://zemanium.com/lcoe-calculator).
 
 Code and records are on GitHub at [github.com/tonizemani2](https://github.com/tonizemani2).

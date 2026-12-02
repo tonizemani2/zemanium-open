@@ -87,7 +87,7 @@ The clearest single well-pair record is Fervo's Project Red, which went from 347
 
 The steel and cement. A well heats when it produces and cools when cold water is pumped in or the well is shut in, and each cycle stresses the casing and its couplings. A 2018 review of 20 high-temperature wells found that most well failures came from thermal stress during quenching or the start of production. Iceland's IDDP-2 had its production casing damaged between 2,307 and 2,380 m, presumably by repeated heating and cooling. Downhole electronics stop working near 210 to 225 °C.
 
-That is our field. We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history, and we are building Pandora, a casing joint for wells at 450 to 500 °C. The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) has the record and the sources.
+That is our field. We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history, and we are building Durandal, a casing joint for wells at 450 to 500 °C. The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) has the record and the sources.
 
 06 / Heat pumps
 

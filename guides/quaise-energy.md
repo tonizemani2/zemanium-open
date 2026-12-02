@@ -53,7 +53,7 @@ A gyrotron, the microwave source used to heat plasma in fusion research, sends a
 
 Superhot geothermal means rock above about 375 °C, where water passes its critical point and a well can deliver several times the power of a conventional geothermal well. A superhot well also has to keep its casing, cement and seals through years at temperature and through every cool-down. IDDP-1 in Iceland, the best-documented superhot well, parted its production casing when it was cooled, and our [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) lists what each superhot well measured and what failed.
 
-Zemanium works on that well. Our [papers](https://zemanium.com/papers/) replay IDDP-1's casing failure and state two design rules for casing that survives the quench, and [Pandora](https://zemanium.com/#pandora) is the casing joint built to meet them.
+Zemanium works on that well. Our [papers](https://zemanium.com/papers/) replay IDDP-1's casing failure and state two design rules for casing that survives the quench, and [Durandal](https://zemanium.com/#durandal) is the casing joint built to meet them.
 
 05 / Questions
 

@@ -57,7 +57,7 @@ Data center owners and utilities. Meta has agreements for 150 MW each with Sage 
 
 ## Where Zemanium fits.
 
-Zemanium is a geothermal invention lab working on the well itself: casing and cement that survive the heating and cooling cycles of superhot wells, and Pandora, a casing joint for wells at 450 to 500 °C. We also publish open records for the whole field: a monthly [Project Red tracker](https://zemanium.com/fervo-project-red) scored against the Nevada regulator, Nevada plant and field data, and an [LCOE calculator](https://zemanium.com/lcoe-calculator). Developers, operators and investors who want an independent review of a well or reservoir forecast can write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Zemanium is a geothermal invention lab working on the well itself: casing and cement that survive the heating and cooling cycles of superhot wells, and Durandal, a casing joint for wells at 450 to 500 °C. We also publish open records for the whole field: a monthly [Project Red tracker](https://zemanium.com/fervo-project-red) scored against the Nevada regulator, Nevada plant and field data, and an [LCOE calculator](https://zemanium.com/lcoe-calculator). Developers, operators and investors who want an independent review of a well or reservoir forecast can write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 06 / Questions
 
