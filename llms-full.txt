@@ -57,7 +57,7 @@ Toni Zemani founded Zemanium in 2026 and leads its engineering and research. He 
 
 - the conduction model that matches the Nevada regulator's record of Fervo's Project Red well pair to 0.51 °F on nine steady months, with forecasts registered and time-stamped on 19 November 2026 and published as [forecast-audit](https://github.com/tonizemani2/forecast-audit) (doi:10.5281/zenodo.24396505);
 - the replay of IDDP-1's production casing through the well's recorded history, which reproduces the 2014 video log in 88 of 128 sampled wells (SIMULATED);
-- Pandora, a casing joint for superhot wells at 450 to 500 °C;
+- Durandal, a casing joint for superhot wells at 450 to 500 °C;
 - the GEOPHIRES-based power-cost model and the [LCOE calculator](https://zemanium.com/lcoe-calculator).
 
 Code and records are on GitHub at [github.com/tonizemani2](https://github.com/tonizemani2).
@@ -183,7 +183,7 @@ With AI at full strength, every energy technology whose physics is not forbidden
 
 Progress after AGI runs on four clocks, and only the first is digital.
 
-1. Clock 1 is digital design and simulation (Φ = ∞). It is compressed 5× to 20×, so years become weeks, and it already runs in casing design (Pandora, our superhot casing string), supercritical chemistry (`U6`) and AI plasma control.
+1. Clock 1 is digital design and simulation (Φ = ∞). It is compressed 5× to 20×, so years become weeks, and it already runs in casing design (Durandal, our superhot casing string), supercritical chemistry (`U6`) and AI plasma control.
 2. Clock 2 is bench hardware and robotic factories (Φ ~ 10³-10⁵). It is compressed 2× to 4× for builders who run their own test rigs instead of waiting six months on a contract lab.
 3. Clock 3 is physical ageing (treal), compressed 1× to 1.5×. Examples are 24 months of reservoir drawdown, 14.1 MeV neutron damage to a fusion wall and ten years of battery calendar ageing.
 4. Clock 4 is liability, project finance and supply chains. It runs at 1× normally and 3× under a national-security emergency, and it covers $15M well-loss liability, the 24 months of operating history lenders want before debt, and the manufacture of 3,000-HP deep rigs and high-voltage transformers.
@@ -360,7 +360,7 @@ Nine links separate today's wells from step 4. Each one is a problem in metallur
 | Link | What must be true | Call and date | Evidence |
 |---|---|---|---|
 | `U1` Factory drilling, 5-6 km crystalline | Repeatable fast wells | **YES**, 2026-2028 | Already happening: Sawtooth 7, 5.93 km MD in 21 days, July 2026. |
-| `U3` Superhot wellbore, ≥ 400 °C | Survive the thermal stress of a fully restrained string through quench cycling | **YES**, 2027-2029 | IDDP-1 parted on quench. Pandora, our casing joint and string, is engineered in simulation: 0/32 partings against 88/128 on the IDDP-1 replay (`SIMULATED`). |
+| `U3` Superhot wellbore, ≥ 400 °C | Survive the thermal stress of a fully restrained string through quench cycling | **YES**, 2027-2029 | IDDP-1 parted on quench. Durandal, our casing joint and string, is engineered in simulation: 0/32 partings against 88/128 on the IDDP-1 replay (`SIMULATED`). |
 | `U4` Zonal isolation and thermal flow control, 200 to 450 °C | A zero-elastomer packer holding ΔP ≥ 35 MPa and an active choke that stops q ∝ w³ thief zones | **YES**, 2027-2029 | Oilfield inflow-control devices already run at 200-280 °C. The device serves 200-250 °C wells first and scales to 450 °C. |
 | `U6` Supercritical chemistry and silica | Carry 17-23 t/day of dissolved silica through the plant and back underground | **YES**, 2027-2029 | Dosing cost of +$0.07/MWh. |
 | `U7`+`U8` Sweep longevity and the cost of capital | Prove ≤ 10% drawdown over 25 years and compress debt spreads 200-350 bp | **YES**, 2027-2029 | Already live as our `Project Red F1–F6` record: monthly scoring of Project Red (NDOM) and Cape Station GeoBlocks 1-3 (EIA-923). |
@@ -453,7 +453,7 @@ Firm cost of energy is in $/MWh for 2030 / 2035 / 2045.
 | Fusion B: pulsed FRC (Helion) | n/a / $65 / $35 (post-2034) | Φ ~ 10³. 1-2 yr (NRC Part 30, proposed Feb 2026) | Polaris ran D-T at 13 keV (fusion-to-bremsstrahlung power 0.05 for D-³He); 2.06 at 60 keV (1% C); D-D breeding is not aneutronic; 9.5 × 10⁸ pulses per 30 yr. 0.4 km²/GW | Warehouse point loads after 2035, if bremsstrahlung and > 90% energy recovery clear |
 | Orbital compute (Starmind AI1) | Equivalent $90 / $42 / $22 power; +$216/MWh chip overhead at $30k/kW | Φ ~ 10⁴. 1-2 yr (FCC DA 26-1273: 1M satellites, first by 2033) | 175 kW average on a 160 m² radiator (85 °C at fin efficiency 0.8, zero HBM4 margin); real mass ~19-24 kg/kW; 35% eclipse in 30° LEO; optical link far below NVLink. 0 km² on Earth; vacuum LEO | Asynchronous and batch compute after 2033, once robotic fabs cut chip cost ~10×; growth past 500 TW |
 | Geothermal A: 200-240 °C EGS (Fervo 3.0 class) | $82 / $56 / $42 | Hardware Φ ~ 10⁴; reservoir T ≪ 1. 1-2 yr US federal West; 4-7 yr EU seismic | 12% net efficiency; a 0.137 km³ box sustains 2.3 MWₑ for 30 yr without wider sweep or make-up wells; thief zones (flow scales with aperture cubed). 3.5 km² pad; 137 km³ granite/GW | US West clean firm PPAs in 2026-2031, the commercial bridge that funds superhot |
-| Geothermal B: deep 400-450 °C superhot (`U2` + `U3` to `U6`) | $60 / $34 / $24-$41 | Hardware Φ ~ 10⁴; reservoir T ≪ 1. 2-4 yr (aseismic balanced circulation) | Solved by Pandora (`U3`), thermal chokes (`U4`, enabling `U5`), silica chemistry (`U6`), and 8-12 km monobore (`U2`). 1.1-3 km² pad; 22 km³ granite/GW | The leading clean firm source on Earth: high-latitude winter grids, cold-craton metros, 100-450 °C industrial heat, sovereign bunkers |
+| Geothermal B: deep 400-450 °C superhot (`U2` + `U3` to `U6`) | $60 / $34 / $24-$41 | Hardware Φ ~ 10⁴; reservoir T ≪ 1. 2-4 yr (aseismic balanced circulation) | Solved by Durandal (`U3`), thermal chokes (`U4`, enabling `U5`), silica chemistry (`U6`), and 8-12 km monobore (`U2`). 1.1-3 km² pad; 22 km³ granite/GW | The leading clean firm source on Earth: high-latitude winter grids, cold-craton metros, 100-450 °C industrial heat, sovereign bunkers |
 
 ## Appendix B: Every call and its date
 
@@ -491,7 +491,7 @@ Firm cost of energy is in $/MWh for 2030 / 2035 / 2045.
 
 ## What Zemanium builds.
 
-We are building three of the links in this thesis. [Pandora](https://zemanium.com/#pandora) is the casing joint and string for wells at 450 to 500 °C (`U3`). Downhole flow control (`U4`) is on the [research page](https://zemanium.com/room/). The reservoir scoring record (`U7`) is live as the [Project Red tracker](https://zemanium.com/fervo-project-red), where a registered forecast is scored against the Nevada regulator every month.
+We are building three of the links in this thesis. [Durandal](https://zemanium.com/#durandal) is the casing joint and string for wells at 450 to 500 °C (`U3`). Downhole flow control (`U4`) is on the [research page](https://zemanium.com/room/). The reservoir scoring record (`U7`) is live as the [Project Red tracker](https://zemanium.com/fervo-project-red), where a registered forecast is scored against the Nevada regulator every month.
 
 The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) covers what wells above 375 °C have measured so far, and the [papers](https://zemanium.com/papers/) cover the casing record and the design rules for the quench.
 
@@ -1205,7 +1205,7 @@ Data center owners and utilities. Meta has agreements for 150 MW each with Sage 
 
 ## Where Zemanium fits.
 
-Zemanium is a geothermal invention lab working on the well itself: casing and cement that survive the heating and cooling cycles of superhot wells, and Pandora, a casing joint for wells at 450 to 500 °C. We also publish open records for the whole field: a monthly [Project Red tracker](https://zemanium.com/fervo-project-red) scored against the Nevada regulator, Nevada plant and field data, and an [LCOE calculator](https://zemanium.com/lcoe-calculator). Developers, operators and investors who want an independent review of a well or reservoir forecast can write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Zemanium is a geothermal invention lab working on the well itself: casing and cement that survive the heating and cooling cycles of superhot wells, and Durandal, a casing joint for wells at 450 to 500 °C. We also publish open records for the whole field: a monthly [Project Red tracker](https://zemanium.com/fervo-project-red) scored against the Nevada regulator, Nevada plant and field data, and an [LCOE calculator](https://zemanium.com/lcoe-calculator). Developers, operators and investors who want an independent review of a well or reservoir forecast can write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 06 / Questions
 
@@ -2395,7 +2395,7 @@ The clearest single well-pair record is Fervo's Project Red, which went from 347
 
 The steel and cement. A well heats when it produces and cools when cold water is pumped in or the well is shut in, and each cycle stresses the casing and its couplings. A 2018 review of 20 high-temperature wells found that most well failures came from thermal stress during quenching or the start of production. Iceland's IDDP-2 had its production casing damaged between 2,307 and 2,380 m, presumably by repeated heating and cooling. Downhole electronics stop working near 210 to 225 °C.
 
-That is our field. We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history, and we are building Pandora, a casing joint for wells at 450 to 500 °C. The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) has the record and the sources.
+That is our field. We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history, and we are building Durandal, a casing joint for wells at 450 to 500 °C. The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) has the record and the sources.
 
 06 / Heat pumps
 
@@ -2625,7 +2625,7 @@ A gyrotron, the microwave source used to heat plasma in fusion research, sends a
 
 Superhot geothermal means rock above about 375 °C, where water passes its critical point and a well can deliver several times the power of a conventional geothermal well. A superhot well also has to keep its casing, cement and seals through years at temperature and through every cool-down. IDDP-1 in Iceland, the best-documented superhot well, parted its production casing when it was cooled, and our [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) lists what each superhot well measured and what failed.
 
-Zemanium works on that well. Our [papers](https://zemanium.com/papers/) replay IDDP-1's casing failure and state two design rules for casing that survives the quench, and [Pandora](https://zemanium.com/#pandora) is the casing joint built to meet them.
+Zemanium works on that well. Our [papers](https://zemanium.com/papers/) replay IDDP-1's casing failure and state two design rules for casing that survives the quench, and [Durandal](https://zemanium.com/#durandal) is the casing joint built to meet them.
 
 05 / Questions
 
@@ -2747,7 +2747,7 @@ Our work is on the well itself: how casing and cement behave through heating and
 
 We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history: two discharges, then the kill of July 2012. The video log of 2014 found three couplings pulled apart at 300, 356 and 505 m. In 88 of 128 sampled wells our model reproduces that log (SIMULATED, registered and time-stamped before the run). The string parts first at 292 m, just below the point at 290 m where the outer anchor casing changes size, with gaps inside the logged 250 to 400 mm. Two wellhead readings the model was never fitted to land inside their measured bands. The model is calibrated to one well, and the next run is aimed at the second and third partings.
 
-That replay is the test bench for Pandora, our casing joint for wells at 450 to 500 °C. Pandora is built to carry a string through the same history without parting. Its first metal, a subscale joint, is next.
+That replay is the test bench for Durandal, our casing joint for wells at 450 to 500 °C. Durandal is built to carry a string through the same history without parting. Its first metal, a subscale joint, is next.
 
 If you operate, design or finance hot wells and want to compare notes, write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
@@ -3109,7 +3109,7 @@ At 450 °C, creep relaxes the compression a casing string builds on heat-up, so 
 
 - Travel rule: each connection takes the full quench contraction of its pipe from the creep-relaxed hot state.
 - Capacity rule: the connection stays elastic at the largest force the pipe body can deliver, so when travel runs out the body yields, not the connection.
-- [Pandora](https://zemanium.com/#pandora), a stroke joint meeting both rules, parted no joint in 16 registered replays of IDDP-1; connections that fall well short of the capacity rule part in nearly every replayed well (SIMULATED).
+- [Durandal](https://zemanium.com/#durandal), a stroke joint meeting both rules, parted no joint in 16 registered replays of IDDP-1; connections that fall well short of the capacity rule part in nearly every replayed well (SIMULATED).
 - Sixteen bench measurements are registered with expected values, acceptance bands and falsifiers, time-stamped before any part exists.
 
 ![Stress in a restrained L80 pipe body: compression on heat-up to 450 °C relaxes by creep over the hot hold, then the quench loads the string in tension](https://zemanium.com/assets/papers/quench-load-reversal.svg)

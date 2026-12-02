@@ -71,7 +71,7 @@ Our work is on the well itself: how casing and cement behave through heating and
 
 We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history: two discharges, then the kill of July 2012. The video log of 2014 found three couplings pulled apart at 300, 356 and 505 m. In 88 of 128 sampled wells our model reproduces that log (SIMULATED, registered and time-stamped before the run). The string parts first at 292 m, just below the point at 290 m where the outer anchor casing changes size, with gaps inside the logged 250 to 400 mm. Two wellhead readings the model was never fitted to land inside their measured bands. The model is calibrated to one well, and the next run is aimed at the second and third partings.
 
-That replay is the test bench for Pandora, our casing joint for wells at 450 to 500 °C. Pandora is built to carry a string through the same history without parting. Its first metal, a subscale joint, is next.
+That replay is the test bench for Durandal, our casing joint for wells at 450 to 500 °C. Durandal is built to carry a string through the same history without parting. Its first metal, a subscale joint, is next.
 
 If you operate, design or finance hot wells and want to compare notes, write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
