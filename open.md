@@ -41,9 +41,7 @@ Each file holds the inputs, assumptions, results and source hashes of one simula
 
 These are development drawings of engineering geometry. Release for hot service is decided by physical test campaigns at the matching duty.
 
-- [SL-D01-A release demonstrator, dimensioned build sheet](https://zemanium.com/assets/hardware/SL-D01-A-build-sheet.svg). Room temperature, 56 mm of gate travel.
 - [Release demonstrator, exploded view](https://zemanium.com/assets/hardware/shiftlatch-demo_exploded.svg), with [held](https://zemanium.com/assets/hardware/shiftlatch-demo_held.svg) and [released](https://zemanium.com/assets/hardware/shiftlatch-demo_released.svg) states.
-- [E7-SPC-B specimen kit, build sheet](https://zemanium.com/assets/hardware/E7-SPC-B-kit-build-sheet.svg).
 - [Sliding seal cassette, cutaway](https://zemanium.com/assets/hardware/thermoslip-cassette-cutaway.svg).
 - [Thermal test bench, general arrangement](https://zemanium.com/assets/hardware/heatmux-thermal_verification_general-arrangement-preview.png).
 
