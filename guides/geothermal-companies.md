@@ -1,91 +1,111 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · updated 4 December 2026
 
-# Geothermal companies in 2026: who is building what.
+# Geothermal energy companies in 2026: developers and stocks.
 
-Most geothermal power today comes from long-established operators such as Ormat in the United States, Pertamina Geothermal Energy in Indonesia and KenGen in Kenya. A newer group is adding enhanced, closed-loop and superhot geothermal: Fervo Energy's Cape Station in Utah sent its first power on 24 September 2026, Eavor's closed-loop plant in Germany has delivered power since December 2025, and Sage Geosystems, XGS Energy, Zanskar, Quaise Energy and Mazama Energy have plants under way.
+The largest geothermal energy companies operating power plants in 2026 are Pertamina Geothermal Energy (1,932 MW in Indonesia), Ormat Technologies (1,853 MW portfolio), Calpine at The Geysers (about 725 MW in California), KenGen (754 MW in Kenya) and Contact Energy in New Zealand. Alongside them, next-generation geothermal energy companies led by Fervo Energy (Nasdaq: FRVO, first power at Cape Station on 24 September 2026), Eavor Technologies, Sage Geosystems, XGS Energy, Zanskar, Quaise Energy and Mazama Energy are bringing enhanced, closed-loop and superhot geothermal projects onto the grid.
 
-Milestones are the companies' own statements or press reports of them, dated and linked below. Capacity figures for listed producers are company statements. Independent summary; not investment advice. Zemanium holds no position in any security.
+Milestones and capacities are company statements or press reports, dated and linked below. Funding rounds from Fundable are marked as listed by Fundable, read 4 December 2026. Independent summary; not investment advice. Zemanium holds no position in any security.
 
-01 / Developers
+01 / All 24 profiles
 
-## Which companies are building next-generation geothermal?
+## Every geothermal energy company profiled on Zemanium.
 
-| Company | Approach | Latest milestone | Basis |
+Each row links to our dedicated page with projects, funding rounds, measured Nevada field records where available, and primary sources.
+
+| Company | Category | Approach and latest milestone | Basis |
 |---|---|---|---|
-| [Fervo Energy](https://zemanium.com/guides/fervo-energy) (Nasdaq: FRVO) | enhanced geothermal with horizontal wells and hydraulic stimulation | Cape Station, Utah, first power 24 September 2026 from a first unit of about 33 MW, in a 500 MW multi-phase project; Project Red pilot in Nevada since 2023 | company statements; EnergyTech and Canary Media, 2026 [[1]](https://zemanium.com/guides/geothermal-companies#s1) [[2]](https://zemanium.com/guides/geothermal-companies#s2) [[3]](https://zemanium.com/guides/geothermal-companies#s3) |
-| Sage Geosystems | enhanced geothermal that stores water under pressure in fractures | 3 MW pilot near San Antonio, Texas, selling power since April 2026; next well at an Ormat plant in Nevada; 150 MW agreement with Meta | Canary Media, 19 August 2026 [[3]](https://zemanium.com/guides/geothermal-companies#s3) |
-| XGS Energy | solid-state geothermal system built on thermally conductive materials | 150 MW agreement with Meta in New Mexico; engineering services from Baker Hughes; ARPA-E SUPERHOT award of $3.0m, November 2026 | company statements; ARPA-E [[4]](https://zemanium.com/guides/geothermal-companies#s4) [[9]](https://zemanium.com/guides/geothermal-companies#s9) |
-| Zanskar | AI-guided exploration for hidden natural hydrothermal systems | $115m Series C, January 2026; 100 MW power purchase agreement with NV Energy for delivery by 2030; DOE field test selection, September 2026 | company statements; Renewable Energy Magazine [[5]](https://zemanium.com/guides/geothermal-companies#s5) [[6]](https://zemanium.com/guides/geothermal-companies#s6) [[2]](https://zemanium.com/guides/geothermal-companies#s2) |
-| Eavor Technologies | closed loop: sealed multilateral wells, no fracturing or water from the rock | Geretsried, Germany, first power to the grid December 2025; 12 laterals, 16 km of wellbore per pair | company statement [[7]](https://zemanium.com/guides/geothermal-companies#s7) |
-| [Quaise Energy](https://zemanium.com/guides/quaise-energy) | millimetre-wave drilling into superhot rock | Project Obsidian, Oregon, 50 MW, power targeted by 2030; up to $25m from DOE, September 2026; $180m Series B, August 2026 | company statements; EnergyTech [[2]](https://zemanium.com/guides/geothermal-companies#s2) [[8]](https://zemanium.com/guides/geothermal-companies#s8) |
-| Mazama Energy | superhot enhanced geothermal, drill bits cooled with carbon dioxide | well at 331 °C at Newberry, Oregon, in October 2025 and a later well above 700 °F; $135m raised, September 2026 | TechCrunch, 16 November 2026 [[10]](https://zemanium.com/guides/geothermal-companies#s10) |
+| [Fervo Energy](https://zemanium.com/guides/fervo-energy) (Nasdaq: FRVO) | Listed EGS developer | Horizontal EGS; Cape Station first power 24 Sep 2026 (~33 MW first unit, 500 MW planned); Project Red tracked monthly | company [[1]](https://zemanium.com/guides/geothermal-companies#s1); EnergyTech [[2]](https://zemanium.com/guides/geothermal-companies#s2) |
+| [Quaise Energy](https://zemanium.com/guides/quaise-energy) | Superhot developer | Millimetre-wave drilling; $180M Series B (Aug 2026); 50 MW Google PPA at Project Obsidian, Oregon (17 Nov 2026) | company [[8]](https://zemanium.com/guides/geothermal-companies#s8); EnergyTech [[2]](https://zemanium.com/guides/geothermal-companies#s2) |
+| [Sage Geosystems](https://zemanium.com/companies/sage-geosystems) | EGS and storage | Geopressured EGS; 3 MW Texas pilot selling power since Apr 2026; 150 MW agreement with Meta | Canary Media, 19 Aug 2026 [[3]](https://zemanium.com/guides/geothermal-companies#s3) |
+| [XGS Energy](https://zemanium.com/companies/xgs-energy) | Solid-state geothermal | Thermally conductive solid-state wells; 150 MW Meta project in New Mexico; $3.0M ARPA-E SUPERHOT award (Nov 2026) | company [[4]](https://zemanium.com/guides/geothermal-companies#s4); ARPA-E [[9]](https://zemanium.com/guides/geothermal-companies#s9) |
+| [Zanskar](https://zemanium.com/companies/zanskar) | Hydrothermal exploration | AI-guided exploration; $115M Series C (Jan 2026); 100 MW PPA with NV Energy by 2030 | company [[5]](https://zemanium.com/guides/geothermal-companies#s5); REM [[6]](https://zemanium.com/guides/geothermal-companies#s6) |
+| [Eavor Technologies](https://zemanium.com/companies/eavor) | Closed-loop developer | Sealed multilateral wells; Geretsried, Germany first electricity Dec 2025 (12 laterals, 16 km per pair) | company, 4 Dec 2025 [[7]](https://zemanium.com/guides/geothermal-companies#s7) |
+| [Mazama Energy](https://zemanium.com/companies/mazama-energy) | Superhot EGS developer | CO2-cooled drill bits; 331 °C well at Newberry (Oct 2025) and >700 °F well; $135M raised (Sep 2026) | TechCrunch, 16 Nov 2026 [[10]](https://zemanium.com/guides/geothermal-companies#s10) |
+| [Ormat Technologies](https://zemanium.com/companies/ormat) (NYSE: ORA) | Listed producer | 1,853 MW generating portfolio (1,358 MW geothermal and solar, Nov 2026); 150 MW Google/NV Energy portfolio PPA | company [[13]](https://zemanium.com/guides/geothermal-companies#s13) |
+| [Cyrq Energy](https://zemanium.com/companies/cyrq-energy) | Operating producer | Patua (48 MW geothermal + 10 MWac solar, NV) and Lightning Dock (14 MWe, NM); Nevada measured record | company; NDOM [[13]](https://zemanium.com/guides/geothermal-companies#s13) |
+| [Gradient Geothermal](https://zemanium.com/companies/gradient-geothermal) | Coproduced geothermal | Modular power from existing oil and gas wells; Colorado orphaned-well and East Texas Smackover projects | company; press [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [AltaRock Energy](https://zemanium.com/companies/altarock-energy) | EGS and superhot R&D | Newberry Volcano EGS demonstrations and DOE superhot rock well engineering in Oregon | PNNL; Stanford [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [GreenFire Energy](https://zemanium.com/companies/greenfire-energy) | Closed-loop retrofit | GreenLoop coaxial heat exchangers demonstrated at Coso and The Geysers; backed by Baker Hughes, Vallourec, H&P | company; Fundable [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Bedrock Energy](https://zemanium.com/companies/bedrock-energy) | Drilling and thermal | Automated drilling rigs for commercial geothermal heating and cooling; $12M Series A (Jan 2025) | Fundable, 4 Dec 2026 [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Dig Energy](https://zemanium.com/companies/dig-energy) | Drilling startup | Compact water-jet drilling for shallow geothermal boreholes; first commercial install Sep 2026; $5M seed | Business Wire; Fundable [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [TerraWave Energy](https://zemanium.com/companies/terrawave-energy) | Drilling startup | High-power laser drilling for deep geothermal; $22M seed (3 Dec 2026) with Ormat New Ventures | Fundable, 4 Dec 2026 [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Teverra](https://zemanium.com/companies/teverra) | Geomechanics and heat | Real-time drilling geomechanics software ($1.2M DOE SBIR, Jan 2025) and Rico, Colorado district heat | company [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Rodatherm Energy](https://zemanium.com/companies/rodatherm-energy) | Closed-loop developer | Waterless cased closed-loop geothermal; $38M Series A (Sep 2025) led by Evok Innovations | company [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Vulcan Energy](https://zemanium.com/companies/vulcan-energy) (ASX: VUL) | Listed geothermal-lithium | Upper Rhine Valley geothermal heat and direct lithium extraction in Germany; Project Lionheart | company [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Baseload Capital](https://zemanium.com/companies/baseload-capital) | Project investor | Geothermal development across US, Iceland, Japan and Taiwan; 10 MW Taiwan PPA with Google (Apr 2025) | company; Google [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Controlled Thermal Resources](https://zemanium.com/companies/controlled-thermal-resources) | Geothermal and lithium | Hell's Kitchen power and direct lithium extraction development at California's Salton Sea | company [[14]](https://zemanium.com/guides/geothermal-companies#s14) |
+| [Calpine (The Geysers)](https://zemanium.com/companies/calpine) | Operating producer | 13 dry-steam plants totaling about 725 MW in northern California, largest US geothermal complex | company; NLR 2025 [[11]](https://zemanium.com/guides/geothermal-companies#s11) |
+| [Pertamina Geothermal Energy](https://zemanium.com/companies/pertamina-geothermal-energy) (IDX: PGEO) | Listed producer | 1,932 MW installed in Indonesia including partner-operated plants (Q2 2025) | company [[13]](https://zemanium.com/guides/geothermal-companies#s13) |
+| [KenGen](https://zemanium.com/companies/kengen) (NSE: KEGN) | Listed producer | 754 MW of geothermal in Kenya's Rift Valley, mostly at Olkaria (year to June 2025) | company [[13]](https://zemanium.com/guides/geothermal-companies#s13) |
+| [Contact Energy](https://zemanium.com/companies/contact-energy) (NZX: CEN) | Listed producer | Taupo Volcanic Zone stations in New Zealand, including Te Huka 3 (51.4 MW, 2024) | company [[13]](https://zemanium.com/guides/geothermal-companies#s13) |
 
-The approaches differ in how they get heat out of the rock. Our guides explain [enhanced geothermal systems](https://zemanium.com/guides/enhanced-geothermal-systems) and [superhot rock geothermal](https://zemanium.com/guides/superhot-rock-geothermal), and the [wells guide](https://zemanium.com/guides/geothermal-wells) compares their drilling records.
+Browse the full directory at [/companies/](https://zemanium.com/companies/) or compare every drilling contractor and operator in [geothermal drilling companies in 2026](https://zemanium.com/guides/geothermal-drilling-companies). Our technical guides explain [enhanced geothermal systems](https://zemanium.com/guides/enhanced-geothermal-systems), [closed-loop geothermal](https://zemanium.com/guides/closed-loop-geothermal) and [superhot rock geothermal](https://zemanium.com/guides/superhot-rock-geothermal).
 
-02 / Listed
+02 / Listed stocks
 
-## Which geothermal companies are publicly traded?
+## Which geothermal energy companies are publicly traded?
 
 | Company | Ticker | Geothermal position |
 |---|---|---|
-| Ormat Technologies | NYSE: ORA | 1,853 MW generating portfolio, of which 1,358 MW geothermal and solar generation (4 November 2026) |
-| Fervo Energy | Nasdaq: FRVO | listed May 2026; Cape Station first power 24 September 2026 |
-| Pertamina Geothermal Energy | IDX: PGEO | 1,932 MW installed in Indonesia, including partner-operated plants (Q2 2025) |
+| [Ormat Technologies](https://zemanium.com/companies/ormat) | NYSE: ORA | 1,853 MW generating portfolio, of which 1,358 MW geothermal and solar generation (4 November 2026) |
+| [Fervo Energy](https://zemanium.com/guides/fervo-energy) | Nasdaq: FRVO | listed May 2026 at $27/share; Cape Station first power 24 September 2026 |
+| [Pertamina Geothermal Energy](https://zemanium.com/companies/pertamina-geothermal-energy) | IDX: PGEO | 1,932 MW installed in Indonesia, including partner-operated plants (Q2 2025) |
 | Barito Renewables (Star Energy Geothermal) | IDX: BREN | 935.55 MW at Salak, Darajat and Wayang Windu, Indonesia |
-| KenGen | NSE: KEGN | 754 MW of geothermal, mostly at Olkaria, Kenya (year to June 2025) |
+| [KenGen](https://zemanium.com/companies/kengen) | NSE: KEGN | 754 MW of geothermal, mostly at Olkaria, Kenya (year to June 2025) |
 | Mercury NZ | NZX: MCY | five geothermal stations, about 2,600 GWh in a mean year |
-| Contact Energy | NZX: CEN | geothermal stations near Taupō, including Te Huka 3 (51.4 MW, 2024) |
+| [Contact Energy](https://zemanium.com/companies/contact-energy) | NZX: CEN | geothermal stations near Taupo, including Te Huka 3 (51.4 MW, 2024) |
+| [Vulcan Energy](https://zemanium.com/companies/vulcan-energy) | ASX: VUL | Upper Rhine Valley geothermal heat and lithium brine development, Germany |
 | Polaris Renewable Energy | TSX: PIF | San Jacinto geothermal plant, 82 MW, Nicaragua |
 
-Company statements; sources and plant output records are in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks).
+Company statements; full plant output records and tickers are in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks).
 
-03 / Utilities and suppliers
+03 / Drilling and oilfield
 
-## Utilities, operators and oilfield suppliers.
+## Utilities, drilling contractors and oilfield suppliers.
 
-- Large utilities such as Enel and Berkshire Hathaway Energy own geothermal plants as a small part of wider fleets. In Nevada's regulator record Enel is the operator of record at Salt Wells and Stillwater.
-- Geysers Power Company, a subsidiary of Calpine, runs The Geysers in California, which NLR calls the most prolific geothermal field in the United States.
-- Oilfield service companies sell into geothermal wells: Baker Hughes is providing engineering for XGS Energy's New Mexico project, and SLB interpreted Utah FORGE's production logs for the Department of Energy.
+- Large utilities such as Enel and Berkshire Hathaway Energy run geothermal fleets alongside wider generation portfolios. In Nevada's regulator record Enel is operator of record at Salt Wells and Stillwater.
+- Drilling contractors supply the heavy land rigs behind modern EGS and closed-loop projects: Helmerich & Payne (which acquired KCA Deutag in January 2025), Nabors Industries, Iceland Drilling and Marriott Drilling. See the 21-company ranking in [geothermal drilling companies in 2026](https://zemanium.com/guides/geothermal-drilling-companies).
+- Oilfield service companies supply downhole tools and engineering: Baker Hughes for XGS Energy in New Mexico, SLB production logging for Utah FORGE, and Halliburton RangeStar well-spacing services.
 
 04 / Buyers
 
-## Who is buying next-generation geothermal power?
+## Who is buying geothermal power in 2026?
 
-Data center owners and utilities. Meta has agreements for 150 MW each with Sage Geosystems and XGS Energy. Fervo built its Project Red pilot in partnership with Google, according to Canary Media. NV Energy signed a 20-year agreement with Zanskar for 100 MW by 2030. Public geothermal power contracts signed between November 2019 and June 2025 priced at $67.50 to $99 per megawatt-hour, according to the National Laboratory of the Rockies.
+Data center operators and utilities drive new contracts. Meta has 150 MW agreements with both Sage Geosystems and XGS Energy. Google contracted 3.5 MW at Project Red and 115 MW at Corsac Station with Fervo Energy, up to 150 MW with Ormat through NV Energy, 10 MW with Baseload Capital in Taiwan, and 50 MW at Quaise Energy's Project Obsidian in Oregon. NV Energy also signed a 20-year 100 MW PPA with Zanskar. Public geothermal power contracts signed between November 2019 and June 2025 priced at $67.50 to $99 per megawatt-hour, according to the National Laboratory of the Rockies [[12]](https://zemanium.com/guides/geothermal-companies#s12). See every signed contract in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers), and our 20-company watchlist in [geothermal startups to watch in 2027](https://zemanium.com/guides/geothermal-startups).
 
 05 / Zemanium
 
 ## Where Zemanium fits.
 
-Zemanium is a geothermal invention lab working on the well itself: casing and cement that survive the heating and cooling cycles of superhot wells, and Durandal, a casing joint for wells at 450 to 500 °C. We also publish open records for the whole field: a monthly [Project Red tracker](https://zemanium.com/fervo-project-red) scored against the Nevada regulator, Nevada plant and field data, and an [LCOE calculator](https://zemanium.com/lcoe-calculator). Developers, operators and investors who want an independent review of a well or reservoir forecast can write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Zemanium is a geothermal invention lab working on the well itself: Durandal, a casing joint for 450 to 500 °C wells (German patent application filed 21 November 2026; bench programme quoted by MPA Stuttgart and FAU Erlangen), and ten-day [geothermal well integrity and casing reviews](https://zemanium.com/services/well-integrity) for developers, lenders' engineers and insurers. We also publish open records for the whole sector: the monthly [Project Red tracker](https://zemanium.com/fervo-project-red), the [2026 geothermal funding ledger](https://zemanium.com/guides/geothermal-funding-2026), and a free [LCOE calculator](https://zemanium.com/lcoe-calculator). Write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 06 / Questions
 
-## Common questions.
+## Questions investors and buyers ask about geothermal energy companies.
 
-### What are the biggest geothermal companies?
+### Which companies generate the most geothermal electricity today?
 
-By installed capacity, Pertamina Geothermal Energy reports 1,932 MW in Indonesia including partner-operated plants, and Ormat Technologies a 1,853 MW portfolio that includes solar and storage. KenGen runs 754 MW of geothermal in Kenya.
+Pertamina Geothermal Energy (IDX: PGEO) leads listed geothermal capacity at 1,932 MW across Indonesia (727 MW own-operated, 1,205 MW with partners), followed by Ormat Technologies (NYSE: ORA, 1,853 MW total portfolio including solar and storage), Barito Renewables (935.55 MW), KenGen (754 MW in Kenya) and Calpine (~725 MW at The Geysers). Compare every public producer in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks).
 
-### What companies are doing enhanced geothermal?
+### Which US geothermal company is the first next-generation pure-play public stock?
 
-Fervo Energy, which reached first power at Cape Station in Utah on 24 September 2026, Sage Geosystems, with a 3 MW pilot in Texas, and Mazama Energy, drilling superhot wells in Oregon. The Department of Energy selected Fervo, Zanskar, AlterG Resources, Quaise Energy and the University of Utah for field-scale enhanced geothermal tests in September 2026.
+Fervo Energy listed on Nasdaq under ticker FRVO in May 2026 (pricing 70M base shares at $27) and achieved first commercial power from GeoBlock 1 (33 MW) at Cape Station, Utah, in September 2026. Track Fervo's measured Nevada reservoir data against our registered forecast on the [Project Red tracker](https://zemanium.com/fervo-project-red).
 
-### Is Fervo Energy a public company?
+### Which private geothermal developers have signed the largest power contracts?
 
-Yes. Fervo Energy trades on Nasdaq under the ticker FRVO after pricing its initial public offering at $27 a share on 12 May 2026.
+Sage Geosystems and XGS Energy each hold 150 MW agreements with Meta, Zanskar signed a 100 MW 20-year PPA with NV Energy in May 2026, and Quaise Energy signed a 50 MW Google PPA in November 2026. See all eight signed hyperscale contracts totaling up to 641.5 MW in our [geothermal data centers guide](https://zemanium.com/guides/geothermal-data-centers).
 
-### What is closed-loop geothermal?
+### How do closed-loop geothermal companies differ from EGS developers?
 
-A system that circulates fluid through sealed wells in hot rock and takes heat by conduction, with no fracturing and no water drawn from the rock. Eavor's plant at Geretsried, Germany, connects 12 lateral wells into six pairs and has sent power to the grid since December 2025, by the company's account. Our [closed-loop geothermal guide](https://zemanium.com/guides/closed-loop-geothermal) has its results and costs.
+Closed-loop companies such as Eavor (Geretsried first grid power December 2025), GreenFire Energy and Rodatherm circulate fluid inside sealed wellbores without fracturing rock, whereas EGS companies like Fervo, Sage and Mazama fracture hot rock to create permeable flow paths. Compare the heat-transfer and cost trade-offs in our [closed-loop geothermal guide](https://zemanium.com/guides/closed-loop-geothermal).
 
-### Which geothermal startups have raised the most money?
+### Which companies are co-producing lithium alongside geothermal electricity?
 
-Among the developers on this page, Quaise Energy closed a $180m Series B in August 2026, Mazama Energy raised $135m in September 2026, and Zanskar raised a $115m Series C in January 2026, bringing its equity to $180m. Fervo Energy raised public equity in its May 2026 listing.
+Vulcan Energy (ASX: VUL) is building Project Lionheart in Germany's Upper Rhine Valley backed by EUR 250M from the European Investment Bank, while Controlled Thermal Resources develops Hell's Kitchen at California's Salton Sea with GM and Stellantis offtake agreements. Read both full dossiers on our [geothermal companies hub](https://zemanium.com/companies/).
 
-### Which geothermal companies are in the USA?
+### What does Zemanium build inside the geothermal industry?
 
-Fervo Energy in Utah and Nevada, Sage Geosystems in Texas, XGS Energy in New Mexico, Zanskar with a power agreement with NV Energy, and Quaise Energy and Mazama Energy in Oregon, among the developers. Ormat Technologies and Calpine, operator of The Geysers in California, run the largest existing US fleets.
+Zemanium is a geothermal invention lab building Durandal, a stress-relieving casing joint for 450 to 500 °C wells (German patent application filed 21 November 2026; bench testing quoted by MPA Stuttgart), alongside open reservoir models and a ten-day [geothermal well integrity review](https://zemanium.com/services/well-integrity) for operators, lenders and insurers.
 
 07 / Sources
 
@@ -98,14 +118,17 @@ Fervo Energy in Utah and Nevada, Sage Geosystems in Texas, XGS Energy in New Mex
 5. Zanskar, [$115M Series C](https://www.globenewswire.com/news-release/2026/01/21/3222733/0/en/zanskar-raises-115m-series-c-following-record-setting-year-of-geothermal-discoveries.html), 21 January 2026. Company statement.
 6. Renewable Energy Magazine, [Zanskar inks 100 MW PPA with NV Energy](https://www.renewableenergymagazine.com/geothermal/zanskar-inks-100-mw-ppa-to-provide-20260520), 20 May 2026.
 7. Eavor Technologies, [first electricity production at Geretsried](https://eavor.com/press-releases/eavor-technologies-achieves-first-electricity-production-at-geretsried-site/), 4 December 2025. Company statement.
-8. Quaise Energy, [Looking back on 2025](https://www.quaise.com/news/looking-back-on-2025) and Project Obsidian release, 22 September 2026. Company statements.
+8. Quaise Energy, [50 MW Google PPA](https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google) (17 November 2026) and [$180M Series B](https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries) (27 August 2026). Company statements.
 9. ARPA-E, [SUPERHOT project descriptions](https://arpa-e.energy.gov/sites/default/files/2026-11/SUPERHOT_Project_Descriptions_v2.pdf), November 2026.
-10. TechCrunch, [Mazama Energy has a solution for geothermal's biggest drilling problem](https://techcrunch.com/2026/11/16/mazama-energy-has-a-solution-for-geothermals-biggest-drilling-problem), 16 November 2026.
-11. Akindipe and Witter, [2025 Geothermal Drilling Cost Curves Update](https://docs.nlr.gov/docs/fy25osti/92793.pdf), NREL/CP-5700-92793, July 2025 (Geysers Power Company).
-12. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026 (power purchase agreements).
-13. Listed producers: company reports listed in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks), read 24 November 2026; Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026.
+10. TechCrunch, [Mazama Energy has a solution for geothermal's biggest drilling problem](https://techcrunch.com/2026/11/16/mazama-energy-has-a-solution-for-geothermals-biggest-drilling-problem), 16 November 2026 (Newberry CO2-cooled rotary drilling).
+11. Akindipe and Witter, [2025 Geothermal Drilling Cost Curves Update](https://docs.nlr.gov/docs/fy25osti/92793.pdf), NREL/CP-5700-92793, July 2025.
+12. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026.
+13. Listed producers and measured field records: company reports in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks) and Nevada Division of Minerals [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026.
+14. Individual company milestones and Fundable early-stage funding records (read 4 December 2026): sourced on each linked page in [/companies/](https://zemanium.com/companies/).
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal companies in 2026: who is building what", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Sources verified: Company filings, EIA Table 3.20, NDOM Nevada workbooks and Fundable records verified on 4 December 2026.
+
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal energy companies in 2026: developers and stocks", Zemanium, updated 4 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 
 ---
 Source: https://zemanium.com/guides/geothermal-companies

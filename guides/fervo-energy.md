@@ -19,9 +19,26 @@ Company figures are company statements. Project Red figures are measured and ope
 | Business | enhanced geothermal developer: horizontal wells drilled from shared pads, with hydraulic stimulation | company [[2]](https://zemanium.com/guides/fervo-energy#s2) |
 | Contracted offtake at Cape Station | about 900 MW | company, 24 Sep 2026 [[2]](https://zemanium.com/guides/fervo-energy#s2) |
 
-Fervo is one of two US-listed companies that run mainly on geothermal power; the other is Ormat Technologies (NYSE: ORA). Our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks) lists every listed geothermal producer with its capacity.
+Fervo is one of two US-listed companies that run mainly on geothermal power; the other is Ormat Technologies (NYSE: ORA). Our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks) lists every listed geothermal producer with its capacity, and our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers) tracks Fervo's Google contracts.
 
-02 / Cape Station
+02 / What the wells say
+
+## Fervo stock: what the wells say.
+
+Any equity valuation of Fervo Energy (FRVO) rests on how long stimulated wells hold temperature and flow. Project Red at Blue Mountain, Nevada, is the only enhanced geothermal well pair with a public monthly production history, filed with the Nevada Division of Minerals [[3]](https://zemanium.com/guides/fervo-energy#s3). Measured operator-reported wellhead temperature held a 343 to 347 °F plateau through most of 2024 and 2025, declined each month from December 2025 (342 °F) to May 2026 (332 °F) after reinjection shifted from about 170 °F to 75 to 92 °F in April 2026, and read 316 °F in July 2026. Over 18 steady months, 72.7% of injected water volume (65.9% by mass) returned to the producer, leaving 192.9 million gallons net retained since December 2023.
+
+Our conduction model fits nine steady months of Project Red data to 0.51 °F root-mean-square error and implies 32% to 63% of stated fracture area exchanges heat across accepted runs ([MODEL] on measured regulator data). On 19 November 2026 we hashed and time-stamped monthly temperature forecasts to December 2027 before those months were published [[4]](https://zemanium.com/guides/fervo-energy#s4):
+
+| Forecast month | Registered median | Model band ([MODEL]) | Scoring basis |
+|---|---|---|---|
+| Aug 2026 | 328.1 °F | 324.2 to 332.6 °F | Scored against Nevada Division of Minerals workbook |
+| Dec 2026 | 318.1 °F | 312.0 to 324.6 °F | Scored on the 7th after regulator release |
+| Jul 2027 | 298.0 °F | 286.9 to 310.6 °F | Cold-reinjection branch, registered 19 Nov 2026 |
+| Dec 2027 | 284.6 °F | 265.8 to 300.0 °F | Cold-reinjection branch, registered 19 Nov 2026 |
+
+Every month is scored publicly on the 7th after the regulator publishes a new workbook. Follow the live chart, water balance and audit table on the [Fervo Project Red tracker](https://zemanium.com/fervo-project-red).
+
+03 / Cape Station
 
 ## Cape Station: Fervo's first commercial plant.
 
@@ -33,9 +50,9 @@ Cape Station sits in Beaver County, Utah. Its first phase is about 100 MW in thr
 | Phase I, GeoBlocks 2 and 3 | 2 × 33 MW | commissioning; commercial operation expected by 1 Jan 2027 |
 | Phase II | 400 MW | under construction; commercial operation expected in 2028 |
 
-What each foot of a Cape Station well cost, and how deep the wells go, is in our [geothermal wells guide](https://zemanium.com/guides/geothermal-wells).
+What each foot of a Cape Station well cost, and how deep the wells go, is in our [geothermal wells guide](https://zemanium.com/guides/geothermal-wells), and the full project timeline sits on our [Cape Station project page](https://zemanium.com/projects/cape-station) beside neighbouring [Utah FORGE](https://zemanium.com/projects/utah-forge).
 
-03 / Project Red
+04 / Project Red
 
 ## Project Red: the only public monthly record of an enhanced geothermal well pair.
 
@@ -45,7 +62,7 @@ The wellhead temperature read 347 °F at its 2024 plateau and 316 °F in July 20
 
 [Open the Project Red tracker ](https://zemanium.com/fervo-project-red)
 
-04 / Record
+05 / Record
 
 ## What the public record lets anyone check.
 
@@ -54,35 +71,39 @@ The wellhead temperature read 347 °F at its 2024 plateau and 316 °F in July 20
 - **Contracts.** About 900 MW of offtake is contracted at Cape Station by the company's account. Public geothermal power contracts signed from November 2019 to June 2025 priced at $67.50 to $99 per megawatt-hour, according to the National Laboratory of the Rockies [[5]](https://zemanium.com/guides/fervo-energy#s5); our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost) explains the range.
 - **Well cost.** The [wells guide](https://zemanium.com/guides/geothermal-wells) has the drilling record for Project Red and Cape Station.
 
-05 / Questions
+08 / Questions
 
-## Common questions.
+## Questions investors and engineers ask about Fervo Energy (FRVO).
 
-### Is Fervo Energy publicly traded?
+### What is Fervo Energy's stock ticker and when did it go public?
 
-Yes. Fervo Energy trades on Nasdaq under the ticker FRVO. It priced its initial public offering at $27 a share on 12 May 2026 and began trading on 13 May 2026.
+Fervo Energy trades on Nasdaq under ticker FRVO following its upsized initial public offering priced on 12 May 2026 at $27.00 per share (70M base shares, plus 10.5M overallotment shares for roughly $2.2B gross proceeds). Compare FRVO against Ormat (ORA) and global listed operators in our [geothermal stocks guide](https://zemanium.com/guides/geothermal-stocks).
 
-### What was Fervo's IPO price?
+### What do the Nevada regulator records show for Fervo's Project Red wells?
 
-Fervo priced its upsized initial public offering at $27 a share on 12 May 2026 and sold 70 million shares.
+Monthly Nevada Division of Minerals filings show Project Red's production wellhead held a 347 °F plateau through 2024 before stepping down to 332 °F in May 2026 and 316 °F in July 2026, with 65.9% cumulative mass return (measured). View the full monthly table and live scoring chart on our [Fervo Project Red tracker](https://zemanium.com/fervo-project-red).
 
-### What is Cape Station?
+### What is Zemanium's registered temperature forecast for Project Red?
 
-Cape Station is Fervo's flagship enhanced geothermal development in Beaver County, Utah. Its first 33 MW unit reached first power on 24 September 2026, the first phase totals about 100 MW, and a further 400 MW is under construction for 2028, by the company's account.
+Time-stamped on 19 November 2026 with two RFC 3161 authorities ([MODEL]), our conduction model fits nine steady months to 0.51 °F and projects 318.1 °F (band 312.0 to 324.6 °F) in December 2026, 298.0 °F in July 2027 and 284.6 °F in December 2027 under steady injection. Every month is scored publicly on the 7th on our [prediction record](https://zemanium.com/scoreboard/).
 
-### What is Fervo Project Red?
+### Is Fervo Energy's Cape Station generating commercial electricity?
 
-Project Red is Fervo's pilot enhanced geothermal well pair at Blue Mountain, Nevada, on the grid since 2023. Its monthly record is public through the Nevada Division of Minerals, and we track it against a registered forecast.
+Yes. Fervo announced first commercial grid power from its initial 33 MW GeoBlock at Cape Station in Beaver County, Utah, in September 2026 as the first phase of a 100 MW initial buildout and 500 MW permitted site. Read full well depths and timelines on our [Cape Station project page](https://zemanium.com/projects/cape-station).
 
-### Where can I check how Fervo's wells perform?
+### How fast did Fervo cut drilling costs between Project Red and Cape Station?
 
-Project Red's monthly temperature and flow are in the Nevada regulator's public workbook, and our tracker charts them every month. Cape Station's monthly generation appears in the EIA's plant-level data.
+NREL/CP-5700-92793 Table 1 records drilling costs falling from $994.62/ft (71 days) and $1,106.74/ft (58 days) at Project Red to $633.45/ft on Cape Station 3 and $346.45/ft (20.1 days) on Cape Station 6, followed by 19,448 ft in 21 days on Sawtooth 7 in 2026. See the complete drilling table in our [geothermal drilling guide](https://zemanium.com/guides/geothermal-drilling).
 
-### How does Fervo's technology work?
+### How much geothermal capacity has Fervo contracted with data center buyers?
 
-Fervo drills horizontal wells from shared pads with methods adapted from oil and gas, then stimulates the rock so that water pumped down one well heats up on its way to another. Our [enhanced geothermal systems guide](https://zemanium.com/guides/enhanced-geothermal-systems) explains the method and its limits.
+Fervo supplied Google's 3.5 MW Project Red pilot in Nevada and signed a 115 MW clean transition tariff agreement with Google and NV Energy, alongside Southern California Edison utility contracts totaling 320 MW from Cape Station. See every hyperscale geothermal PPA in our [geothermal data centers guide](https://zemanium.com/guides/geothermal-data-centers).
 
-06 / Sources
+### How does Fervo's 200 to 240 °C EGS differ from superhot geothermal above 375 °C?
+
+Fervo drills commercial horizontal laterals into roughly 200 to 238 °C rock using oilfield mud motors and standard casing grades, whereas superhot rock above 375 °C delivers roughly five times the energy per well but demands quench-resistant casing joints like Durandal. Compare the two cost curves in our [superhot geothermal cost guide](https://zemanium.com/guides/what-superhot-geothermal-has-to-cost).
+
+07 / Sources
 
 ## Sources.
 
@@ -91,6 +112,8 @@ Fervo drills horizontal wells from shared pads with methods adapted from oil and
 3. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026. Measured, operator-reported.
 4. Zemanium, [forecast-audit](https://github.com/tonizemani2/forecast-audit), doi:10.5281/zenodo.24396505: Project Red record, model and registered forecast.
 5. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026 (power purchase agreements).
+
+Sources verified: NDOM Project Red monthly spreadsheets, NREL/CP-5700-92793 Table 1 and Fervo 2026 milestones verified on 4 December 2026.
 
 Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Fervo Energy (FRVO): the stock, Cape Station and the well record", Zemanium, 29 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 

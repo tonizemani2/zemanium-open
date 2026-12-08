@@ -28,7 +28,7 @@ Nabors, one of the largest land drilling contractors, also signed a framework ag
 
 ## Project Obsidian: a superhot plant in Central Oregon.
 
-Quaise plans Project Obsidian in three phases, for rock at 300 to 500 °C [[3]](https://zemanium.com/guides/quaise-energy#s3). The first phase reaches superhot conditions with conventional drilling; the second is planned as the first commercial use of millimetre-wave drilling [[1]](https://zemanium.com/guides/quaise-energy#s1).
+Quaise plans [Project Obsidian](https://zemanium.com/projects/project-obsidian) in three phases, for rock at 300 to 500 °C [[3]](https://zemanium.com/guides/quaise-energy#s3). The first phase reaches superhot conditions with conventional drilling; the second is planned as the first commercial use of millimetre-wave drilling [[1]](https://zemanium.com/guides/quaise-energy#s1).
 
 | Phase | Capacity | Status, by the company's account |
 |---|---|---|
@@ -36,7 +36,7 @@ Quaise plans Project Obsidian in three phases, for rock at 300 to 500 °C [[3]](
 | Phase II | 250 MW | planned first commercial deployment of millimetre-wave drilling |
 | Phase III | 1 GW and more | planned |
 
-Google's power is slated for its data centres in The Dalles, Oregon. Quaise expects 200 to 400 construction jobs and more than 50 permanent jobs at the project [[1]](https://zemanium.com/guides/quaise-energy#s1).
+Google's power is slated for its data centres in The Dalles, Oregon. Quaise expects 200 to 400 construction jobs and more than 50 permanent jobs at the project [[1]](https://zemanium.com/guides/quaise-energy#s1). Compare this agreement with every signed corporate geothermal PPA in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers).
 
 03 / Drilling
 

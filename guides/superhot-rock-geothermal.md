@@ -30,12 +30,12 @@ Other estimates of output per well exist. A 2022 study by LucidCatalyst and HERO
 | Well | What was measured | What went wrong |
 |---|---|---|
 | IDDP-1, Krafla, Iceland | superheated steam at 450 °C and 140 bar at the wellhead | condensed steam carried hydrochloric and hydrofluoric acid; silica eroded surface equipment when wellhead pressure fell below 80 bar; repeated shutdowns increased corrosion |
-| IDDP-2, Reykjanes, Iceland | 426 °C at 340 bar logged at about 4,550 m; about 600 °C inferred at the bottom | production casing damaged between 2,307 and 2,380 m, presumably by cyclic heating and cooling |
-| Newberry, Oregon (Mazama Energy) | 331 °C in October 2025; a later well above 700 °F | none reported |
+| [IDDP-2](https://zemanium.com/projects/iddp-2), Reykjanes, Iceland | 426 °C at 340 bar logged at about 4,550 m; about 600 °C inferred at the bottom | production casing damaged between 2,307 and 2,380 m, presumably by cyclic heating and cooling |
+| [Newberry, Oregon](https://zemanium.com/projects/newberry) (Mazama Energy) | 331 °C in October 2025; a later well above 700 °F | none reported |
 
 At IDDP-2 the logging tools stayed below 65 °C in rock hotter than 400 to 500 °C for as long as cold water circulated. The production casing was damaged all the same, presumably by repeated heating and cooling.
 
-Next in line: IDDP-3 in Iceland is planned in four stages from late 2026 to 2028. Quaise Energy's Project Obsidian in Oregon targets a well above 400 °C and first power in 2030. Quaise drills with millimetre waves and had completed a 118 m hole in granite by July 2025.
+Next in line: IDDP-3 in Iceland is planned in four stages from late 2026 to 2028, and the [Krafla Magma Testbed](https://zemanium.com/projects/krafla-magma-testbed) schedules well KMT-1 for 2027. Quaise Energy's [Project Obsidian](https://zemanium.com/projects/project-obsidian) in Oregon targets a well above 400 °C and first power in 2030. Quaise drills with millimetre waves and had completed a 118 m hole in granite by July 2025. See all eight [geothermal project pages](https://zemanium.com/projects/).
 
 04 / Limits
 
@@ -53,12 +53,14 @@ Next in line: IDDP-3 in Iceland is planned in four stages from late 2026 to 2028
 
 ARPA-E's program description says conventional steel casing and Portland cement are inadequate for superhot wells, and that well materials have to survive high temperature, rapid temperature change and corrosive fluid for 15 years or more.
 
+More on casing: [why superhot wells fail](https://zemanium.com/guides/why-superhot-geothermal-wells-fail), [what happened to IDDP-1's casing](https://zemanium.com/guides/what-happened-to-iddp-1-casing), [how trapped water collapses casing](https://zemanium.com/guides/trapped-water-behind-casing) and [what superhot geothermal has to cost](https://zemanium.com/guides/what-superhot-geothermal-has-to-cost).
+
 05 / Funding
 
 ## Who is funding it.
 
 - ARPA-E SUPERHOT announced eight awards on 12 November 2026: Blade Energy Partners ($6.3m), Lawrence Livermore ($5.5m), Los Alamos ($3.5m), University of Oklahoma ($3.1m), Oak Ridge ($3.0m), University of Southern California ($3.0m), XGS Energy ($3.0m) and Pacific Northwest National Laboratory ($2.6m).
-- The US Department of Energy is funding a superhot EGS demonstration above 375 °C on the western flank of Newberry Volcano in Oregon.
+- The US Department of Energy is funding a superhot EGS demonstration above 375 °C on the western flank of Newberry Volcano in Oregon, building on [AltaRock Energy](https://zemanium.com/companies/altarock-energy)'s earlier field work there.
 - Japan's NEDO plans five 100 MW class supercritical geothermal plants around 2040 to 2050 and estimates the resource at 11 GW.
 - The European SHiFT consortium received €10m from Horizon Europe for technology above 400 °C.
 - Mazama Energy raised $135m in September 2026. Quaise Energy closed a Series B of $180m in August 2026.

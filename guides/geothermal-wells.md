@@ -11,7 +11,7 @@ Drilling figures come from the National Laboratory of the Rockies (NLR, formerly
 ## Geothermal wells at a glance.
 
 - Depth: NLR's representative conventional plants draw on 175 °C water at 1.5 km and 225 °C water at 2.5 km; deep enhanced geothermal targets 3 to 7 km. The EIA notes some geothermal wells reach about 2 miles.
-- Cost: drilling makes up 30% to 57% of a new plant's capital cost. Fervo's Cape Station wells cost $346 to $634 per foot drilled, against $995 and $1,107 at its Project Red pilot.
+- Cost: drilling makes up 30% to 57% of a new plant's capital cost. Fervo's Cape Station wells cost $346 to $633 per foot drilled, against $995 and $1,107 at its Project Red pilot.
 - Speed: the fastest of the first six Cape Station wells took 20 days for 13,289 feet. Fervo reported 19,448 feet in 21 days at its Sawtooth 7 well in 2026.
 - Life: NLR's cost baseline assumes 30 years for plant and reservoir. The Geysers in California has produced power since 1960.
 - Cooling: in 11 of 18 long-running Nevada fields the produced water is more than 5 °F cooler than in its first recorded year.
@@ -54,7 +54,7 @@ At $346.45 a foot, Cape Station 6 cost about $4.6 million to drill, before compl
 
 Casing and cementing alone make up 30% to 40% or more of a well's cost, according to the US Department of Energy. And not every well finds what it is drilled for: NLR's baseline assumes 60% of exploration wells at a new conventional site succeed.
 
-What well costs do to the price of power is in our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost), and the [LCOE calculator](https://zemanium.com/lcoe-calculator) turns any capital cost into dollars per megawatt-hour.
+Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices a well at any depth and rate, with the depth to 200 °C in seven US states. How wells are drilled and who drills them is in our [geothermal drilling guide](https://zemanium.com/guides/geothermal-drilling). What well costs do to the price of power is in our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost), and the [LCOE calculator](https://zemanium.com/lcoe-calculator) turns any capital cost into dollars per megawatt-hour.
 
 04 / Lifespan
 
@@ -109,7 +109,7 @@ For power plants, typically 1.5 to 2.5 km for conventional hydrothermal sites an
 
 ### How much does a geothermal well cost?
 
-Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each. NLR's analysis puts those wells at $346 to $634 per foot drilled, and drilling at 30% to 57% of a new geothermal plant's capital cost.
+Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each. NLR's analysis puts those wells at $346 to $633 per foot drilled, and drilling at 30% to 57% of a new geothermal plant's capital cost.
 
 ### How long does a geothermal well last?
 

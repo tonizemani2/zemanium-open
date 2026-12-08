@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 20 November 2026, updated 27 November 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 20 November 2026, updated 8 December 2026
 
 # What geothermal electricity costs in 2026, and what sets the price.
 
@@ -11,7 +11,7 @@ Numbers marked SIMULATED come from our own model and are scenarios built on assu
 ## How much does geothermal electricity cost?
 
 - New geothermal plants: $67 to $111 per megawatt-hour unsubsidized, average $89, in Lazard's 2026 Levelized Cost of Energy+ (version 19.0).
-- Signed contracts: public geothermal power purchase agreements from November 2019 to June 2025 priced at $67.50 to $99 per megawatt-hour, for 10 to 30 years, as compiled in the 2025 Annual Technology Baseline of the National Laboratory of the Rockies (NLR, formerly NREL).
+- Signed contracts: public geothermal power purchase agreements from November 2019 to June 2025 priced at $67.50 to $99 per megawatt-hour, for 10 to 30 years, as compiled in the 2025 Annual Technology Baseline of the National Laboratory of the Rockies (NLR, formerly NREL). See every signed corporate data center PPA in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers).
 - The US Department of Energy wants enhanced geothermal power at $45 per megawatt-hour by 2035, about 90% below where the technology stood in 2022. ARPA-E's SUPERHOT program aims under $30 for wells above 375 °C by 2040.
 - In our own model the same simulated plant costs $83.02, $43.35 or $35.00 per megawatt-hour depending on its capital cost and discount rate. The rock and the wells are identical in all three cases.
 - Zemanium's development target is $30 to $45 per megawatt-hour. It is what our hardware program is designed toward.
@@ -29,9 +29,9 @@ Numbers marked SIMULATED come from our own model and are scenarios built on assu
 | Drilling share of a new plant's capital cost | 30% to 57% | NLR, 2025 drilling cost curves |
 | Fervo Cape Station, cost per well | down from $9.4 million to $4.8 million | company statement, reported April 2024 |
 | Cost per foot drilled, Project Red pilot wells | $995 and $1,107 | NLR, 2025 drilling cost curves |
-| Cost per foot drilled, first six Cape Station wells (2023 to 2024) | $634 falling to $346 | NLR, 2025 drilling cost curves |
+| Cost per foot drilled, first six Cape Station wells (2023 to 2024) | $633 falling to $346 | NLR, 2025 drilling cost curves |
 
-A 13,000 foot well at $346 to $634 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature.
+A 13,000 foot well at $346 to $633 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate, and gives the depth to 200 °C in seven US states. Our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature.
 
 03 / Method
 
@@ -121,7 +121,7 @@ Add up every cost over the plant's life, discount each year's cost back to today
 
 ### How much does a geothermal well cost?
 
-Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each. NLR's 2025 analysis puts the first six Cape Station wells at $346 to $634 per foot drilled, and drilling at 30% to 57% of a new plant's capital cost. Our model treats the whole subsurface scope as an allowance of $15m, $25m or $37m per case.
+Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each. NLR's 2025 analysis puts the first six Cape Station wells at $346 to $633 per foot drilled, and drilling at 30% to 57% of a new plant's capital cost. Our model treats the whole subsurface scope as an allowance of $15m, $25m or $37m per case.
 
 ### How much does a geothermal power plant cost?
 
@@ -134,6 +134,30 @@ Yes. The Zemanium [LCOE calculator](https://zemanium.com/lcoe-calculator) prices
 ### Why does the discount rate matter so much for geothermal?
 
 Nearly all the money is spent before the first megawatt-hour is sold, so the financing cost applies to almost the whole budget. In our simulated example the same plant costs $43.35 per megawatt-hour at an 8% real discount rate and $35.00 at 4%.
+
+### How much does geothermal energy cost per kWh?
+
+6.7 to 11.1 cents per kilowatt-hour for a new plant before subsidies, which is Lazard's 2026 range of $67 to $111 per megawatt-hour divided by 1,000. Public US geothermal contracts signed from 2019 to mid-2025 priced at 6.75 to 9.9 cents. That is the price of generation at the plant; a household bill adds the grid and the retailer.
+
+### How much does a geothermal power plant cost per MW?
+
+$5.1 million to $6.6 million per megawatt of capacity for a new plant, from Lazard's 2026 range of $5,135 to $6,635 per kilowatt. NLR's 2025 baseline averages $4.4 million per megawatt for hydrothermal flash sites at 200 °C or hotter and gives $6.7 million for an example deep enhanced geothermal plant.
+
+### How much money does a geothermal power plant make?
+
+A 50 MW plant running at an 85% capacity factor, the midpoint of Lazard's 80% to 90%, exports about 372,000 megawatt-hours a year. At the $67.50 to $99 per megawatt-hour of public US geothermal contracts that is $25 million to $37 million of revenue a year, at a price fixed for the 10 to 30 years those contracts run. The contract prices are NLR's compilation and the multiplication is ours.
+
+### Why does geothermal power cost more than solar or wind when the heat is free?
+
+Because the plant costs more to build. Lazard's 2026 figures put a new geothermal plant at $5,135 to $6,635 per kilowatt, against $1,250 to $1,850 for utility solar and $1,900 to $2,750 for onshore wind. Geothermal earns part of that back by running 80% to 90% of the hours in a year where solar runs 20% to 30%, so it ends up at $67 to $111 per megawatt-hour against $40 to $98 for solar.
+
+### How does the cost of geothermal compare with natural gas and nuclear?
+
+In Lazard's 2026 figures for new US plants without tax credits, geothermal costs $67 to $111 per megawatt-hour, a gas combined cycle plant $51 to $129 and nuclear $175 to $255. All three can run around the clock. Our [firm clean power comparison](https://zemanium.com/guides/firm-clean-power-compared) sets them side by side.
+
+### What does it cost to drill a geothermal well to 200 °C?
+
+That depends on how deep 200 °C lies. At the state median heat flow our model puts it at 4.4 km in Nevada and 6.1 km in Utah ([MODEL]), which at Cape Station's mean of $433 per foot is $6.2 million and $8.7 million of drilling. The [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate.
 
 09 / Sources
 
@@ -151,7 +175,7 @@ Nearly all the money is spent before the first megawatt-hour is sold, so the fin
 10. Zemanium, [power-cost model](https://zemanium.com/confidence/), 5 October 2026. SIMULATED.
 11. NREL, [GEOPHIRES-X](https://github.com/NREL/GEOPHIRES-X), version 3.18.3.
 
-Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "What geothermal electricity costs in 2026, and what sets the price", Zemanium, updated 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "What geothermal electricity costs in 2026, and what sets the price", Zemanium, updated 8 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 
 ---
 Source: https://zemanium.com/guides/geothermal-electricity-cost

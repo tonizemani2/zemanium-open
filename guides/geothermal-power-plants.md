@@ -86,7 +86,7 @@ Both still run a flash or binary plant on the surface. The companies building th
 | Japan | 607 MW |
 | World | 17,173 MW in 35 countries |
 
-Source: ThinkGeoEnergy, January 2026. The largest single complex is The Geysers in California: 13 plants operated by Calpine, with a capacity of about 725 MW by Calpine's account. Where the underground heat lies shallowest is on our [geothermal map](https://zemanium.com/guides/geothermal-map).
+Source: ThinkGeoEnergy, January 2026. The largest single complex is [The Geysers](https://zemanium.com/projects/the-geysers) in California: 13 plants operated by [Calpine](https://zemanium.com/companies/calpine), with a capacity of about 725 MW by Calpine's account. Where the underground heat lies shallowest is on our [geothermal map](https://zemanium.com/guides/geothermal-map).
 
 06 / Record
 

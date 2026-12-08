@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 28 November 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 28 November 2026, updated 8 December 2026
 
 # Geothermal map: where the Earth's heat is closest to the surface.
 
@@ -28,7 +28,7 @@ Depth to 200 °C from the median heat flow in each measured one-degree cell. [MO
 
 Depth to 200 °C from the median heat flow in each measured half-degree cell. Squares mark cells with a value above 250 mW/m², convective hot spots the conduction model leaves out. Dots mark operating or pilot fields at approximate locations. [MODEL] on measured data; free to reuse under CC BY 4.0 with credit to Zemanium.
 
-The shallow heat of the United States covers the Great Basin of Nevada and western Utah, the Snake River Plain of Idaho, Oregon and California. That is where the country's geothermal power plants are: most are in western states and Hawaii, and California leads in geothermal electricity, according to the EIA. Nevada publishes the output of every plant; our [power plant guide](https://zemanium.com/guides/geothermal-power-plants) lists all of them.
+The shallow heat of the United States covers the Great Basin of Nevada and western Utah, the Snake River Plain of Idaho, Oregon and California. That is where the country's geothermal power plants are: most are in western states and [Hawaii](https://zemanium.com/geothermal/hawaii), and California leads in geothermal electricity, according to the EIA. Nevada publishes the output of every plant; our [power plant guide](https://zemanium.com/guides/geothermal-power-plants) lists all of them.
 
 Squares mark 155 half-degree cells with a value above 250 mW/m² in the map's frame, all but one west of the 104th meridian. The Atlantic coast and Great Lakes states in the table, measured in fewer places, run cooler: 200 °C lies 9.1 km down or deeper at their medians.
 
@@ -40,16 +40,16 @@ Every state with at least 25 heat-flow values in the database, shallowest heat f
 
 | State | Heat-flow values | Median heat flow (mW/m²) | Depth to 150 °C (km) | Depth to 200 °C (km) |
 |---|---|---|---|---|
-| Nevada | 2,061 | 109.1 | 3.2 | 4.4 |
-| Idaho | 831 | 96 | 3.7 | 5.0 |
-| California | 1,025 | 83 | 4.3 | 5.9 |
-| Oregon | 1,106 | 83 | 4.3 | 5.9 |
-| Colorado | 369 | 80 | 4.4 | 6.1 |
-| Utah | 814 | 79.5 | 4.5 | 6.1 |
+| [Nevada](https://zemanium.com/geothermal/nevada) | 2,061 | 109.1 | 3.2 | 4.4 |
+| [Idaho](https://zemanium.com/geothermal/idaho) | 831 | 96 | 3.7 | 5.0 |
+| [California](https://zemanium.com/geothermal/california) | 1,025 | 83 | 4.3 | 5.9 |
+| [Oregon](https://zemanium.com/geothermal/oregon) | 1,106 | 83 | 4.3 | 5.9 |
+| [Colorado](https://zemanium.com/geothermal/colorado) | 369 | 80 | 4.4 | 6.1 |
+| [Utah](https://zemanium.com/geothermal/utah) | 814 | 79.5 | 4.5 | 6.1 |
 | Arizona | 330 | 79 | 4.5 | 6.2 |
 | Arkansas | 289 | 73 | 4.9 | 6.8 |
-| Alaska | 104 | 71 | 5.0 | 7.0 |
-| New Mexico | 1,045 | 70 | 5.1 | 7.1 |
+| [Alaska](https://zemanium.com/geothermal/alaska) | 104 | 71 | 5.0 | 7.0 |
+| [New Mexico](https://zemanium.com/geothermal/new-mexico) | 1,045 | 70 | 5.1 | 7.1 |
 | South Dakota | 165 | 68 | 5.3 | 7.3 |
 | North Dakota | 292 | 64 | 5.6 | 7.8 |
 | Kansas | 54 | 61.9 | 5.8 | 8.1 |
@@ -65,14 +65,14 @@ Every state with at least 25 heat-flow values in the database, shallowest heat f
 | Alabama | 197 | 52 | 7.1 | 10.0 |
 | Maine | 112 | 52 | 7.1 | 10.0 |
 | Oklahoma | 284 | 51 | 7.3 | 10.2 |
-| Texas | 4,583 | 51 | 7.3 | 10.2 |
+| [Texas](https://zemanium.com/geothermal/texas) | 4,583 | 51 | 7.3 | 10.2 |
 | North Carolina | 57 | 50 | 7.5 | 10.5 |
 | Florida | 101 | 46 | 8.2 | 11.7 |
 | Michigan | 33 | 44 | 8.7 | 12.4 |
 
 [MODEL] · IHFC Global Heat Flow Database 2024, values of 20 to 250 mW/m² · 28 November 2026
 
-A state median hides its hot spots. Cape Station in Utah drills into a local anomaly far hotter than Utah's median, and Fervo Energy reported a 2026 well in Utah, Sawtooth 7, at 5.9 km of measured depth into rock of about 238 °C. What wells to those depths cost is in our [wells guide](https://zemanium.com/guides/geothermal-wells).
+A state median hides its hot spots. Cape Station in Utah drills into a local anomaly far hotter than Utah's median, and Fervo Energy reported a 2026 well in Utah, Sawtooth 7, at 5.9 km of measured depth into rock of about 238 °C. State-by-state generation, projects and company links sit in our [geothermal by US state hub](https://zemanium.com/geothermal/). What wells to those depths cost is in our [wells guide](https://zemanium.com/guides/geothermal-wells).
 
 04 / Europe
 
@@ -136,7 +136,19 @@ Usually heat flow, the heat escaping through the ground in mW/m², or the temper
 
 ### How deep do you have to drill for geothermal energy?
 
-For electricity, to rock of about 110 °C or hotter for a binary plant and about 200 °C for a flash plant, by NLR's baseline. At the state median, 150 °C lies at 3.2 km in Nevada and 7.3 km in Texas, and much shallower at local hot spots, by our model.
+For electricity, to rock of about 110 °C or hotter for a binary plant and about 200 °C for a flash plant, by NLR's baseline. At the state median, 150 °C lies at 3.2 km in Nevada and 7.3 km in Texas, and much shallower at local hot spots, by our model. What a well to those depths costs is in our [well cost calculator](https://zemanium.com/geothermal-well-cost).
+
+### Where is geothermal energy found in the UK?
+
+Great Britain's 267 heat-flow values have a median of 64.8 mW/m², a little above the world median of 59 and well below the Upper Rhine Graben at 106 or Tuscany at 105. Our model puts 110 °C, where binary power plants start, at about 3.9 km, 150 °C at 5.6 km and 200 °C at 7.7 km ([MODEL]).
+
+### Is geothermal heat shallower in Europe or in the United States?
+
+The shallowest regions of each are close. Iceland reaches 200 °C at 3.6 km at its median heat flow and Nevada at 4.4 km. The Upper Rhine Graben at 4.5 km and Tuscany at 4.6 km sit between Nevada and Idaho at 5.0 km, and the North German Basin and New Mexico both come to 7.1 km. All are model depths on the IHFC measurements ([MODEL]).
+
+### Which countries have the most geothermal power plants?
+
+The United States had 3,953 MW of geothermal power capacity at the end of 2025, Indonesia 2,742 MW, the Philippines 2,034 MW, Türkiye 1,797 MW, New Zealand 1,259 MW and Kenya 980 MW, out of 17,173 MW worldwide, by ThinkGeoEnergy's count. All six lie on the hot belts of the world map above. Nevada's plants and their output are in our [power plant guide](https://zemanium.com/guides/geothermal-power-plants).
 
 07 / Sources
 
@@ -145,10 +157,11 @@ For electricity, to rock of about 110 °C or hotter for a binary plant and about
 1. Global Heat Flow Data Assessment Group and others, [The Global Heat Flow Database: Release 2024](https://doi.org/10.5880/fidgeo.2024.014), version 2026.03, GFZ Data Services, CC BY 4.0, compiled for the International Heat Flow Commission.
 2. Natural Earth, [1:50m countries and 1:110m states](https://www.naturalearthdata.com/), public domain.
 3. US Energy Information Administration, [Where geothermal energy is found](https://www.eia.gov/energyexplained/geothermal/where-geothermal-energy-is-found.php), read 28 November 2026.
-4. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026.
-5. Zemanium, depth-to-temperature model on the IHFC database, registered and time-stamped before the run, 27 November 2026, and the maps and tables drawn from it on 28 November 2026. [MODEL].
+4. ThinkGeoEnergy, [Global top 10 geothermal power countries at year-end 2025](https://www.thinkgeoenergy.com/global-top-10-geothermal-power-countries-at-year-end-2025/), 12 January 2026, read 8 December 2026.
+5. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026.
+6. Zemanium, depth-to-temperature model on the IHFC database, registered and time-stamped before the run, 27 November 2026, and the maps and tables drawn from it on 28 November 2026. [MODEL].
 
-Text, tables and maps on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal map: where the Earth's heat is closest to the surface", Zemanium, 28 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text, tables and maps on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal map: where the Earth's heat is closest to the surface", Zemanium, updated 8 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 
 ---
 Source: https://zemanium.com/guides/geothermal-map

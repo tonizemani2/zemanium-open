@@ -42,7 +42,7 @@ Change any field and the result updates. Plant size changes the totals, not the 
 
 The calculator needs JavaScript. The formula below gives the same result by hand.
 
-For geothermal plants with a simulated reservoir behind them, our [power-cost model](https://zemanium.com/confidence/) runs 1,080 scenarios on GEOPHIRES-X output and shows how the price moves with well cost, plant cost and the cost of money.
+For geothermal plants with a simulated reservoir behind them, our [power-cost model](https://zemanium.com/confidence/) runs 1,080 scenarios on GEOPHIRES-X output and shows how the price moves with well cost, plant cost and the cost of money. The [well cost calculator](https://zemanium.com/geothermal-well-cost) prices the wells from measured cost per foot.
 
 02 / Meaning
 

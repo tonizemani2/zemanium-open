@@ -33,13 +33,13 @@ Because heat arrives only by conduction, the output of a deep loop scales with t
 | Conductive-material system | wellbore surrounded by thermally conductive material that draws heat from a wider volume of rock | power | XGS Energy: 150 MW agreement with Meta in New Mexico, announced June 2025 |
 | Ground-source heat pump loop | horizontal, vertical or pond loops of plastic pipe near a building | heating and cooling buildings | by the Department of Energy's guide, the most common way to heat and cool with geothermal |
 
-The companies behind each approach are in our [guide to geothermal companies](https://zemanium.com/guides/geothermal-companies).
+The companies behind each approach are in our [guide to geothermal companies](https://zemanium.com/guides/geothermal-companies), with dedicated pages for [Eavor](https://zemanium.com/companies/eavor), [GreenFire Energy](https://zemanium.com/companies/greenfire-energy) and [Rodatherm Energy](https://zemanium.com/companies/rodatherm-energy).
 
 03 / Record
 
 ## What Eavor's Geretsried loop produced.
 
-Geretsried, in Bavaria, is the first commercial-scale closed-loop geothermal project. It sits on the site of an earlier conventional project whose wells found rock that was hot but dry. Eavor's technical update of 2026 gives these results, all company statements:
+[Geretsried](https://zemanium.com/projects/geretsried), in Bavaria, is the first commercial-scale closed-loop geothermal project. It sits on the site of an earlier conventional project whose wells found rock that was hot but dry. Eavor's technical update of 2026 gives these results, all company statements:
 
 - Design: four loops of 12 lateral pairs each, for a nameplate of 8.2 MW of electricity or 64 MW of heat.
 - Loop 1: six lateral pairs drilled and intersected at a measured depth of about 8,000 m, with four contributing to flow.

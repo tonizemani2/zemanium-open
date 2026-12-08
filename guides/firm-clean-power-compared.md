@@ -71,7 +71,7 @@ Large conventional reactors, hydropower and conventional geothermal already deli
 - Google and NV Energy: a geothermal portfolio contract with Ormat for up to 150 MW, signed in 2026 [[9]](https://zemanium.com/guides/firm-clean-power-compared#s9).
 - Microsoft and Helion: at least 50 MW of fusion power from 2028, under a 2023 agreement [[4]](https://zemanium.com/guides/firm-clean-power-compared#s4).
 
-Geothermal is the one of the three with plants already producing. We publish the operating record and forecasts that buyers and lenders use to judge how long that output lasts: [listed producers](https://zemanium.com/guides/geothermal-stocks), [the Project Red tracker](https://zemanium.com/fervo-project-red) and [cost per megawatt-hour](https://zemanium.com/guides/geothermal-electricity-cost).
+Geothermal is the one of the three with plants already producing. Every signed corporate deal (Google, Meta, Switch) sits in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers), and we publish the operating record and forecasts that buyers and lenders use to judge how long that output lasts: [listed producers](https://zemanium.com/guides/geothermal-stocks), [the Project Red tracker](https://zemanium.com/fervo-project-red) and [cost per megawatt-hour](https://zemanium.com/guides/geothermal-electricity-cost).
 
 04 / Questions
 

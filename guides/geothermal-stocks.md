@@ -16,14 +16,14 @@ Eight listed companies own large geothermal fleets. The table gives each one's e
 |---|---|---|---|
 | **Ormat Technologies** | NYSE: ORA | 1,853 MW generating portfolio, of which 1,358 MW geothermal and solar generation | company, 4 Nov 2026 [[1]](https://zemanium.com/guides/geothermal-stocks#s1) |
 | **Fervo Energy** | Nasdaq: FRVO | Enhanced geothermal developer; listed May 2026; Cape Station, Utah, first power 24 Sep 2026 from a first unit of about 33 MW; 900 MW contracted | company, 24 Sep 2026 [[3]](https://zemanium.com/guides/geothermal-stocks#s3) |
-| **Pertamina Geothermal Energy** | IDX: PGEO | 1,932 MW installed in Indonesia, of which 727 MW operated on its own and 1,205 MW with partners | company, Q2 2025 [[4]](https://zemanium.com/guides/geothermal-stocks#s4) |
+| **[Pertamina Geothermal Energy](https://zemanium.com/companies/pertamina-geothermal-energy)** | IDX: PGEO | 1,932 MW installed in Indonesia, of which 727 MW operated on its own and 1,205 MW with partners | company, Q2 2025 [[4]](https://zemanium.com/guides/geothermal-stocks#s4) |
 | **Barito Renewables (Star Energy Geothermal)** | IDX: BREN | 935.55 MW at Salak, Darajat and Wayang Windu, Indonesia | company, 2026 [[5]](https://zemanium.com/guides/geothermal-stocks#s5) |
-| **KenGen** | NSE: KEGN | 754 MW of geothermal in a 1,786 MW fleet, mostly at Olkaria, Kenya | company, year to June 2025 [[6]](https://zemanium.com/guides/geothermal-stocks#s6) |
+| **[KenGen](https://zemanium.com/companies/kengen)** | NSE: KEGN | 754 MW of geothermal in a 1,786 MW fleet, mostly at Olkaria, Kenya | company, year to June 2025 [[6]](https://zemanium.com/guides/geothermal-stocks#s6) |
 | **Mercury NZ** | NZX: MCY | five geothermal stations in the central North Island, about 2,600 GWh in a mean year | company, July 2025 [[7]](https://zemanium.com/guides/geothermal-stocks#s7) |
-| **Contact Energy** | NZX: CEN | geothermal stations near Taupō, including Te Huka 3 (51.4 MW), online in 2024 | company, 2023; NZ Herald, Oct 2024 [[8]](https://zemanium.com/guides/geothermal-stocks#s8) |
+| **[Contact Energy](https://zemanium.com/companies/contact-energy)** | NZX: CEN | geothermal stations near Taupō, including Te Huka 3 (51.4 MW), online in 2024 | company, 2023; NZ Herald, Oct 2024 [[8]](https://zemanium.com/guides/geothermal-stocks#s8) |
 | **Polaris Renewable Energy** | TSX: PIF | San Jacinto geothermal plant, 82 MW, Nicaragua, plus hydro, solar and wind | company, Q2 2026 [[9]](https://zemanium.com/guides/geothermal-stocks#s9) |
 
-Large utilities such as Enel and Berkshire Hathaway Energy also own geothermal plants, where geothermal is a small share of the business. Drilling and equipment suppliers such as SLB, Halliburton and Baker Hughes earn part of their revenue from geothermal wells.
+Large utilities such as Enel and Berkshire Hathaway Energy also own geothermal plants, where geothermal is a small share of the business. Listed developers combining geothermal heat with lithium extraction include [Vulcan Energy](https://zemanium.com/companies/vulcan-energy) (ASX: VUL). Drilling and equipment suppliers such as SLB, Halliburton and Baker Hughes earn part of their revenue from geothermal wells.
 
 02 / Fervo
 
@@ -61,25 +61,33 @@ Every plant's yearly output is in [one JSON file](https://zemanium.com/data/neva
 - **Reservoir temperature trend.** A well that cools needs makeup drilling to hold output. The regulator records in Nevada show it field by field.
 - **Cost per megawatt-hour.** Our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost) shows which inputs move it, and the [power-cost model](https://zemanium.com/confidence/) prices a plant under your assumptions.
 
-05 / Questions
+06 / Questions
 
-## Common questions.
+## Questions investors ask about geothermal stocks in 2026.
 
-### Is Fervo Energy publicly traded?
+### What are the main pure-play geothermal stocks you can buy in 2026?
 
-Yes. Fervo Energy trades on Nasdaq under the ticker FRVO. It priced its initial public offering at $27 a share on 12 May 2026 and began trading on 13 May 2026.
+The two primary US-listed pure-play geothermal stocks are Ormat Technologies (NYSE: ORA, 1,853 MW portfolio including 1,358 MW geothermal and solar) and Fervo Energy (Nasdaq: FRVO, listed May 2026 with Cape Station online), joined internationally by Pertamina Geothermal Energy (IDX: PGEO, 1,932 MW), Barito Renewables (IDX: BREN, 935.55 MW), KenGen (NSE: KEGN, 754 MW), Contact Energy (NZX: CEN) and Vulcan Energy (ASX: VUL). See full profiles on our [company hub](https://zemanium.com/companies/).
 
-### What is the largest geothermal stock?
+### How can investors track whether Ormat and Fervo's US geothermal fields are cooling?
 
-By capacity, Pertamina Geothermal Energy (IDX: PGEO) reports 1,932 MW installed including partner-operated plants. Among US-listed companies, Ormat Technologies (NYSE: ORA) is the largest, with a 1,853 MW portfolio that also includes solar and storage.
+Nevada requires every geothermal operator to file monthly wellhead temperature, produced fluid volume and electricity output with the Nevada Division of Minerals. Zemanium publishes clean JSON downloads of 26 Nevada fields ([nevada-field-temperature.json](https://zemanium.com/data/nevada-field-temperature.json)) and scores Fervo's [Project Red monthly decline](https://zemanium.com/fervo-project-red) on the 7th of every month.
 
-### Are there geothermal stocks outside the United States?
+### Which geothermal stock has the largest installed geothermal capacity worldwide?
 
-Yes. Pertamina Geothermal Energy and Barito Renewables trade in Jakarta, KenGen in Nairobi, Mercury NZ and Contact Energy in New Zealand, and Polaris Renewable Energy in Toronto.
+Pertamina Geothermal Energy (IDX: PGEO) reports 1,932 MW of installed geothermal capacity in Indonesia (727 MW own-operated and 1,205 MW via joint-operation partners), ahead of Ormat Technologies' 1,853 MW combined geothermal, solar and storage portfolio. Read both dossiers on [Pertamina Geothermal](https://zemanium.com/companies/pertamina-geothermal-energy) and [Ormat Technologies](https://zemanium.com/companies/ormat).
 
-### Where can I check a geothermal plant's actual output?
+### Is there a dedicated geothermal ETF in 2026?
 
-In Nevada, the Division of Minerals publishes monthly output for every plant and monthly temperature for every well. Our Nevada plant file and the Project Red tracker take their numbers from that record. Across the United States, the EIA publishes monthly generation by plant.
+No pure-play geothermal exchange-traded fund holds a diversified basket of geothermal producers because the public universe has fewer than ten pure-play names; broad clean-energy ETFs typically hold only a 2% to 6% allocation to Ormat. Investors seeking exposure instead compare individual listed operators in our [geothermal energy companies guide](https://zemanium.com/guides/geothermal-companies).
+
+### Why do data center PPAs matter for geothermal stock valuations?
+
+Long-term 24/7 clean power contracts with hyperscalers lock in predictable 15- to 20-year cash flows above merchant wholesale prices: in 2026 Ormat signed up to 150 MW with Google/NV Energy and 13 MW with Switch, while Contact Energy supplies Microsoft from its 51.4 MW Te Huka 3 plant. Review all signed agreements in our [geothermal data centers guide](https://zemanium.com/guides/geothermal-data-centers).
+
+### Are private geothermal leaders like Quaise Energy, Mazama Energy or Eavor publicly traded?
+
+No. Quaise Energy ($180M Series B), Mazama Energy ($135M growth round), Zanskar ($115M Series C), Eavor, Sage Geosystems and XGS Energy remain privately held as of December 2026. Track every private round and lead investor in our [geothermal startups guide](https://zemanium.com/guides/geothermal-startups).
 
 06 / Sources
 
@@ -95,6 +103,8 @@ In Nevada, the Division of Minerals publishes monthly output for every plant and
 8. Contact Energy, [Te Huka Unit 3 agreement with Microsoft](https://contact.co.nz/investor-centre/news/2023/contact-signs-ten-year-renewable-energy-agreement-with-microsoft), May 2023; NZ Herald, [Contact Energy flicks the switch on Te Huka 3](https://nzherald.co.nz/business/contact-energy-flicks-the-switch-on-te-huka-3/ESBRCP7XMJFNZLGO4JSPTMS3LA), October 2024.
 9. Polaris Renewable Energy, [second quarter 2026 results](https://nasdaq.com/press-release/polaris-renewable-energy-announces-q2-2026-results-2026-07-30), 30 July 2026.
 10. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026, sheet MonthlyMWH. Measured, operator-reported.
+
+Sources verified: Company quarterly releases, NDOM Nevada plant workbooks and EIA Table 3.20 verified on 4 December 2026.
 
 Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal stocks in 2026", Zemanium, 24 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 

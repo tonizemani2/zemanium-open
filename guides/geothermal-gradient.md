@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026, updated 8 December 2026
 
 # The geothermal gradient: how much hotter the Earth gets with depth.
 
@@ -55,6 +55,23 @@ Bands show rock conductivity from 2.2 to 3.0 W/m/K. The dotted lines mark Fervo'
 
 For 200 °C the median depth ranges from 7.4 to 10.3 km across that conductivity band. Unmeasured land is left out, not counted as cold.
 
+### How hot is the rock at each depth?
+
+The same model gives the temperature at any depth. At the median heat flow of six regions:
+
+| Region (median heat flow) | Gradient at the surface | 1 km | 2 km | 3 km | 5 km | 7 km | 10 km |
+|---|---|---|---|---|---|---|---|
+| Texas (51 mW/m²) | 20.4 °C per km | 32 °C | 52 °C | 71 °C | 109 °C | 145 °C | 196 °C |
+| World median (59 mW/m²) | 23.6 °C per km | 35 °C | 58 °C | 81 °C | 125 °C | 167 °C | 228 °C |
+| Great Britain (64.8 mW/m²) | 25.9 °C per km | 38 °C | 63 °C | 88 °C | 137 °C | 184 °C | 251 °C |
+| Utah (79.5 mW/m²) | 31.8 °C per km | 44 °C | 75 °C | 106 °C | 166 °C | 225 °C | 310 °C |
+| Nevada (109.1 mW/m²) | 43.6 °C per km | 55 °C | 98 °C | 141 °C | 225 °C | 308 °C | 428 °C |
+| Iceland (133 mW/m²) | 53.2 °C per km | 65 °C | 118 °C | 170 °C | 273 °C | 375 °C | 524 °C |
+
+[MODEL] on measured data · conductivity 2.5 W/m/K, surface 12 °C · 8 December 2026
+
+These are conduction temperatures at each region's median. Hot water rising along faults makes local spots far hotter: Iceland's IDDP-2 well logged 426 °C at about 4.55 km, where the Icelandic median gives about 250 °C. What a well to each depth costs is in our [well cost calculator](https://zemanium.com/geothermal-well-cost).
+
 04 / Map
 
 ## Where the heat is closest to the surface.
@@ -106,6 +123,18 @@ About 8.5 km at the median of the world's measured continental heat flow, and le
 
 Near plate boundaries, rifts and volcanoes: Iceland, the western United States, East Africa, Indonesia, the Philippines, New Zealand and the Pacific rim. Old continental shields have the lowest gradients.
 
+### How hot is the Earth's crust 5 km and 10 km down?
+
+At the world's median measured heat flow, about 125 °C at 5 km and 228 °C at 10 km, by our conduction model ([MODEL]). Under Nevada's median heat flow the same depths reach about 225 °C and 428 °C, and under Texas about 109 °C and 196 °C.
+
+### Does temperature keep rising at the same rate the deeper you go?
+
+Nearly. Part of the heat reaching the surface is made in the upper crust by radioactive decay, so less heat flows through the rock below it and the gradient eases with depth. In our model the gradient on the world's median heat flow is 23.6 °C per kilometre at the surface and 19.6 °C per kilometre at 10 km.
+
+### What geothermal gradient does a power plant need?
+
+A binary plant runs on water from about 110 °C and a flash plant on 200 °C and hotter, by NLR's baseline. Reaching 200 °C within 5 km takes an average gradient of about 38 °C per kilometre. The western United States averages 34, by the USGS count, and Nevada's median heat flow gives about 44 at the surface.
+
 08 / Sources
 
 ## Sources.
@@ -118,7 +147,7 @@ Near plate boundaries, rifts and volcanoes: Iceland, the western United States, 
 6. Friðleifsson and others, IDDP-2 at Reykjanes, Proceedings World Geothermal Congress 2020+1, paper 31002.
 7. Zemanium, depth-to-temperature model on the IHFC database: conduction with k = 2.5 W/m/K (2.2 to 3.0), 1 µW/m³ of radiogenic heat in the top 10 km, surface 12 °C; registered and time-stamped before the run, 27 November 2026. [MODEL].
 
-Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The geothermal gradient: how much hotter the Earth gets with depth", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The geothermal gradient: how much hotter the Earth gets with depth", Zemanium, updated 8 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
 
 ---
 Source: https://zemanium.com/guides/geothermal-gradient
