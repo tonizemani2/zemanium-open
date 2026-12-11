@@ -1,5 +1,7 @@
 # Zemanium open geothermal research
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+
 Zemanium is a geothermal invention lab founded in 2026 by Toni Zemani. This
 repository mirrors what is published at [zemanium.com](https://zemanium.com/):
 guides, an LCOE calculator, simulation records and a power-cost model for enhanced and superhot
