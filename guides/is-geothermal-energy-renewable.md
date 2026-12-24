@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 24 November 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 24 November 2026, updated 17 December 2026
 
 # Is geothermal energy renewable? What the field records show.
 
@@ -13,6 +13,14 @@ Field temperatures and plant output are measured and operator-reported to the Ne
 Geothermal energy is renewable. The heat comes from the Earth's interior, which keeps producing it, and power plants send the used water back underground. The EIA classes it as a renewable source on that basis.
 
 The heat in one reservoir refills slowly, over decades to centuries. So a field can be renewable as a resource while a given well pair cools during its working life. Operators manage that with spacing, injection and new wells.
+
+The oldest fields are the proof. Larderello in Tuscany first made electricity in 1904 and still runs about 0.8 GW of plants. The Geysers in California has generated power since 1960.
+
+| Field | Power since | Running today |
+|---|---|---|
+| [Larderello, Italy](https://zemanium.com/projects/larderello) | 1904 (first commercial plant 1913) | about 0.8 GW, Enel Green Power |
+| [The Geysers, California](https://zemanium.com/projects/the-geysers) | 1960 | 13 dry-steam plants, about 725 MW, Calpine |
+| [Nevada, all fields](https://zemanium.com/guides/is-geothermal-energy-renewable#record) | field records from 2009 | 5,031 GWh in 2025 against 5,044 GWh in 2019 |
 
 02 / Mechanism
 

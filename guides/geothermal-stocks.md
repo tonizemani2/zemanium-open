@@ -15,7 +15,7 @@ Eight listed companies own large geothermal fleets. The table gives each one's e
 | Company | Ticker | Geothermal position | Basis |
 |---|---|---|---|
 | **Ormat Technologies** | NYSE: ORA | 1,853 MW generating portfolio, of which 1,358 MW geothermal and solar generation | company, 4 Nov 2026 [[1]](https://zemanium.com/guides/geothermal-stocks#s1) |
-| **Fervo Energy** | Nasdaq: FRVO | Enhanced geothermal developer; listed May 2026; Cape Station, Utah, first power 24 Sep 2026 from a first unit of about 33 MW; 900 MW contracted | company, 24 Sep 2026 [[3]](https://zemanium.com/guides/geothermal-stocks#s3) |
+| **Fervo Energy** | Nasdaq: FRVO | Enhanced geothermal developer; listed May 2026 at $27; Cape Station, Utah, first 33 MW unit in commercial operation 30 Sep 2026; 1,054 MW under binding power contracts | company, 9 Nov 2026 [[11]](https://zemanium.com/guides/geothermal-stocks#s11) |
 | **[Pertamina Geothermal Energy](https://zemanium.com/companies/pertamina-geothermal-energy)** | IDX: PGEO | 1,932 MW installed in Indonesia, of which 727 MW operated on its own and 1,205 MW with partners | company, Q2 2025 [[4]](https://zemanium.com/guides/geothermal-stocks#s4) |
 | **Barito Renewables (Star Energy Geothermal)** | IDX: BREN | 935.55 MW at Salak, Darajat and Wayang Windu, Indonesia | company, 2026 [[5]](https://zemanium.com/guides/geothermal-stocks#s5) |
 | **[KenGen](https://zemanium.com/companies/kengen)** | NSE: KEGN | 754 MW of geothermal in a 1,786 MW fleet, mostly at Olkaria, Kenya | company, year to June 2025 [[6]](https://zemanium.com/guides/geothermal-stocks#s6) |
@@ -29,7 +29,7 @@ Large utilities such as Enel and Berkshire Hathaway Energy also own geothermal p
 
 ## Fervo Energy (FRVO): what the public record shows.
 
-Fervo priced its initial public offering at $27 a share on 12 May 2026 and sold 70 million shares; trading on Nasdaq began on 13 May. Its first commercial plant, Cape Station in Utah, reached first power on 24 September 2026, with a first phase of about 100 MW planned, by the company's account.
+Fervo priced its initial public offering at $27 a share on 12 May 2026 and sold 70 million shares; trading on Nasdaq began on 13 May. Its first commercial plant, Cape Station in Utah, declared its first 33 MW unit in commercial operation on 30 September 2026, and on 9 November the company reported a 396 MW, 15-year agreement with Google and 1,054 MW under binding power contracts [[11]](https://zemanium.com/guides/geothermal-stocks#s11). The shares closed as low as $7.79 on 5 November after a short seller's report on Project Red, and a securities class action over the IPO was filed on 19 November; the timeline is in our [Fervo stock guide](https://zemanium.com/guides/fervo-energy#fall).
 
 Fervo's pilot well pair, Project Red in Nevada, is the only enhanced geothermal system with a public monthly production record. Its wellhead temperature read 347 °F at its 2024 plateau and 316 °F in July 2026. We track it every month against a forecast registered on 19 November 2026.
 
@@ -71,7 +71,7 @@ The two primary US-listed pure-play geothermal stocks are Ormat Technologies (NY
 
 ### How can investors track whether Ormat and Fervo's US geothermal fields are cooling?
 
-Nevada requires every geothermal operator to file monthly wellhead temperature, produced fluid volume and electricity output with the Nevada Division of Minerals. Zemanium publishes clean JSON downloads of 26 Nevada fields ([nevada-field-temperature.json](https://zemanium.com/data/nevada-field-temperature.json)) and scores Fervo's [Project Red monthly decline](https://zemanium.com/fervo-project-red) on the 7th of every month.
+Nevada requires every geothermal operator to file monthly wellhead temperature, produced fluid volume and electricity output with the Nevada Division of Minerals. Zemanium publishes clean JSON downloads of 26 Nevada fields ([nevada-field-temperature.json](https://zemanium.com/data/nevada-field-temperature.json)) and will score Fervo's [Project Red monthly decline](https://zemanium.com/fervo-project-red) as the regulator publishes.
 
 ### Which geothermal stock has the largest installed geothermal capacity worldwide?
 
@@ -84,6 +84,10 @@ No pure-play geothermal exchange-traded fund holds a diversified basket of geoth
 ### Why do data center PPAs matter for geothermal stock valuations?
 
 Long-term 24/7 clean power contracts with hyperscalers lock in predictable 15- to 20-year cash flows above merchant wholesale prices: in 2026 Ormat signed up to 150 MW with Google/NV Energy and 13 MW with Switch, while Contact Energy supplies Microsoft from its 51.4 MW Te Huka 3 plant. Review all signed agreements in our [geothermal data centers guide](https://zemanium.com/guides/geothermal-data-centers).
+
+### Why did Fervo Energy stock fall after its IPO?
+
+FRVO listed at $27 in May 2026 and closed as low as $7.79 on 5 November 2026, according to a class-action notice, after a short seller's report of 6 October. The timeline is in our [Fervo stock guide](https://zemanium.com/guides/fervo-energy#fall), and the Nevada regulator's monthly Project Red record, with our registered forecast, is on the [Project Red tracker](https://zemanium.com/fervo-project-red).
 
 ### Are private geothermal leaders like Quaise Energy, Mazama Energy or Eavor publicly traded?
 
@@ -103,6 +107,7 @@ No. Quaise Energy ($180M Series B), Mazama Energy ($135M growth round), Zanskar 
 8. Contact Energy, [Te Huka Unit 3 agreement with Microsoft](https://contact.co.nz/investor-centre/news/2023/contact-signs-ten-year-renewable-energy-agreement-with-microsoft), May 2023; NZ Herald, [Contact Energy flicks the switch on Te Huka 3](https://nzherald.co.nz/business/contact-energy-flicks-the-switch-on-te-huka-3/ESBRCP7XMJFNZLGO4JSPTMS3LA), October 2024.
 9. Polaris Renewable Energy, [second quarter 2026 results](https://nasdaq.com/press-release/polaris-renewable-energy-announces-q2-2026-results-2026-07-30), 30 July 2026.
 10. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026, sheet MonthlyMWH. Measured, operator-reported.
+11. Fervo Energy, [third quarter 2026 results](https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/exhibit991earningsrelease1.htm), Exhibit 99.1 filed with the SEC, 9 November 2026.
 
 Sources verified: Company quarterly releases, NDOM Nevada plant workbooks and EIA Table 3.20 verified on 4 December 2026.
 

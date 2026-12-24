@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 20 November 2026
+Guide · [Toni Zemani](https://zemanium.com/toni-zemani) · 20 November 2026
 
 # Superhot rock geothermal: what happens above 375 °C.
 
@@ -19,7 +19,7 @@ Every figure below is quoted from the source listed beside it. Targets are label
 
 ## Why go hotter.
 
-Each well is expensive, so power per well drives the price of electricity. ARPA-E says current equipment holds enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that superhot reservoirs could raise this to 30 to 50. Its SUPERHOT program aims at 10 to 20 GW of baseload power at under $30 per megawatt-hour by 2040.
+Each well is expensive, so power per well drives the price of electricity. ARPA-E says current equipment holds enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that superhot reservoirs could raise this to 30 to 50. Its SUPERHOT program aims at 10 to 20 GW of baseload power at under $30 per megawatt-hour by 2040. On the world's median heat flow, 400 °C rock lies about 18.5 km down; our [geothermal gradient guide](https://zemanium.com/guides/geothermal-gradient) shows where the heat sits closest to the surface.
 
 Other estimates of output per well exist. A 2022 study by LucidCatalyst and HERO for the Clean Air Task Force modelled 17 to 29 MW per production well at 55 kg/s. Iceland's power company Orkuveitan is targeting 20 to 50 MW from one well in the IDDP-3 project, and says it has not demonstrated that figure. Conventional wells there make 2 to 7 MW.
 
@@ -71,9 +71,11 @@ More on casing: [why superhot wells fail](https://zemanium.com/guides/why-superh
 
 Our work is on the well itself: how casing and cement behave through heating and cooling cycles above 375 °C, and how to record a test so that someone outside the company can check it. We use gauges that can be bought today. In November 2026 we stopped our own long-line acoustic sensor after it failed a simulation gate we had set in advance; the [record is on the research page](https://zemanium.com/room/#sensing).
 
-We rebuilt IDDP-1's production casing in a model and ran it through the well's recorded history: two discharges, then the kill of July 2012. The video log of 2014 found three couplings pulled apart at 300, 356 and 505 m. In 88 of 128 sampled wells our model reproduces that log (SIMULATED, registered and time-stamped before the run). The string parts first at 292 m, just below the point at 290 m where the outer anchor casing changes size, with gaps inside the logged 250 to 400 mm. Two wellhead readings the model was never fitted to land inside their measured bands. The model is calibrated to one well, and the next run is aimed at the second and third partings.
+IDDP-1 is the best documented failure. Its casing was crushed near 611 m in the first flow test and, after the cold-water stop of July 2012, found broken at 296, 348, 498, 1,178 and 1,338 m: four times at a connection, once in the pipe body ([Ingason and Árnason 2022](https://publications.mygeoenergynow.org/grc/1034594.pdf)).
 
-That replay is the test bench for Durandal, our casing joint for wells at 450 to 500 °C. Durandal is built to carry a string through the same history without parting. Its first metal, a subscale joint, is next.
+[Durandal](https://zemanium.com/superhot-casing-joint) is our design for a casing joint for wells at 450 to 500 °C. No joint has been built yet; a subscale joint is next. Our [casing thermal stress calculator](https://zemanium.com/casing-thermal-stress-calculator) gives stress, force and growth for any string.
+
+Where the next superhot wells can go, and what each would cost, is on our [superhot rock map](https://zemanium.com/superhot-rock-map): 1,172 of 38,880 heat-flow sites on land reach 400 °C within 6 km ([MODEL] on IHFC 2024 heat flow). The casing histories of 34 hot wells, tests and controls are in our [hot-well casing failure record](https://zemanium.com/casing-failure-record).
 
 If you operate, design or finance hot wells and want to compare notes, write to [toni@zemanium.com](mailto:toni@zemanium.com).
 

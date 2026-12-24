@@ -51,7 +51,7 @@ Injected water is cold. It cools the fracture faces first and the rock behind th
 
 ### Uneven flow
 
-Fractures do not share flow equally. In one published Utah FORGE production log, the interpretation could not resolve how inflow was distributed below 9,240 ft and reported it as a single aggregate. You can [inspect that profile](https://zemanium.com/confidence/#field) in our field replay. The Department of Energy funds work on reversible ways to change fracture permeability for this reason.
+Fractures do not share flow equally. In one published Utah FORGE production log, the interpretation could not resolve how inflow was distributed below 9,240 ft and reported it as a single aggregate. You can [inspect that profile](https://zemanium.com/confidence/#field) in our field replay. The Department of Energy funds work on reversible ways to change fracture permeability for this reason. Our answer is [passive flow control](https://zemanium.com/geothermal-flow-control): a sub on each stage that holds back the fracture running cold.
 
 ### Wells that survive
 
@@ -89,7 +89,7 @@ It uses hydraulic stimulation. Water is injected under controlled pressure to cr
 
 ### How deep are enhanced geothermal wells?
 
-Current commercial wells are several kilometres long. Fervo Energy's Sawtooth 7 well in Utah reached 19,448 feet of measured depth, about 5.9 km, including a 7,500 foot horizontal section.
+Current commercial wells are several kilometres long. Fervo Energy's Sawtooth 7 well in Utah reached 19,448 feet of measured depth, about 5.9 km, including a 7,500 foot horizontal section. How hot the rock is at that depth depends on the local [geothermal gradient](https://zemanium.com/guides/geothermal-gradient).
 
 ### How hot is the rock in an enhanced geothermal system?
 

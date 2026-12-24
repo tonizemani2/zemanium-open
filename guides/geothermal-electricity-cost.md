@@ -31,7 +31,7 @@ Numbers marked SIMULATED come from our own model and are scenarios built on assu
 | Cost per foot drilled, Project Red pilot wells | $995 and $1,107 | NLR, 2025 drilling cost curves |
 | Cost per foot drilled, first six Cape Station wells (2023 to 2024) | $633 falling to $346 | NLR, 2025 drilling cost curves |
 
-A 13,000 foot well at $346 to $633 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate, and gives the depth to 200 °C in seven US states. Our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature.
+A 13,000 foot well at $346 to $633 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate, and gives the depth to 200 °C in seven US states. Our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature, and the [geothermal gradient guide](https://zemanium.com/guides/geothermal-gradient) shows how hot the rock is at each depth.
 
 03 / Method
 
@@ -85,7 +85,7 @@ The Department of Energy calls lower well construction cost a requirement for ex
 
 ### Power per well
 
-A well that produces twice the power halves the drilling bill per megawatt. ARPA-E says today's equipment limits enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that wells above 375 °C could reach 30 to 50. That gap is why developers want [superhot rock](https://zemanium.com/guides/superhot-rock-geothermal).
+A well that produces twice the power halves the drilling bill per megawatt. ARPA-E says today's equipment limits enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that wells above 375 °C could reach 30 to 50. That gap is why developers want [superhot rock](https://zemanium.com/guides/superhot-rock-geothermal). In a multi-stage well a few fractures take most of the water and cool first; our [flow control for multi-stage geothermal wells](https://zemanium.com/geothermal-flow-control) holds them back so every stage keeps producing.
 
 ### How long the output lasts
 
@@ -141,7 +141,7 @@ Nearly all the money is spent before the first megawatt-hour is sold, so the fin
 
 ### How much does a geothermal power plant cost per MW?
 
-$5.1 million to $6.6 million per megawatt of capacity for a new plant, from Lazard's 2026 range of $5,135 to $6,635 per kilowatt. NLR's 2025 baseline averages $4.4 million per megawatt for hydrothermal flash sites at 200 °C or hotter and gives $6.7 million for an example deep enhanced geothermal plant.
+$5.1 million to $6.6 million per megawatt of capacity for a new plant, from Lazard's 2026 range of $5,135 to $6,635 per kilowatt. NLR's 2025 baseline averages $4.4 million per megawatt for hydrothermal flash sites at 200 °C or hotter and gives $6.7 million for an example deep enhanced geothermal plant. Fervo Energy reported about $7,000 per kilowatt for the first 100 MW at Cape Station and targets $5,500 for its next 400 MW, in its third-quarter 2026 results; the [Fervo guide](https://zemanium.com/guides/fervo-energy#cape) has the detail.
 
 ### How much money does a geothermal power plant make?
 

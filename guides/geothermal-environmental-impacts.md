@@ -19,7 +19,7 @@ Figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, fo
 | Sinking ground | pressure falls when fluid is drawn out and not replaced | about 15 m at the centre of the Wairakei bowl, New Zealand, by 2009 | reinjection to hold reservoir pressure |
 | Natural features | drawing on the same hot water that feeds geysers and hot springs | site-specific | legal protection at places such as Yellowstone (EIA) |
 
-Direct use of geothermal heat and geothermal heat pumps have almost no negative effects on the environment, by the EIA's account. The impacts in this guide are those of geothermal power plants.
+Direct use of geothermal heat and geothermal heat pumps have almost no negative effects on the environment, by the EIA's account. The impacts in this guide are those of geothermal power plants. Whether the heat itself runs out is answered in [is geothermal energy renewable](https://zemanium.com/guides/is-geothermal-energy-renewable).
 
 02 / Emissions
 

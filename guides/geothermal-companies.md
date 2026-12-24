@@ -66,6 +66,7 @@ Company statements; full plant output records and tickers are in our [geothermal
 - Large utilities such as Enel and Berkshire Hathaway Energy run geothermal fleets alongside wider generation portfolios. In Nevada's regulator record Enel is operator of record at Salt Wells and Stillwater.
 - Drilling contractors supply the heavy land rigs behind modern EGS and closed-loop projects: Helmerich & Payne (which acquired KCA Deutag in January 2025), Nabors Industries, Iceland Drilling and Marriott Drilling. See the 21-company ranking in [geothermal drilling companies in 2026](https://zemanium.com/guides/geothermal-drilling-companies).
 - Oilfield service companies supply downhole tools and engineering: Baker Hughes for XGS Energy in New Mexico, SLB production logging for Utah FORGE, and Halliburton RangeStar well-spacing services.
+- Well hardware for hot wells comes from pipe makers such as Vallourec and Tenaris, completion specialists such as Welltec and NCS Multistage, and [Zemanium](https://zemanium.com/superhot-casing-joint), which builds the Durandal casing joint for 450 to 500 °C wells and Maelstrom flow control for multi-stage enhanced geothermal wells.
 
 04 / Buyers
 
@@ -77,7 +78,7 @@ Data center operators and utilities drive new contracts. Meta has 150 MW agreeme
 
 ## Where Zemanium fits.
 
-Zemanium is a geothermal invention lab working on the well itself: Durandal, a casing joint for 450 to 500 °C wells (German patent application filed 21 November 2026; bench programme quoted by MPA Stuttgart and FAU Erlangen), and ten-day [geothermal well integrity and casing reviews](https://zemanium.com/services/well-integrity) for developers, lenders' engineers and insurers. We also publish open records for the whole sector: the monthly [Project Red tracker](https://zemanium.com/fervo-project-red), the [2026 geothermal funding ledger](https://zemanium.com/guides/geothermal-funding-2026), and a free [LCOE calculator](https://zemanium.com/lcoe-calculator). Write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Zemanium builds hardware for superhot and enhanced geothermal wells. [Durandal](https://zemanium.com/superhot-casing-joint) is our design for a casing joint for 450 to 500 °C wells that slides when the well cools; it is designed, not yet tested, and [Maelstrom](https://zemanium.com/geothermal-flow-control) is an all-metal flow-control sub that holds back the stage running cold. German patent applications were filed on 21 November and 7 December 2026, and MPA Stuttgart has quoted the first ten quenches at 450 °C from 18 January 2027. We also offer a [thermal stress review](https://zemanium.com/services/well-integrity) of one well. Our open records for the whole sector include the monthly [Project Red tracker](https://zemanium.com/fervo-project-red), the [2026 geothermal funding ledger](https://zemanium.com/guides/geothermal-funding-2026), and a free [LCOE calculator](https://zemanium.com/lcoe-calculator). Write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 06 / Questions
 
@@ -89,7 +90,7 @@ Pertamina Geothermal Energy (IDX: PGEO) leads listed geothermal capacity at 1,93
 
 ### Which US geothermal company is the first next-generation pure-play public stock?
 
-Fervo Energy listed on Nasdaq under ticker FRVO in May 2026 (pricing 70M base shares at $27) and achieved first commercial power from GeoBlock 1 (33 MW) at Cape Station, Utah, in September 2026. Track Fervo's measured Nevada reservoir data against our registered forecast on the [Project Red tracker](https://zemanium.com/fervo-project-red).
+Fervo Energy listed on Nasdaq under ticker FRVO in May 2026 (pricing 70M base shares at $27) and achieved first commercial power from GeoBlock 1 (33 MW) at Cape Station, Utah, in September 2026; the share price since the listing is in our [Fervo stock guide](https://zemanium.com/guides/fervo-energy#fall). Track Fervo's measured Nevada reservoir data against our registered forecast on the [Project Red tracker](https://zemanium.com/fervo-project-red).
 
 ### Which private geothermal developers have signed the largest power contracts?
 
@@ -105,7 +106,7 @@ Vulcan Energy (ASX: VUL) is building Project Lionheart in Germany's Upper Rhine 
 
 ### What does Zemanium build inside the geothermal industry?
 
-Zemanium is a geothermal invention lab building Durandal, a stress-relieving casing joint for 450 to 500 °C wells (German patent application filed 21 November 2026; bench testing quoted by MPA Stuttgart), alongside open reservoir models and a ten-day [geothermal well integrity review](https://zemanium.com/services/well-integrity) for operators, lenders and insurers.
+Zemanium designs the Durandal casing joint for 450 to 500 °C wells and Maelstrom flow control for multi-stage enhanced geothermal wells (German patent applications filed 21 November and 7 December 2026; first quench tests quoted by MPA Stuttgart from 18 January 2027), alongside open reservoir models and a [thermal stress review](https://zemanium.com/services/well-integrity) of one well.
 
 07 / Sources
 

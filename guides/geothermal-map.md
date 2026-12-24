@@ -2,7 +2,7 @@ Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 28 November 20
 
 # Geothermal map: where the Earth's heat is closest to the surface.
 
-These maps show where geothermal heat lies shallowest, from 51,882 heat-flow measurements on land in the IHFC Global Heat Flow Database 2024. The world map shows measured heat flow. The maps of the United States and Europe turn it into the depth at which rock reaches 200 °C, where flash power plants start, with our conduction model. Nevada has the shallowest heat of any US state: 200 °C at about 4.4 km at its median heat flow. In Europe, Iceland leads at 3.6 km.
+These maps show where geothermal heat lies shallowest, from 51,882 heat-flow records at 38,880 sites on land in the IHFC Global Heat Flow Database 2024. The world map shows measured heat flow. The maps of the United States and Europe turn it into the depth at which rock reaches 200 °C, where flash power plants start, with our conduction model. Nevada has the shallowest heat of any US state: 200 °C at about 4.4 km at its median heat flow. In Europe, Iceland leads at 3.6 km.
 
 Heat flow is measured, compiled by the International Heat Flow Commission. Depths are Zemanium model results on that data, labelled [MODEL]. Outlines are from Natural Earth. Every map is free to reuse under CC BY 4.0 with credit to Zemanium.
 
@@ -112,7 +112,7 @@ Eavor's closed-loop plant at Geretsried sits in the Molasse Basin; how it works 
 - Values above 250 mW/m², 2,023 of them, mark places where moving water carries the heat. Conduction does not describe them, so they are drawn as squares and left out of the depths.
 - Blank land is unmeasured, not cold.
 
-The world map of depth to 150, 200, 250 and 400 °C, and the share of land within reach of each drilling depth, are in the gradient guide. What the heat is worth in a power plant is in our [power plant guide](https://zemanium.com/guides/geothermal-power-plants).
+The world map of depth to 150, 200, 250 and 400 °C, and the share of land within reach of each drilling depth, are in the [gradient guide](https://zemanium.com/guides/geothermal-gradient). The 1,172 heat-flow sites on land where our model puts 400 °C within 6 km are on our [superhot rock map](https://zemanium.com/superhot-rock-map). What the heat is worth in a power plant is in our [power plant guide](https://zemanium.com/guides/geothermal-power-plants).
 
 06 / Questions
 

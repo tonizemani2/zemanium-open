@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026, updated 8 December 2026
+Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026, updated 17 December 2026
 
 # The geothermal gradient: how much hotter the Earth gets with depth.
 
@@ -20,7 +20,21 @@ It is the increase in temperature per unit of depth below the surface, usually g
 | Western United States, average | 34 °C per km | USGS, Nathenson and Guffanti |
 | World median heat flow (59 mW/m²), at the surface | about 24 °C per km | Zemanium [MODEL] on IHFC data |
 | Region around Milford, Utah (92 mW/m²) | about 37 °C per km | Zemanium [MODEL] on IHFC data |
-| Region around Tirana, Albania (31 mW/m²) | about 12 °C per km | Zemanium [MODEL] on IHFC data |
+
+### Temperature by depth.
+
+The rock temperature at each depth, on the world's median heat flow and on a hot region's, from the conduction model of section 03:
+
+| Depth | World median (59 mW/m²) | Milford, Utah (92 mW/m²) |
+|---|---|---|
+| 1 km | 35 °C | 49 °C |
+| 2 km | 58 °C | 85 °C |
+| 3 km | 81 °C | 121 °C |
+| 5 km | 125 °C | 191 °C |
+| 8.5 km | 198 °C | 310 °C |
+| 10 km | 228 °C | 360 °C |
+
+[MODEL] on measured data Surface at 12 °C, conductivity 2.5 W/m/K, 1 µW/m³ of radiogenic heat in the top 10 km.
 
 02 / Formula
 
@@ -38,7 +52,7 @@ The gradient also eases with depth, because part of the surface heat flow is mad
 
 ## How deep do you have to drill to reach a given temperature?
 
-We ran the conduction model on every measured onshore cell of the IHFC Global Heat Flow Database 2024: 51,882 values in 4,515 cells of one degree. The table gives the share of measured continental area where each temperature lies within each depth, and the median depth.
+We ran the conduction model on every measured onshore cell of the IHFC Global Heat Flow Database 2024: 51,882 records from 38,880 sites in 4,515 cells of one degree. The table gives the share of measured continental area where each temperature lies within each depth, and the median depth.
 
 | Temperature | within 5 km | 7 km | 10 km | 12 km | 15 km | median depth |
 |---|---|---|---|---|---|---|

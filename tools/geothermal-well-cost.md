@@ -119,7 +119,7 @@ Lost circulation, stuck pipe and rig repairs add days. NLR cut its allowance for
 
 Hotter rock gives more power per well and asks more of the steel. ARPA-E puts wells above 375 °C at up to 30 to 50 MW each, three to five times today's 10. Our cost model prices a completed superhot well at $35 million on today's public inputs, $24.8 million in the plant that reaches $45 per MWh and $18 million in the one that reaches $31 ([MODEL], 20 November 2026). The [superhot cost guide](https://zemanium.com/guides/what-superhot-geothermal-has-to-cost) shows each lever between those numbers.
 
-Casing is our field. We rebuilt the production casing of Iceland's IDDP-1 well in a model and ran it through the well's recorded history, and we are building Durandal, a casing joint for wells at 450 to 500 °C. For a review of a well design or a drilling budget, write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Casing is our field. We are designing Durandal, a casing joint for wells at 450 to 500 °C. For a review of a well design or a drilling budget, write to [toni@zemanium.com](mailto:toni@zemanium.com).
 
 06 / Heat pumps
 
