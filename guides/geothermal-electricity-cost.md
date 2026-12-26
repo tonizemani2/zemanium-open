@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 20 November 2026, updated 8 December 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 20 November 2026, updated 8 December 2026
 
 # What geothermal electricity costs in 2026, and what sets the price.
 
@@ -11,10 +11,10 @@ Numbers marked SIMULATED come from our own model and are scenarios built on assu
 ## How much does geothermal electricity cost?
 
 - New geothermal plants: $67 to $111 per megawatt-hour unsubsidized, average $89, in Lazard's 2026 Levelized Cost of Energy+ (version 19.0).
-- Signed contracts: public geothermal power purchase agreements from November 2019 to June 2025 priced at $67.50 to $99 per megawatt-hour, for 10 to 30 years, as compiled in the 2025 Annual Technology Baseline of the National Laboratory of the Rockies (NLR, formerly NREL). See every signed corporate data center PPA in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers).
+- Signed contracts: public geothermal power purchase agreements from November 2019 to June 2025 priced at $67.50 to $99 per megawatt-hour, for 10 to 30 years, as compiled in the 2025 Annual Technology Baseline of the National Laboratory of the Rockies (NLR, formerly NREL). See every signed corporate data center PPA in our [geothermal power for data centers guide](https://noumenaenergy.com/guides/geothermal-data-centers).
 - The US Department of Energy wants enhanced geothermal power at $45 per megawatt-hour by 2035, about 90% below where the technology stood in 2022. ARPA-E's SUPERHOT program aims under $30 for wells above 375 °C by 2040.
 - In our own model the same simulated plant costs $83.02, $43.35 or $35.00 per megawatt-hour depending on its capital cost and discount rate. The rock and the wells are identical in all three cases.
-- Zemanium's development target is $30 to $45 per megawatt-hour. It is what our hardware program is designed toward.
+- Noumena Energy's development target is $30 to $45 per megawatt-hour. It is what our hardware program is designed toward.
 
 02 / Build cost
 
@@ -31,7 +31,7 @@ Numbers marked SIMULATED come from our own model and are scenarios built on assu
 | Cost per foot drilled, Project Red pilot wells | $995 and $1,107 | NLR, 2025 drilling cost curves |
 | Cost per foot drilled, first six Cape Station wells (2023 to 2024) | $633 falling to $346 | NLR, 2025 drilling cost curves |
 
-A 13,000 foot well at $346 to $633 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate, and gives the depth to 200 °C in seven US states. Our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature, and the [geothermal gradient guide](https://zemanium.com/guides/geothermal-gradient) shows how hot the rock is at each depth.
+A 13,000 foot well at $346 to $633 a foot costs about $4.5 million to $8.2 million to drill, before completion. Our [well cost calculator](https://noumenaenergy.com/geothermal-well-cost) prices any depth and rate, and gives the depth to 200 °C in seven US states. Our [guide to geothermal wells](https://noumenaenergy.com/guides/geothermal-wells) covers depth, drilling records and how long wells keep their temperature, and the [geothermal gradient guide](https://noumenaenergy.com/guides/geothermal-gradient) shows how hot the rock is at each depth.
 
 03 / Method
 
@@ -53,7 +53,7 @@ Use exported electricity in the denominator. A geothermal plant spends some of i
 |---|---|---|---|
 | US Department of Energy, Enhanced Geothermal Shot | $45/MWh | 2035 | enhanced geothermal systems |
 | ARPA-E, SUPERHOT program | under $30/MWh | 2040 | reservoirs above 375 °C and 22 MPa, 10 to 20 GW |
-| Zemanium | $30 to $45/MWh | development target, no date claimed | our hardware and well program |
+| Noumena Energy | $30 to $45/MWh | development target, no date claimed | our hardware and well program |
 
 The analysis behind the Department of Energy figure put developed deep enhanced geothermal at $45.60 per megawatt-hour in 2035, rounded to $45. All three rows are goals.
 
@@ -85,7 +85,7 @@ The Department of Energy calls lower well construction cost a requirement for ex
 
 ### Power per well
 
-A well that produces twice the power halves the drilling bill per megawatt. ARPA-E says today's equipment limits enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that wells above 375 °C could reach 30 to 50. That gap is why developers want [superhot rock](https://zemanium.com/guides/superhot-rock-geothermal). In a multi-stage well a few fractures take most of the water and cool first; our [flow control for multi-stage geothermal wells](https://zemanium.com/geothermal-flow-control) holds them back so every stage keeps producing.
+A well that produces twice the power halves the drilling bill per megawatt. ARPA-E says today's equipment limits enhanced geothermal to about 220 °C and about 10 megawatts of electricity per production well, and that wells above 375 °C could reach 30 to 50. That gap is why developers want [superhot rock](https://noumenaenergy.com/guides/superhot-rock-geothermal). In a multi-stage well a few fractures take most of the water and cool first; our [flow control for multi-stage geothermal wells](https://noumenaenergy.com/geothermal-flow-control) holds them back so every stage keeps producing.
 
 ### How long the output lasts
 
@@ -103,9 +103,9 @@ Hotter fluid converts a larger share of its heat to electricity, so a 200 °C pl
 
 ## Run the model yourself.
 
-For a quick estimate with your own numbers, the [LCOE calculator](https://zemanium.com/lcoe-calculator) takes capital cost, operating cost, capacity factor, life and discount rate for any power plant. The [power-cost model](https://zemanium.com/confidence/) goes further for geothermal and runs in your browser with no account. Set the plant cost, subsurface cost, discount rate and a target price, and it returns the LCOE and the capital the design can afford. It also shows the cases that fail. The 3D [reservoir explorer](https://zemanium.com/demo/) shows how flow, well spacing and rock temperature change thermal decline and pumping.
+For a quick estimate with your own numbers, the [LCOE calculator](https://noumenaenergy.com/lcoe-calculator) takes capital cost, operating cost, capacity factor, life and discount rate for any power plant. The [power-cost model](https://noumenaenergy.com/confidence/) goes further for geothermal and runs in your browser with no account. Set the plant cost, subsurface cost, discount rate and a target price, and it returns the LCOE and the capital the design can afford. It also shows the cases that fail. The 3D [reservoir explorer](https://noumenaenergy.com/demo/) shows how flow, well spacing and rock temperature change thermal decline and pumping.
 
-If you want this analysis for a specific project, or an independent review of a forecast, write to [toni@zemanium.com](mailto:toni@zemanium.com).
+If you want this analysis for a specific project, or an independent review of a forecast, write to [toni@noumenaenergy.com](mailto:toni@noumenaenergy.com).
 
 08 / Questions
 
@@ -129,7 +129,7 @@ Lazard's 2026 range for a new plant is $5,135 to $6,635 per kilowatt of capacity
 
 ### Is there a free geothermal LCOE calculator?
 
-Yes. The Zemanium [LCOE calculator](https://zemanium.com/lcoe-calculator) prices any plant from capital cost, operating cost, capacity factor, life and discount rate, and the power-cost model at zemanium.com/confidence prices a simulated geothermal plant. Both run in a browser and need no account. For full reservoir and plant simulation, GEOPHIRES-X is open source.
+Yes. The Noumena Energy [LCOE calculator](https://noumenaenergy.com/lcoe-calculator) prices any plant from capital cost, operating cost, capacity factor, life and discount rate, and the power-cost model at noumenaenergy.com/confidence prices a simulated geothermal plant. Both run in a browser and need no account. For full reservoir and plant simulation, GEOPHIRES-X is open source.
 
 ### Why does the discount rate matter so much for geothermal?
 
@@ -141,7 +141,7 @@ Nearly all the money is spent before the first megawatt-hour is sold, so the fin
 
 ### How much does a geothermal power plant cost per MW?
 
-$5.1 million to $6.6 million per megawatt of capacity for a new plant, from Lazard's 2026 range of $5,135 to $6,635 per kilowatt. NLR's 2025 baseline averages $4.4 million per megawatt for hydrothermal flash sites at 200 °C or hotter and gives $6.7 million for an example deep enhanced geothermal plant. Fervo Energy reported about $7,000 per kilowatt for the first 100 MW at Cape Station and targets $5,500 for its next 400 MW, in its third-quarter 2026 results; the [Fervo guide](https://zemanium.com/guides/fervo-energy#cape) has the detail.
+$5.1 million to $6.6 million per megawatt of capacity for a new plant, from Lazard's 2026 range of $5,135 to $6,635 per kilowatt. NLR's 2025 baseline averages $4.4 million per megawatt for hydrothermal flash sites at 200 °C or hotter and gives $6.7 million for an example deep enhanced geothermal plant. Fervo Energy reported about $7,000 per kilowatt for the first 100 MW at Cape Station and targets $5,500 for its next 400 MW, in its third-quarter 2026 results; the [Fervo guide](https://noumenaenergy.com/guides/fervo-energy#cape) has the detail.
 
 ### How much money does a geothermal power plant make?
 
@@ -153,11 +153,11 @@ Because the plant costs more to build. Lazard's 2026 figures put a new geotherma
 
 ### How does the cost of geothermal compare with natural gas and nuclear?
 
-In Lazard's 2026 figures for new US plants without tax credits, geothermal costs $67 to $111 per megawatt-hour, a gas combined cycle plant $51 to $129 and nuclear $175 to $255. All three can run around the clock. Our [firm clean power comparison](https://zemanium.com/guides/firm-clean-power-compared) sets them side by side.
+In Lazard's 2026 figures for new US plants without tax credits, geothermal costs $67 to $111 per megawatt-hour, a gas combined cycle plant $51 to $129 and nuclear $175 to $255. All three can run around the clock. Our [firm clean power comparison](https://noumenaenergy.com/guides/firm-clean-power-compared) sets them side by side.
 
 ### What does it cost to drill a geothermal well to 200 °C?
 
-That depends on how deep 200 °C lies. At the state median heat flow our model puts it at 4.4 km in Nevada and 6.1 km in Utah ([MODEL]), which at Cape Station's mean of $433 per foot is $6.2 million and $8.7 million of drilling. The [well cost calculator](https://zemanium.com/geothermal-well-cost) prices any depth and rate.
+That depends on how deep 200 °C lies. At the state median heat flow our model puts it at 4.4 km in Nevada and 6.1 km in Utah ([MODEL]), which at Cape Station's mean of $433 per foot is $6.2 million and $8.7 million of drilling. The [well cost calculator](https://noumenaenergy.com/geothermal-well-cost) prices any depth and rate.
 
 09 / Sources
 
@@ -172,12 +172,12 @@ That depends on how deep 200 °C lies. At the state median heat flow our model p
 7. ARPA-E, [SUPERHOT program](https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/superhot), read 20 November 2026.
 8. US Department of Energy, Office of Geothermal, [Enhanced geothermal systems](https://www.energy.gov/hgeo/geothermal/enhanced-geothermal-systems), updated 20 August 2026 (casing and cementing share of well cost).
 9. Fervo Energy, [third-generation well design release](https://fervoenergy.gcs-web.com/news-releases/news-release-details/fervo-energy-learning-curve-continues-3rd-generation-well-design), 8 July 2026. Company statement.
-10. Zemanium, [power-cost model](https://zemanium.com/confidence/), 5 October 2026. SIMULATED.
+10. Noumena Energy, [power-cost model](https://noumenaenergy.com/confidence/), 5 October 2026. SIMULATED.
 11. NREL, [GEOPHIRES-X](https://github.com/NREL/GEOPHIRES-X), version 3.18.3.
 
-Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "What geothermal electricity costs in 2026, and what sets the price", Zemanium, updated 8 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "What geothermal electricity costs in 2026, and what sets the price", Noumena Energy, updated 8 December 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-electricity-cost
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-electricity-cost
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

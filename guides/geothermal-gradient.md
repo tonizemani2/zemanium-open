@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026, updated 17 December 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 27 November 2026, updated 17 December 2026
 
 # The geothermal gradient: how much hotter the Earth gets with depth.
 
 The geothermal gradient is the rate at which rock temperature rises with depth. In most continental crust away from plate boundaries it is about 25 to 30 °C per kilometre. It varies with the heat flowing up from below and with the rock: across the United States it runs from 15 to 35 °C per kilometre, averaging 25 in the east and 34 in the west. On the world's median heat flow, 200 °C rock sits about 8.5 km down.
 
-Gradients by region are quoted from the US Geological Survey and the Geological Society. The depth table and maps are a Zemanium conduction model (labelled [MODEL]) run on the measured values of the IHFC Global Heat Flow Database 2024.
+Gradients by region are quoted from the US Geological Survey and the Geological Society. The depth table and maps are a Noumena Energy conduction model (labelled [MODEL]) run on the measured values of the IHFC Global Heat Flow Database 2024.
 
 01 / Answer
 
@@ -18,8 +18,8 @@ It is the increase in temperature per unit of depth below the surface, usually g
 | Most of the contiguous United States, to 2 km | 15 to 35 °C per km | USGS, Nathenson and Guffanti |
 | Eastern United States, average | 25 °C per km | USGS, Nathenson and Guffanti |
 | Western United States, average | 34 °C per km | USGS, Nathenson and Guffanti |
-| World median heat flow (59 mW/m²), at the surface | about 24 °C per km | Zemanium [MODEL] on IHFC data |
-| Region around Milford, Utah (92 mW/m²) | about 37 °C per km | Zemanium [MODEL] on IHFC data |
+| World median heat flow (59 mW/m²), at the surface | about 24 °C per km | Noumena Energy [MODEL] on IHFC data |
+| Region around Milford, Utah (92 mW/m²) | about 37 °C per km | Noumena Energy [MODEL] on IHFC data |
 
 ### Temperature by depth.
 
@@ -63,9 +63,9 @@ We ran the conduction model on every measured onshore cell of the IHFC Global He
 
 [MODEL] on measured data · 27 November 2026
 
-![Line chart of the share of measured continental area where 150, 200, 250 and 400 °C lie within drilling depths from 3 to 15 km, with uncertainty bands for rock conductivity](https://zemanium.com/assets/charts/depth-to-temperature-reach.webp)
+![Line chart of the share of measured continental area where 150, 200, 250 and 400 °C lie within drilling depths from 3 to 15 km, with uncertainty bands for rock conductivity](https://noumenaenergy.com/assets/charts/depth-to-temperature-reach.webp)
 
-Bands show rock conductivity from 2.2 to 3.0 W/m/K. The dotted lines mark Fervo's 5.9 km well drilled in 21 days in 2026 and the deepest hole ever drilled, Kola, at 12.26 km. Free to reuse under CC BY 4.0 with credit to Zemanium.
+Bands show rock conductivity from 2.2 to 3.0 W/m/K. The dotted lines mark Fervo's 5.9 km well drilled in 21 days in 2026 and the deepest hole ever drilled, Kola, at 12.26 km. Free to reuse under CC BY 4.0 with credit to Noumena Energy.
 
 For 200 °C the median depth ranges from 7.4 to 10.3 km across that conductivity band. Unmeasured land is left out, not counted as cold.
 
@@ -84,17 +84,17 @@ The same model gives the temperature at any depth. At the median heat flow of si
 
 [MODEL] on measured data · conductivity 2.5 W/m/K, surface 12 °C · 8 December 2026
 
-These are conduction temperatures at each region's median. Hot water rising along faults makes local spots far hotter: Iceland's IDDP-2 well logged 426 °C at about 4.55 km, where the Icelandic median gives about 250 °C. What a well to each depth costs is in our [well cost calculator](https://zemanium.com/geothermal-well-cost).
+These are conduction temperatures at each region's median. Hot water rising along faults makes local spots far hotter: Iceland's IDDP-2 well logged 426 °C at about 4.55 km, where the Icelandic median gives about 250 °C. What a well to each depth costs is in our [well cost calculator](https://noumenaenergy.com/geothermal-well-cost).
 
 04 / Map
 
 ## Where the heat is closest to the surface.
 
-![World map of the modelled depth to 200 °C in every measured one-degree cell of continental land; shallow cells in orange cluster in the western United States, central Europe, East Africa and around the Pacific](https://zemanium.com/assets/charts/depth-to-200c-map.webp)
+![World map of the modelled depth to 200 °C in every measured one-degree cell of continental land; shallow cells in orange cluster in the western United States, central Europe, East Africa and around the Pacific](https://noumenaenergy.com/assets/charts/depth-to-200c-map.webp)
 
-Depth to 200 °C from the median heat flow in each measured one-degree cell, IHFC Global Heat Flow Database 2024. Blank land is unmeasured. [MODEL] on measured data; free to reuse under CC BY 4.0 with credit to Zemanium.
+Depth to 200 °C from the median heat flow in each measured one-degree cell, IHFC Global Heat Flow Database 2024. Blank land is unmeasured. [MODEL] on measured data; free to reuse under CC BY 4.0 with credit to Noumena Energy.
 
-The shallowest heat follows young tectonics and volcanism: the western United States, Iceland, East Africa's rift, Indonesia, New Zealand and the rim of the Pacific, where the EIA notes most major geothermal resources sit. Old continental interiors run cooler. Local hot spots can be far hotter than their region: Cape Station in Utah drills into a local anomaly inside a region whose median heat flow puts 200 °C at 5.3 km. Close-up maps of the United States and Europe, with the depth to 200 °C in every measured US state, are on our [geothermal map](https://zemanium.com/guides/geothermal-map).
+The shallowest heat follows young tectonics and volcanism: the western United States, Iceland, East Africa's rift, Indonesia, New Zealand and the rim of the Pacific, where the EIA notes most major geothermal resources sit. Old continental interiors run cooler. Local hot spots can be far hotter than their region: Cape Station in Utah drills into a local anomaly inside a region whose median heat flow puts 200 °C at 5.3 km. Close-up maps of the United States and Europe, with the depth to 200 °C in every measured US state, are on our [geothermal map](https://noumenaenergy.com/guides/geothermal-map).
 
 05 / Variation
 
@@ -111,7 +111,7 @@ The shallowest heat follows young tectonics and volcanism: the western United St
 
 A binary power plant can run on water from about 110 °C, and flash plants on 200 °C and hotter, by the national laboratories' cost baseline. On a typical gradient that means drilling several kilometres; on a steep one, far less. Iceland's IDDP-2 well logged 426 °C at about 4.55 km.
 
-Hotter rock yields more electricity per well, so the gradient sets how many wells a plant needs. Enhanced geothermal and superhot rock projects drill deeper to reach that heat in more places. Our guides to [geothermal wells](https://zemanium.com/guides/geothermal-wells), [enhanced geothermal systems](https://zemanium.com/guides/enhanced-geothermal-systems) and [superhot rock](https://zemanium.com/guides/superhot-rock-geothermal) pick up from here, and the [cost guide](https://zemanium.com/guides/geothermal-electricity-cost) shows what depth does to the price.
+Hotter rock yields more electricity per well, so the gradient sets how many wells a plant needs. Enhanced geothermal and superhot rock projects drill deeper to reach that heat in more places. Our guides to [geothermal wells](https://noumenaenergy.com/guides/geothermal-wells), [enhanced geothermal systems](https://noumenaenergy.com/guides/enhanced-geothermal-systems) and [superhot rock](https://noumenaenergy.com/guides/superhot-rock-geothermal) pick up from here, and the [cost guide](https://noumenaenergy.com/guides/geothermal-electricity-cost) shows what depth does to the price.
 
 07 / Questions
 
@@ -159,11 +159,11 @@ A binary plant runs on water from about 110 °C and a flash plant on 200 °C and
 4. US Energy Information Administration, [Where geothermal energy is found](https://www.eia.gov/energyexplained/geothermal/where-geothermal-energy-is-found.php), read 27 November 2026.
 5. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026 (binary and flash temperature ranges).
 6. Friðleifsson and others, IDDP-2 at Reykjanes, Proceedings World Geothermal Congress 2020+1, paper 31002.
-7. Zemanium, depth-to-temperature model on the IHFC database: conduction with k = 2.5 W/m/K (2.2 to 3.0), 1 µW/m³ of radiogenic heat in the top 10 km, surface 12 °C; registered and time-stamped before the run, 27 November 2026. [MODEL].
+7. Noumena Energy, depth-to-temperature model on the IHFC database: conduction with k = 2.5 W/m/K (2.2 to 3.0), 1 µW/m³ of radiogenic heat in the top 10 km, surface 12 °C; registered and time-stamped before the run, 27 November 2026. [MODEL].
 
-Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The geothermal gradient: how much hotter the Earth gets with depth", Zemanium, updated 8 December 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The geothermal gradient: how much hotter the Earth gets with depth", Noumena Energy, updated 8 December 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-gradient
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-gradient
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

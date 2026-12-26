@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 27 November 2026
 
 # Geothermal energy pros and cons, with the numbers behind each.
 
 Geothermal power runs day and night: US plants ran at a 65.9% capacity factor in 2025, against 24.0% for solar and 33.8% for wind. It emits about 99% less carbon dioxide than fossil plants and burns no fuel. Its drawbacks are a high up-front drilling bill, a limited number of naturally hot, wet sites, reservoirs that cool over a plant's life, and earthquakes from stimulating rock.
 
-Each point carries its source. Capacity factors are measured by the US Energy Information Administration; costs are Lazard and NLR estimates; Nevada field temperatures are measured and operator-reported to the state regulator, and the field averages are computed by Zemanium.
+Each point carries its source. Capacity factors are measured by the US Energy Information Administration; costs are Lazard and NLR estimates; Nevada field temperatures are measured and operator-reported to the state regulator, and the field averages are computed by Noumena Energy.
 
 01 / Summary
 
@@ -40,7 +40,7 @@ The first geothermal power plant ran in Italy in 1904, and The Geysers in Califo
 
 ### The resource is enormous once drilling gets cheaper
 
-Natural hot-water systems are rare, but hot rock is everywhere at depth. The US Department of Energy's Enhanced Geothermal Shot analysis estimated about 7,500 GW of enhanced geothermal potential in the United States, against about 2,700 MW of geothermal capacity running in 2025. Our guide to [enhanced geothermal systems](https://zemanium.com/guides/enhanced-geothermal-systems) explains how that rock is put to work.
+Natural hot-water systems are rare, but hot rock is everywhere at depth. The US Department of Energy's Enhanced Geothermal Shot analysis estimated about 7,500 GW of enhanced geothermal potential in the United States, against about 2,700 MW of geothermal capacity running in 2025. Our guide to [enhanced geothermal systems](https://noumenaenergy.com/guides/enhanced-geothermal-systems) explains how that rock is put to work.
 
 03 / Disadvantages
 
@@ -48,7 +48,7 @@ Natural hot-water systems are rare, but hot rock is everywhere at depth. The US 
 
 ### Most of the money is spent before the first megawatt-hour
 
-Lazard's 2026 estimate for a new geothermal plant is $5,135 to $6,635 per kilowatt, against $1,250 to $1,850 for utility solar. Drilling accounts for 30% to 57% of the capital cost, by NLR's 2025 analysis. That makes the price of geothermal power sensitive to interest rates; our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost) shows by how much.
+Lazard's 2026 estimate for a new geothermal plant is $5,135 to $6,635 per kilowatt, against $1,250 to $1,850 for utility solar. Drilling accounts for 30% to 57% of the capital cost, by NLR's 2025 analysis. That makes the price of geothermal power sensitive to interest rates; our [cost guide](https://noumenaenergy.com/guides/geothermal-electricity-cost) shows by how much.
 
 ### Wells can come up dry
 
@@ -60,7 +60,7 @@ A conventional plant needs heat, water and permeable rock in the same place. Tha
 
 ### Reservoirs cool during a plant's life
 
-Cold water injected back into the rock cools it over time. Nevada publishes the temperature of every producing well each month. Across 18 fields with ten or more years of record, the flow-weighted produced temperature fell by more than 5 °F in 11, held within 5 °F in 3 and rose in 4. At Blue Mountain it fell from 368 °F in 2009 to 281 °F in 2025. Fervo's Project Red well pair went from 347 °F in 2024 to 316 °F in July 2026. Operators answer with new wells, which is a running cost. The field-by-field table is in our guide [is geothermal energy renewable](https://zemanium.com/guides/is-geothermal-energy-renewable).
+Cold water injected back into the rock cools it over time. Nevada publishes the temperature of every producing well each month. Across 18 fields with ten or more years of record, the flow-weighted produced temperature fell by more than 5 °F in 11, held within 5 °F in 3 and rose in 4. At Blue Mountain it fell from 368 °F in 2009 to 281 °F in 2025. Fervo's Project Red well pair went from 347 °F in 2024 to 316 °F in July 2026. Operators answer with new wells, which is a running cost. The field-by-field table is in our guide [is geothermal energy renewable](https://noumenaenergy.com/guides/is-geothermal-energy-renewable).
 
 ### Stimulating rock can trigger earthquakes
 
@@ -68,7 +68,7 @@ Enhanced systems open fractures with water under pressure, and that can set off 
 
 ### Some plants release gases
 
-Geothermal fluid carries hydrogen sulfide and small amounts of carbon dioxide. Plants use scrubbers to remove the hydrogen sulfide, and most inject the steam and water back into the ground, according to the EIA. Emissions, water use and induced earthquakes are measured side by side in our guide to the [environmental impacts of geothermal energy](https://zemanium.com/guides/geothermal-environmental-impacts).
+Geothermal fluid carries hydrogen sulfide and small amounts of carbon dioxide. Plants use scrubbers to remove the hydrogen sulfide, and most inject the steam and water back into the ground, according to the EIA. Emissions, water use and induced earthquakes are measured side by side in our guide to the [environmental impacts of geothermal energy](https://noumenaenergy.com/guides/geothermal-environmental-impacts).
 
 04 / Compared
 
@@ -82,18 +82,18 @@ Geothermal fluid carries hydrogen sulfide and small amounts of carbon dioxide. P
 | Nuclear | 91.1% | $175 to $255 | yes |
 | Gas, combined cycle | 58.7% | $51 to $129 | yes, with fuel |
 
-Capacity factors from EIA Electric Power Monthly tables 6.07.A and 6.07.B; costs from Lazard's Levelized Cost of Energy+ version 19.0. Our [firm clean power comparison](https://zemanium.com/guides/firm-clean-power-compared) sets geothermal against small reactors, fusion and space solar.
+Capacity factors from EIA Electric Power Monthly tables 6.07.A and 6.07.B; costs from Lazard's Levelized Cost of Energy+ version 19.0. Our [firm clean power comparison](https://noumenaenergy.com/guides/firm-clean-power-compared) sets geothermal against small reactors, fusion and space solar.
 
 05 / Outlook
 
 ## Which disadvantages new technology is working on.
 
-- Drilling cost. Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each, and NLR's 2025 cost curves cut 12% to 26% from the 2017 baseline. More in our [guide to geothermal wells](https://zemanium.com/guides/geothermal-wells).
+- Drilling cost. Fervo Energy reported its Cape Station wells falling from $9.4 million to $4.8 million each, and NLR's 2025 cost curves cut 12% to 26% from the 2017 baseline. More in our [guide to geothermal wells](https://noumenaenergy.com/guides/geothermal-wells).
 - Location. Enhanced geothermal reached commercial power at Cape Station, Utah, on 24 September 2026, by Fervo's account. Eavor's closed-loop plant at Geretsried, Germany, has sent power to the grid since December 2025.
-- Power per well. Wells in superhot rock above 375 °C could deliver 30 to 50 MW each against about 10 today, according to ARPA-E. Their steel casing is the limit; that is our work, described in the [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal).
-- Cooling. Wider, even flow through more fractures uses more rock and slows cooling. Our [Project Red tracker](https://zemanium.com/fervo-project-red) scores a registered forecast of one well pair against the regulator record every month.
+- Power per well. Wells in superhot rock above 375 °C could deliver 30 to 50 MW each against about 10 today, according to ARPA-E. Their steel casing is the limit; that is our work, described in the [superhot rock guide](https://noumenaenergy.com/guides/superhot-rock-geothermal).
+- Cooling. Wider, even flow through more fractures uses more rock and slows cooling. Our [Project Red tracker](https://noumenaenergy.com/fervo-project-red) scores a registered forecast of one well pair against the regulator record every month.
 
-The companies doing this work are listed in our [guide to geothermal companies](https://zemanium.com/guides/geothermal-companies).
+The companies doing this work are listed in our [guide to geothermal companies](https://noumenaenergy.com/guides/geothermal-companies).
 
 06 / Questions
 
@@ -139,9 +139,9 @@ Stimulating rock for enhanced systems can trigger earthquakes. A government-appo
 10. ARPA-E, [SUPERHOT program](https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/superhot), read 20 November 2026.
 11. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026. Measured, operator-reported.
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal energy pros and cons, with the numbers behind each", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal energy pros and cons, with the numbers behind each", Noumena Energy, 27 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-energy-pros-and-cons
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-energy-pros-and-cons
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

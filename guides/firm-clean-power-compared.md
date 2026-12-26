@@ -1,4 +1,4 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 24 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 24 November 2026
 
 # The energy source of the future, compared: geothermal, fission, fusion and space solar.
 
@@ -31,7 +31,7 @@ Large conventional reactors, hydropower and conventional geothermal already deli
 - **Status, November 2026:** operating. Fervo reports 900 MW contracted and more than 4 GW in development.
 - **Unit size:** about 33 MW per Cape Station unit; first phase about 100 MW.
 - **First power from the new design:** 24 September 2026, Cape Station, Utah.
-- **Sources:** [[1]](https://zemanium.com/guides/firm-clean-power-compared#s1), [Project Red tracker](https://zemanium.com/fervo-project-red)
+- **Sources:** [[1]](https://noumenaenergy.com/guides/firm-clean-power-compared#s1), [Project Red tracker](https://noumenaenergy.com/fervo-project-red)
 
 ### Small modular fission (SMR)
 
@@ -41,7 +41,7 @@ Large conventional reactors, hydropower and conventional geothermal already deli
 - **Status, November 2026:** the US Nuclear Regulatory Commission approved NuScale's 77 MWe module design in May 2025; Ontario Power Generation is building the first BWRX-300 at Darlington.
 - **Unit size:** 77 MWe per NuScale module; BWRX-300 is a 300 MWe class reactor.
 - **First power from the new design:** not yet in North America.
-- **Sources:** [[2]](https://zemanium.com/guides/firm-clean-power-compared#s2), [[3]](https://zemanium.com/guides/firm-clean-power-compared#s3)
+- **Sources:** [[2]](https://noumenaenergy.com/guides/firm-clean-power-compared#s2), [[3]](https://noumenaenergy.com/guides/firm-clean-power-compared#s3)
 
 ### Fusion
 
@@ -51,7 +51,7 @@ Large conventional reactors, hydropower and conventional geothermal already deli
 - **Status, November 2026:** Helion is building a plant in Malaga, Washington, under a Microsoft contract for at least 50 MW, with initial operation targeted for 2028. Commonwealth Fusion Systems plans its ARC plant in Virginia for the early 2030s.
 - **Unit size:** at least 50 MW (Helion contract); about 400 MW (ARC).
 - **First power from the new design:** targeted 2028 (Helion), early 2030s (CFS).
-- **Sources:** [[4]](https://zemanium.com/guides/firm-clean-power-compared#s4), [[5]](https://zemanium.com/guides/firm-clean-power-compared#s5)
+- **Sources:** [[4]](https://noumenaenergy.com/guides/firm-clean-power-compared#s4), [[5]](https://noumenaenergy.com/guides/firm-clean-power-compared#s5)
 
 ### Space-based solar
 
@@ -61,17 +61,17 @@ Large conventional reactors, hydropower and conventional geothermal already deli
 - **Status, November 2026:** Caltech's MAPLE experiment transmitted power wirelessly in orbit and detected it on Earth on 3 March 2023. Aetherflux announced a first orbital demonstration for 2026.
 - **Unit size:** kilowatt-class demonstrations.
 - **First power from the new design:** no grid power yet.
-- **Sources:** [[6]](https://zemanium.com/guides/firm-clean-power-compared#s6), [[7]](https://zemanium.com/guides/firm-clean-power-compared#s7)
+- **Sources:** [[6]](https://noumenaenergy.com/guides/firm-clean-power-compared#s6), [[7]](https://noumenaenergy.com/guides/firm-clean-power-compared#s7)
 
 03 / Buyers
 
 ## Who is buying firm clean power for data centers?
 
-- Google and NV Energy: 115 MW of enhanced geothermal from Fervo's Corsac Station under Nevada's Clean Transition Tariff [[8]](https://zemanium.com/guides/firm-clean-power-compared#s8).
-- Google and NV Energy: a geothermal portfolio contract with Ormat for up to 150 MW, signed in 2026 [[9]](https://zemanium.com/guides/firm-clean-power-compared#s9).
-- Microsoft and Helion: at least 50 MW of fusion power from 2028, under a 2023 agreement [[4]](https://zemanium.com/guides/firm-clean-power-compared#s4).
+- Google and NV Energy: 115 MW of enhanced geothermal from Fervo's Corsac Station under Nevada's Clean Transition Tariff [[8]](https://noumenaenergy.com/guides/firm-clean-power-compared#s8).
+- Google and NV Energy: a geothermal portfolio contract with Ormat for up to 150 MW, signed in 2026 [[9]](https://noumenaenergy.com/guides/firm-clean-power-compared#s9).
+- Microsoft and Helion: at least 50 MW of fusion power from 2028, under a 2023 agreement [[4]](https://noumenaenergy.com/guides/firm-clean-power-compared#s4).
 
-Geothermal is the one of the three with plants already producing. Every signed corporate deal (Google, Meta, Switch) sits in our [geothermal power for data centers guide](https://zemanium.com/guides/geothermal-data-centers), and we publish the operating record and forecasts that buyers and lenders use to judge how long that output lasts: [listed producers](https://zemanium.com/guides/geothermal-stocks), [the Project Red tracker](https://zemanium.com/fervo-project-red) and [cost per megawatt-hour](https://zemanium.com/guides/geothermal-electricity-cost).
+Geothermal is the one of the three with plants already producing. Every signed corporate deal (Google, Meta, Switch) sits in our [geothermal power for data centers guide](https://noumenaenergy.com/guides/geothermal-data-centers), and we publish the operating record and forecasts that buyers and lenders use to judge how long that output lasts: [listed producers](https://noumenaenergy.com/guides/geothermal-stocks), [the Project Red tracker](https://noumenaenergy.com/fervo-project-red) and [cost per megawatt-hour](https://noumenaenergy.com/guides/geothermal-electricity-cost).
 
 04 / Questions
 
@@ -107,9 +107,9 @@ Solar panels in orbit collect sunlight and beam the energy to receivers on the g
 8. Google, [clean energy partnership with NV Energy](https://web.archive.org/web/20250625053858/https:/blog.google/outreach-initiatives/sustainability/google-clean-energy-partnership), 11 June 2024 (archived).
 9. Ormat Technologies, [geothermal portfolio PPA of up to 150 MW for Google through NV Energy](https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-the-Signing-of-Geothermal-Portfolio-PPA-of-Up-to-150-MW-to-Support-Googles-Data-Center-Operations-Through-NV-Energy/default.aspx), February 2026.
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The energy source of the future, compared", Zemanium, 24 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The energy source of the future, compared", Noumena Energy, 24 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/firm-clean-power-compared
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/firm-clean-power-compared
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

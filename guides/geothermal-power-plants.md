@@ -1,18 +1,18 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 27 November 2026
 
 # Geothermal power plants: how they work, the three types, and what they produce.
 
 A geothermal power plant brings hot water or steam up through wells, uses it to spin a turbine, and sends the cooled water back underground. There are three types: dry steam plants use steam straight from the ground, flash plants boil high-pressure hot water into steam, and binary plants pass the heat to a second fluid that boils at a lower temperature. The world had 17,173 MW of geothermal power capacity at the end of 2025, and the US fleet ran at a 65.9% capacity factor.
 
-Plant types and figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, formerly NREL), ThinkGeoEnergy and Calpine. Nevada plant output is measured and operator-reported to the Nevada Division of Minerals. Work-per-kilogram figures are Zemanium model results, labelled [MODEL].
+Plant types and figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, formerly NREL), ThinkGeoEnergy and Calpine. Nevada plant output is measured and operator-reported to the Nevada Division of Minerals. Work-per-kilogram figures are Noumena Energy model results, labelled [MODEL].
 
 01 / Mechanism
 
 ## How does a geothermal power plant work?
 
-![Diagram of how a geothermal power plant works: a production well brings hot water and steam from the reservoir, a separator splits off the steam, the steam spins a turbine and generator, a condenser and cooling tower turn it back into water, and an injection well returns the water to the reservoir](https://zemanium.com/assets/charts/geothermal-power-plant-diagram.svg)
+![Diagram of how a geothermal power plant works: a production well brings hot water and steam from the reservoir, a separator splits off the steam, the steam spins a turbine and generator, a condenser and cooling tower turn it back into water, and an injection well returns the water to the reservoir](https://noumenaenergy.com/assets/charts/geothermal-power-plant-diagram.svg)
 
-A flash geothermal power plant, the most common type. Binary plants swap the separator for a heat exchanger and a second working fluid. Not to scale. Free to reuse under CC BY 4.0 with credit to Zemanium.
+A flash geothermal power plant, the most common type. Binary plants swap the separator for a heat exchanger and a second working fluid. Not to scale. Free to reuse under CC BY 4.0 with credit to Noumena Energy.
 
 1. Production wells reach a reservoir of hot water or steam, or hot rock that engineers have made permeable. The EIA notes that plants use water or steam at 300 to 700 °F and that some wells go as deep as about 2 miles.
 2. The fluid rises to the surface under its own pressure or with a downhole pump.
@@ -24,7 +24,7 @@ Nothing burns, and the heat does not depend on weather, so a geothermal plant ru
 
 ### How is geothermal energy produced?
 
-Geothermal energy comes from deep inside the Earth, produced by the slow breakdown of radioactive particles, a process that happens naturally in all rocks, by the EIA's account. The heat flows up through the crust, so the deeper you go, the hotter the rock. Where it meets water in permeable rock it forms a reservoir of hot water or steam, and a power plant turns that into electricity in the steps above. How fast rock heats with depth is in our [geothermal gradient guide](https://zemanium.com/guides/geothermal-gradient), and where the heat lies shallowest is on our [geothermal map](https://zemanium.com/guides/geothermal-map).
+Geothermal energy comes from deep inside the Earth, produced by the slow breakdown of radioactive particles, a process that happens naturally in all rocks, by the EIA's account. The heat flows up through the crust, so the deeper you go, the hotter the rock. Where it meets water in permeable rock it forms a reservoir of hot water or steam, and a power plant turns that into electricity in the steps above. How fast rock heats with depth is in our [geothermal gradient guide](https://noumenaenergy.com/guides/geothermal-gradient), and where the heat lies shallowest is on our [geothermal map](https://noumenaenergy.com/guides/geothermal-map).
 
 02 / Types
 
@@ -57,16 +57,16 @@ The useful work a kilogram of geothermal fluid can deliver rises steeply with it
 
 [MODEL] · IAPWS water properties · 27 November 2026
 
-Moving from 200 °C to 400 °C more than triples the work per kilogram, so each well powers more of the plant. That is the case for [superhot rock geothermal](https://zemanium.com/guides/superhot-rock-geothermal). How deep that heat lies is in our [geothermal gradient guide](https://zemanium.com/guides/geothermal-gradient), and what the wells cost is in the [wells guide](https://zemanium.com/guides/geothermal-wells).
+Moving from 200 °C to 400 °C more than triples the work per kilogram, so each well powers more of the plant. That is the case for [superhot rock geothermal](https://noumenaenergy.com/guides/superhot-rock-geothermal). How deep that heat lies is in our [geothermal gradient guide](https://noumenaenergy.com/guides/geothermal-gradient), and what the wells cost is in the [wells guide](https://noumenaenergy.com/guides/geothermal-wells).
 
 04 / New plants
 
 ## Enhanced and closed-loop geothermal plants.
 
-- Enhanced geothermal systems make a reservoir in hot rock that lacks water or cracks, by opening fractures and circulating water between wells. Fervo Energy's Cape Station in Utah sent first power on 24 September 2026. More in our [enhanced geothermal guide](https://zemanium.com/guides/enhanced-geothermal-systems).
-- Closed-loop systems circulate a fluid through sealed wells and take heat by conduction, with no fracturing. Eavor's plant at Geretsried, Germany, has sent power to the grid since December 2025, and its loop circulates by thermosiphon without a pump after start-up, by the company's account. More in our [closed-loop geothermal guide](https://zemanium.com/guides/closed-loop-geothermal).
+- Enhanced geothermal systems make a reservoir in hot rock that lacks water or cracks, by opening fractures and circulating water between wells. Fervo Energy's Cape Station in Utah sent first power on 24 September 2026. More in our [enhanced geothermal guide](https://noumenaenergy.com/guides/enhanced-geothermal-systems).
+- Closed-loop systems circulate a fluid through sealed wells and take heat by conduction, with no fracturing. Eavor's plant at Geretsried, Germany, has sent power to the grid since December 2025, and its loop circulates by thermosiphon without a pump after start-up, by the company's account. More in our [closed-loop geothermal guide](https://noumenaenergy.com/guides/closed-loop-geothermal).
 
-Both still run a flash or binary plant on the surface. The companies building them are in our [guide to geothermal companies](https://zemanium.com/guides/geothermal-companies).
+Both still run a flash or binary plant on the surface. The companies building them are in our [guide to geothermal companies](https://noumenaenergy.com/guides/geothermal-companies).
 
 05 / World
 
@@ -86,7 +86,7 @@ Both still run a flash or binary plant on the surface. The companies building th
 | Japan | 607 MW |
 | World | 17,173 MW in 35 countries |
 
-Source: ThinkGeoEnergy, January 2026. The largest single complex is [The Geysers](https://zemanium.com/projects/the-geysers) in California: 13 plants operated by [Calpine](https://zemanium.com/companies/calpine), with a capacity of about 725 MW by Calpine's account. Where the underground heat lies shallowest is on our [geothermal map](https://zemanium.com/guides/geothermal-map).
+Source: ThinkGeoEnergy, January 2026. The largest single complex is [The Geysers](https://noumenaenergy.com/projects/the-geysers) in California: 13 plants operated by [Calpine](https://noumenaenergy.com/companies/calpine), with a capacity of about 725 MW by Calpine's account. Where the underground heat lies shallowest is on our [geothermal map](https://noumenaenergy.com/guides/geothermal-map).
 
 06 / Record
 
@@ -126,7 +126,7 @@ Nevada is the one US state that publishes monthly output for every geothermal pl
 | SBH | | 2009 | 101.6 | none |
 | STB1/1A | Steamboat | 2009 | none | none |
 
-Measured, operator-reported. Every plant's output for every year since 2009 is in [one JSON file](https://zemanium.com/data/nevada-plant-output.json), CC BY 4.0, and our [MCP server](https://zemanium.com/open/#agents) returns it to AI agents through the tool get_nevada_plant_output. The produced temperature of each field, year by year, is in our guide [is geothermal energy renewable](https://zemanium.com/guides/is-geothermal-energy-renewable), and the monthly record of Fervo's Project Red is on the [Project Red tracker](https://zemanium.com/fervo-project-red).
+Measured, operator-reported. Every plant's output for every year since 2009 is in [one JSON file](https://noumenaenergy.com/data/nevada-plant-output.json), CC BY 4.0, and our [MCP server](https://noumenaenergy.com/open/#agents) returns it to AI agents through the tool get_nevada_plant_output. The produced temperature of each field, year by year, is in our guide [is geothermal energy renewable](https://noumenaenergy.com/guides/is-geothermal-energy-renewable), and the monthly record of Fervo's Project Red is on the [Project Red tracker](https://noumenaenergy.com/fervo-project-red).
 
 07 / Questions
 
@@ -162,7 +162,7 @@ Geothermal plants convert about 12% of the heat they draw from the ground into e
 
 ### Are geothermal power plants bad for the environment?
 
-Their footprint is small. Over their life they emit a median 37 g of CO2-equivalent per kWh, against 486 for natural gas, by NLR's 2021 review, and they scrub hydrogen sulfide and reinject their water. Our guide to the [environmental impacts of geothermal energy](https://zemanium.com/guides/geothermal-environmental-impacts) has the full data.
+Their footprint is small. Over their life they emit a median 37 g of CO2-equivalent per kWh, against 486 for natural gas, by NLR's 2021 review, and they scrub hydrogen sulfide and reinject their water. Our guide to the [environmental impacts of geothermal energy](https://noumenaenergy.com/guides/geothermal-environmental-impacts) has the full data.
 
 08 / Sources
 
@@ -177,11 +177,11 @@ Their footprint is small. Over their life they emit a median 37 g of CO2-equival
 7. Fervo Energy, [first power at Cape Station](https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-achieves-first-power-cape-station-landmark-moment), 24 September 2026. Company statement.
 8. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026, sheet MonthlyMWH. Measured, operator-reported.
 9. S. J. Zarrouk and H. Moon, [Efficiency of geothermal power plants: a worldwide review](https://ui.adsabs.harvard.edu/abs/2014Geoth..51..142Z/abstract), Geothermics 51, 2014; National Laboratory of the Rockies, [Life Cycle Greenhouse Gas Emissions from Electricity Generation: Update](https://docs.nlr.gov/docs/fy21osti/80580.pdf), 2021.
-10. Zemanium, physics of deep geothermal power, flow exergy on IAPWS water properties, registered and time-stamped before the run, 27 November 2026. [MODEL].
+10. Noumena Energy, physics of deep geothermal power, flow exergy on IAPWS water properties, registered and time-stamped before the run, 27 November 2026. [MODEL].
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal power plants: how they work, the three types, and what they produce", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal power plants: how they work, the three types, and what they produce", Noumena Energy, 27 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-power-plants
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-power-plants
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

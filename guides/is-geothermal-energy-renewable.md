@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 24 November 2026, updated 17 December 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 24 November 2026, updated 17 December 2026
 
 # Is geothermal energy renewable? What the field records show.
 
 Yes. Geothermal energy is renewable because the Earth keeps producing heat inside it, as the US Energy Information Administration puts it. A single reservoir can still cool when a plant draws heat faster than the rock refills it, and Nevada's public well records show how fast that happens, field by field.
 
-Field temperatures and plant output are measured and operator-reported to the Nevada Division of Minerals. Flow-weighted means are computed by Zemanium from that record.
+Field temperatures and plant output are measured and operator-reported to the Nevada Division of Minerals. Flow-weighted means are computed by Noumena Energy from that record.
 
 01 / Answer
 
@@ -18,9 +18,9 @@ The oldest fields are the proof. Larderello in Tuscany first made electricity in
 
 | Field | Power since | Running today |
 |---|---|---|
-| [Larderello, Italy](https://zemanium.com/projects/larderello) | 1904 (first commercial plant 1913) | about 0.8 GW, Enel Green Power |
-| [The Geysers, California](https://zemanium.com/projects/the-geysers) | 1960 | 13 dry-steam plants, about 725 MW, Calpine |
-| [Nevada, all fields](https://zemanium.com/guides/is-geothermal-energy-renewable#record) | field records from 2009 | 5,031 GWh in 2025 against 5,044 GWh in 2019 |
+| [Larderello, Italy](https://noumenaenergy.com/projects/larderello) | 1904 (first commercial plant 1913) | about 0.8 GW, Enel Green Power |
+| [The Geysers, California](https://noumenaenergy.com/projects/the-geysers) | 1960 | 13 dry-steam plants, about 725 MW, Calpine |
+| [Nevada, all fields](https://noumenaenergy.com/guides/is-geothermal-energy-renewable#record) | field records from 2009 | 5,031 GWh in 2025 against 5,044 GWh in 2019 |
 
 02 / Mechanism
 
@@ -30,7 +30,7 @@ The oldest fields are the proof. Larderello in Tuscany first made electricity in
 2. Hot water or steam rises to the surface and drives a turbine, directly or through a second fluid in a binary plant.
 3. The cooled water goes back down an injection well and heats up again in the rock.
 
-Because nothing burns and the loop runs in any weather, a geothermal plant delivers power around the clock. The three plant types, dry steam, flash and binary, are explained in our [guide to geothermal power plants](https://zemanium.com/guides/geothermal-power-plants). [Enhanced geothermal systems](https://zemanium.com/guides/enhanced-geothermal-systems) build the same loop in hot rock that has no natural water or cracks.
+Because nothing burns and the loop runs in any weather, a geothermal plant delivers power around the clock. The three plant types, dry steam, flash and binary, are explained in our [guide to geothermal power plants](https://noumenaenergy.com/guides/geothermal-power-plants). [Enhanced geothermal systems](https://noumenaenergy.com/guides/enhanced-geothermal-systems) build the same loop in hot rock that has no natural water or cracks.
 
 03 / Record
 
@@ -59,9 +59,9 @@ Nevada publishes the monthly temperature of every producing geothermal well. Acr
 | Stillwater (STW) | 2009 | 270 °F | 297 °F | +27 °F |
 | Beowawe (BEO) | 2012 | 274 °F | 324 °F | +50 °F |
 
-A field's mean also moves when operators add or retire wells, so this table shows the produced fluid, not the rock alone. The yearly values for every field are in [one JSON file](https://zemanium.com/data/nevada-field-temperature.json), CC BY 4.0.
+A field's mean also moves when operators add or retire wells, so this table shows the produced fluid, not the rock alone. The yearly values for every field are in [one JSON file](https://noumenaenergy.com/data/nevada-field-temperature.json), CC BY 4.0.
 
-The clearest single well-pair record is Fervo's Project Red, which went from a 347 °F plateau in 2024 to 316 °F in July 2026. [See the monthly tracker](https://zemanium.com/fervo-project-red).
+The clearest single well-pair record is Fervo's Project Red, which went from a 347 °F plateau in 2024 to 316 °F in July 2026. [See the monthly tracker](https://noumenaenergy.com/fervo-project-red).
 
 04 / Practice
 
@@ -70,7 +70,7 @@ The clearest single well-pair record is Fervo's Project Red, which went from a 3
 - **Reinjection.** Sending the used water back keeps reservoir pressure up and returns the fluid for reheating. Most plants reinject, according to the EIA.
 - **Well spacing.** Injection wells placed far enough from producers give the water more rock to heat it before it returns.
 - **Makeup wells.** When a well cools, operators drill a new one into hotter rock nearby.
-- **Even flow.** In enhanced systems, spreading flow across many fractures uses more rock and slows cooling. Our [reservoir explorer](https://zemanium.com/demo/) shows the effect.
+- **Even flow.** In enhanced systems, spreading flow across many fractures uses more rock and slows cooling. Our [reservoir explorer](https://noumenaenergy.com/demo/) shows the effect.
 
 05 / Trade-offs
 
@@ -83,7 +83,7 @@ The clearest single well-pair record is Fervo's Project Red, which went from a 3
 | Most plants send their water back underground, per the EIA | Single reservoirs can cool over a plant's life |
 | Fuel cost is zero | Stimulation can trigger small earthquakes |
 
-Our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost) shows what geothermal electricity costs per megawatt-hour and which inputs move it.
+Our [cost guide](https://noumenaenergy.com/guides/geothermal-electricity-cost) shows what geothermal electricity costs per megawatt-hour and which inputs move it.
 
 06 / Questions
 
@@ -113,9 +113,9 @@ Plants commonly run for decades, with wells replaced or added as fields cool. Ou
 2. US Energy Information Administration, [Geothermal energy and the environment](https://www.eia.gov/energyexplained/geothermal/geothermal-energy-and-the-environment.php), read 24 November 2026.
 3. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026. Measured, operator-reported.
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Is geothermal energy renewable? What the field records show", Zemanium, 24 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Is geothermal energy renewable? What the field records show", Noumena Energy, 24 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/is-geothermal-energy-renewable
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/is-geothermal-energy-renewable
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

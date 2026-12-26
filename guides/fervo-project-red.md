@@ -4,7 +4,7 @@ Tracker · Toni Zemani · updated 24 December 2026
 
 Project Red, Fervo Energy's pilot well pair in Nevada, produced 316 °F at the wellhead in July 2026, down from a 347 °F plateau in 2024, according to the Nevada regulator's monthly record. We registered a forecast for every month to December 2027 and score it here as each new month is published.
 
-Monthly values are measured and operator-reported to the Nevada Division of Minerals, copied without changes. The forecast is [MODEL], frozen and time-stamped on 19 November 2026. Independent analysis from public records; not investment advice. Zemanium holds no position in any security.
+Monthly values are measured and operator-reported to the Nevada Division of Minerals, copied without changes. The forecast is [MODEL], frozen and time-stamped on 19 November 2026. Independent analysis from public records; not investment advice. Noumena Energy holds no position in any security.
 
 01 / Record
 
@@ -12,9 +12,9 @@ Monthly values are measured and operator-reported to the Nevada Division of Mine
 
 The producing well delivered 343 to 347 °F through most of 2024 and 2025. From December 2025 the monthly mean fell every month: 342, 341, 338, 336, 334 and 332 °F in May 2026. June read 242 °F in a month with 32% less production, and July read 316 °F.
 
-![Line chart of Project Red's monthly wellhead temperature from December 2023 to July 2026, followed by the shaded forecast band to December 2027](https://zemanium.com/assets/charts/project-red-record.svg)
+![Line chart of Project Red's monthly wellhead temperature from December 2023 to July 2026, followed by the shaded forecast band to December 2027](https://noumenaenergy.com/assets/charts/project-red-record.svg)
 
-Chart free to reuse under CC BY 4.0 with credit to Zemanium. Months under 1 million gallons or below 230 °F are left off the line and kept in the table and data file.
+Chart free to reuse under CC BY 4.0 with credit to Noumena Energy. Months under 1 million gallons or below 230 °F are left off the line and kept in the table and data file.
 
 | Month | Wellhead temperature | Produced, million gallons | Injection temperature |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Morpheus Research, a short seller, published a report on Fervo Energy on 6 Octob
 | That water was lost to subsurface leak-off | the pair sits inside an operating field with seven other producers and six other injectors | the monthly record cannot say where it went |
 | A magnitude 3.1 earthquake at Cape Station in September 2026 | ml 3.13 on 12 September 2026, 16 km northeast of Milford, Utah ([USGS catalogue](https://earthquake.usgs.gov/fdsnws/event/1/)) | the event is in the catalogue; its cause cannot be read from it |
 
-The report extrapolates 24 °F a year from six months. Our forecast, registered on 19 November 2026 before the regulator published any later month, calls 28 to 33 °F of further decline from August 2026 to August 2027 ([MODEL]). The next Nevada workbook scores both numbers. Readings here concern each number against the record; none is a statement about anyone's intent or about the value of any security, and Zemanium holds no position in FRVO.
+The report extrapolates 24 °F a year from six months. Our forecast, registered on 19 November 2026 before the regulator published any later month, calls 28 to 33 °F of further decline from August 2026 to August 2027 ([MODEL]). The next Nevada workbook scores both numbers. Readings here concern each number against the record; none is a statement about anyone's intent or about the value of any security, and Noumena Energy holds no position in FRVO.
 
 06 / Questions
 
@@ -103,7 +103,7 @@ Yes, on the regulator's monthly wellhead metric. The record held 344 to 347 °F 
 
 ### Why is Fervo stock down?
 
-Fervo Energy listed on Nasdaq as FRVO on 13 May 2026 after pricing its offering at $27 a share. The shares fell after Morpheus Research's short report of 6 October 2026, which cited Project Red's temperature and water record, and closed as low as $7.79 on 5 November. Every Nevada number in that report reproduces; two of its readings go further than the record. The claim-by-claim check is [above](https://zemanium.com/fervo-project-red#short-report), and the share-price timeline is in our [Fervo stock guide](https://zemanium.com/guides/fervo-energy#fall).
+Fervo Energy listed on Nasdaq as FRVO on 13 May 2026 after pricing its offering at $27 a share. The shares fell after Morpheus Research's short report of 6 October 2026, which cited Project Red's temperature and water record, and closed as low as $7.79 on 5 November. Every Nevada number in that report reproduces; two of its readings go further than the record. The claim-by-claim check is [above](https://noumenaenergy.com/fervo-project-red#short-report), and the share-price timeline is in our [Fervo stock guide](https://noumenaenergy.com/guides/fervo-energy#fall).
 
 ### What does Project Red mean for Cape Station?
 
@@ -117,19 +117,19 @@ On the 7th of each month after the Nevada Division of Minerals publishes a new w
 
 ## Data and tools for people and agents.
 
-- [Project Red monthly record (JSON)](https://zemanium.com/data/project-red-monthly.json) and [registered forecast (JSON)](https://zemanium.com/data/project-red-forecast.json). CC BY 4.0.
-- MCP server for AI agents: `https://zemanium.com/mcp`. Tools return the record, the forecast, Nevada plant output and geothermal cost cases.
+- [Project Red monthly record (JSON)](https://noumenaenergy.com/data/project-red-monthly.json) and [registered forecast (JSON)](https://noumenaenergy.com/data/project-red-forecast.json). CC BY 4.0.
+- MCP server for AI agents: `https://noumenaenergy.com/mcp`. Tools return the record, the forecast, Nevada plant output and geothermal cost cases.
 - [Forecast and audit repository](https://github.com/tonizemani2/forecast-audit): one command reproduces the fit, the water balance and the audit. DOI 10.5281/zenodo.24396505.
-- [Geothermal stocks](https://zemanium.com/guides/geothermal-stocks): every listed producer, with the Nevada plant record.
+- [Geothermal stocks](https://noumenaenergy.com/guides/geothermal-stocks): every listed producer, with the Nevada plant record.
 
-Need a scorecard for another project? Write to [toni@zemanium.com](mailto:toni@zemanium.com).
+Need a scorecard for another project? Write to [toni@noumenaenergy.com](mailto:toni@noumenaenergy.com).
 
 08 / Sources
 
 ## Sources.
 
 1. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026. Measured, operator-reported.
-2. Zemanium, [Forecast and audit record v1](https://github.com/tonizemani2/forecast-audit), registered 19 November 2026, [doi:10.5281/zenodo.24396505](https://doi.org/10.5281/zenodo.24396505).
+2. Noumena Energy, [Forecast and audit record v1](https://github.com/tonizemani2/forecast-audit), registered 19 November 2026, [doi:10.5281/zenodo.24396505](https://doi.org/10.5281/zenodo.24396505).
 3. Fervo Energy, [pricing of its upsized initial public offering](https://fervoenergy.com/fervo-energy-announces-pricing-of-its-upsized-initial-public-offering), 12 May 2026. Company statement.
 4. Fervo Energy, [first power at Cape Station](https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-achieves-first-power-cape-station-landmark-moment), 24 September 2026. Company statement.
 5. Fervo Energy, [two years of production data](https://fervoenergy.com/enhanced-geothermal-has-been-proven-at-scale-heres-what-two-years-of-production-data-show/), 13 April 2026. Company statement.
@@ -138,9 +138,9 @@ Need a scorecard for another project? Write to [toni@zemanium.com](mailto:toni@z
 8. Fercho et al., [Stanford Geothermal Workshop 2023](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2023/Fercho.pdf), p. 15.
 9. US Geological Survey, [earthquake catalogue](https://earthquake.usgs.gov/fdsnws/event/1/) (University of Utah network), M 2.0 and above within 20 km of Cape Station, read 19 November 2026.
 
-Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Fervo Project Red: the monthly record against our registered forecast", Zemanium, 24 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text, tables and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Fervo Project Red: the monthly record against our registered forecast", Noumena Energy, 24 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/fervo-project-red
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/fervo-project-red
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

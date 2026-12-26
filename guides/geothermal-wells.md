@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 27 November 2026
 
 # Geothermal wells: how deep they go, what they cost and how long they last.
 
 Geothermal power wells reach 1.5 to 2.5 kilometres for a typical conventional plant and 3 to 7 kilometres for deep enhanced geothermal, by the national laboratories' cost baseline. Drilling one costs millions of dollars: Fervo Energy's Cape Station wells fell from $9.4 million to $4.8 million each. They produce for decades, while the water they bring up slowly cools; in Nevada's public record the median field ran about 1.9 °F cooler each year.
 
-Drilling figures come from the National Laboratory of the Rockies (NLR, formerly NREL) and company statements, labelled as such. Field temperatures are measured and operator-reported to the Nevada Division of Minerals; yearly rates are computed by Zemanium from that record.
+Drilling figures come from the National Laboratory of the Rockies (NLR, formerly NREL) and company statements, labelled as such. Field temperatures are measured and operator-reported to the Nevada Division of Minerals; yearly rates are computed by Noumena Energy from that record.
 
 01 / In brief
 
@@ -54,7 +54,7 @@ At $346.45 a foot, Cape Station 6 cost about $4.6 million to drill, before compl
 
 Casing and cementing alone make up 30% to 40% or more of a well's cost, according to the US Department of Energy. And not every well finds what it is drilled for: NLR's baseline assumes 60% of exploration wells at a new conventional site succeed.
 
-Our [well cost calculator](https://zemanium.com/geothermal-well-cost) prices a well at any depth and rate, with the depth to 200 °C in seven US states. How wells are drilled and who drills them is in our [geothermal drilling guide](https://zemanium.com/guides/geothermal-drilling). What well costs do to the price of power is in our [cost guide](https://zemanium.com/guides/geothermal-electricity-cost), and the [LCOE calculator](https://zemanium.com/lcoe-calculator) turns any capital cost into dollars per megawatt-hour.
+Our [well cost calculator](https://noumenaenergy.com/geothermal-well-cost) prices a well at any depth and rate, with the depth to 200 °C in seven US states. How wells are drilled and who drills them is in our [geothermal drilling guide](https://noumenaenergy.com/guides/geothermal-drilling). What well costs do to the price of power is in our [cost guide](https://noumenaenergy.com/guides/geothermal-electricity-cost), and the [LCOE calculator](https://noumenaenergy.com/lcoe-calculator) turns any capital cost into dollars per megawatt-hour.
 
 04 / Lifespan
 
@@ -77,9 +77,9 @@ Nevada publishes the monthly temperature of every producing geothermal well. We 
 | Dixie Valley (DXV) | 2012 to 2025 | 330 °F | 330 °F | 0.0 °F |
 | Stillwater (STW) | 2009 to 2025 | 270 °F | 297 °F | +1.7 °F |
 
-The median of all 18 fields is a change of about -1.9 °F per year. A field's mean also moves when operators add or retire wells, so these figures describe the produced water, not the rock alone. All 18 fields are in our guide [is geothermal energy renewable](https://zemanium.com/guides/is-geothermal-energy-renewable), and every yearly value is in [one JSON file](https://zemanium.com/data/nevada-field-temperature.json), CC BY 4.0.
+The median of all 18 fields is a change of about -1.9 °F per year. A field's mean also moves when operators add or retire wells, so these figures describe the produced water, not the rock alone. All 18 fields are in our guide [is geothermal energy renewable](https://noumenaenergy.com/guides/is-geothermal-energy-renewable), and every yearly value is in [one JSON file](https://noumenaenergy.com/data/nevada-field-temperature.json), CC BY 4.0.
 
-The clearest single well-pair record is Fervo's Project Red, which went from 347 °F at its 2024 plateau to 316 °F in July 2026. Our [Project Red tracker](https://zemanium.com/fervo-project-red) scores a forecast of it, registered on 19 November 2026, against the regulator's record every month.
+The clearest single well-pair record is Fervo's Project Red, which went from 347 °F at its 2024 plateau to 316 °F in July 2026. Our [Project Red tracker](https://noumenaenergy.com/fervo-project-red) scores a forecast of it, registered on 19 November 2026, against the regulator's record every month.
 
 05 / Integrity
 
@@ -87,13 +87,13 @@ The clearest single well-pair record is Fervo's Project Red, which went from 347
 
 The steel and cement. A well heats when it produces and cools when cold water is pumped in or the well is shut in, and each cycle stresses the casing and its couplings. A 2018 review of 20 high-temperature wells found that most well failures came from thermal stress during quenching or the start of production. Iceland's IDDP-2 had its production casing damaged between 2,307 and 2,380 m, presumably by repeated heating and cooling. Downhole electronics stop working near 210 to 225 °C.
 
-That is our field. We are designing [Durandal, a casing joint for wells at 450 to 500 °C](https://zemanium.com/superhot-casing-joint). For multi-stage enhanced geothermal wells we build [Maelstrom](https://zemanium.com/geothermal-flow-control), an all-metal sub on each stage that holds back the fracture that runs cold. The [superhot rock guide](https://zemanium.com/guides/superhot-rock-geothermal) has the record and the sources.
+That is our field. We are designing [Durandal, a casing joint for wells at 450 to 500 °C](https://noumenaenergy.com/superhot-casing-joint). For multi-stage enhanced geothermal wells we build [Maelstrom](https://noumenaenergy.com/geothermal-flow-control), an all-metal sub on each stage that holds back the fracture that runs cold. The [superhot rock guide](https://noumenaenergy.com/guides/superhot-rock-geothermal) has the record and the sources.
 
 06 / Heat pumps
 
 ## Geothermal heat pump wells are a different thing.
 
-A home or office geothermal heat pump uses the steady temperature a few hundred feet down; it makes no electricity. For a vertical system, holes about 4 inches across are drilled about 20 feet apart and 100 to 400 feet deep, according to the US Department of Energy. The shallowest power well in the table above goes more than 20 times deeper. The loops that go into those holes are explained in our guide to [closed-loop geothermal](https://zemanium.com/guides/closed-loop-geothermal).
+A home or office geothermal heat pump uses the steady temperature a few hundred feet down; it makes no electricity. For a vertical system, holes about 4 inches across are drilled about 20 feet apart and 100 to 400 feet deep, according to the US Department of Energy. The shallowest power well in the table above goes more than 20 times deeper. The loops that go into those holes are explained in our guide to [closed-loop geothermal](https://noumenaenergy.com/guides/closed-loop-geothermal).
 
 07 / Questions
 
@@ -139,9 +139,9 @@ Power plants use water or steam at 300 to 700 °F, according to the EIA. Cape St
 10. Fervo Energy authors, [Cape Station production test preprint](https://eartharxiv.org/repository/object/7665/download/14559/), EarthArXiv.
 11. Nevada Division of Minerals, [Geothermal Production and Well Data](https://data-ndom.opendata.arcgis.com/pages/oilgasandgeothermalproduction), workbook of 29 September 2026. Measured, operator-reported.
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal wells: how deep they go, what they cost and how long they last", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Geothermal wells: how deep they go, what they cost and how long they last", Noumena Energy, 27 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-wells
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-wells
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

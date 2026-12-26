@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite it as below."
-title: "Zemanium open geothermal research: guides, simulation records and a power-cost model"
+title: "Noumena Energy open geothermal research: guides, simulation records and a power-cost model"
 date-released: "2026-11-20"
 type: dataset
-url: "https://zemanium.com/open/"
+url: "https://noumenaenergy.com/open/"
 repository-code: "https://github.com/tonizemani2/zemanium-open"
 authors:
   - family-names: Zemani

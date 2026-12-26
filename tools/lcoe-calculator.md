@@ -1,4 +1,4 @@
-Tool · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 27 November 2026
+Tool · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 27 November 2026
 
 # LCOE calculator: the levelized cost of energy of any power plant.
 
@@ -42,7 +42,7 @@ Change any field and the result updates. Plant size changes the totals, not the 
 
 The calculator needs JavaScript. The formula below gives the same result by hand.
 
-For geothermal plants with a simulated reservoir behind them, our [power-cost model](https://zemanium.com/confidence/) runs 1,080 scenarios on GEOPHIRES-X output and shows how the price moves with well cost, plant cost and the cost of money. The [well cost calculator](https://zemanium.com/geothermal-well-cost) prices the wells from measured cost per foot.
+For geothermal plants with a simulated reservoir behind them, our [power-cost model](https://noumenaenergy.com/confidence/) runs 1,080 scenarios on GEOPHIRES-X output and shows how the price moves with well cost, plant cost and the cost of money. The [well cost calculator](https://noumenaenergy.com/geothermal-well-cost) prices the wells from measured cost per foot.
 
 02 / Meaning
 
@@ -78,7 +78,7 @@ A new geothermal plant on Lazard's 2026 midpoint inputs: $5,885 per kW to build,
 4. Fixed cost per MWh: $552.37 / 7.446 = $74.18.
 5. Add variable cost and fuel: $74.18 + $16.925 + $0 = $91.11 per MWh.
 
-The same plant costs $69.55 per MWh at a 4% discount rate and $106.03 at 10%. Almost all of a geothermal plant's cost is paid before it runs, so the cost of money moves its price more than any operating figure. Our [guide to geothermal electricity cost](https://zemanium.com/guides/geothermal-electricity-cost) shows what sets each input.
+The same plant costs $69.55 per MWh at a 4% discount rate and $106.03 at 10%. Almost all of a geothermal plant's cost is paid before it runs, so the cost of money moves its price more than any operating figure. Our [guide to geothermal electricity cost](https://noumenaenergy.com/guides/geothermal-electricity-cost) shows what sets each input.
 
 05 / Comparison
 
@@ -104,7 +104,7 @@ Source: Lazard, Levelized Cost of Energy+ version 19.0, July 2026, new-build pla
 - When the power arrives. A megawatt-hour at 7 pm on a still winter evening is worth more to a grid than one at noon in spring. Lazard publishes a separate cost of firming intermittency for that reason.
 - Grid costs. Transmission, interconnection and balancing sit outside the LCOE of a single plant.
 - Output that changes with age. The simple formula assumes the same output every year. A geothermal reservoir can cool and a solar panel degrades; the full discounted formula takes a year-by-year output instead.
-- Risk. Exploration wells that miss, construction overruns and fuel price swings shift the real cost. Our [power-cost model](https://zemanium.com/confidence/) draws 2,000 combinations of them.
+- Risk. Exploration wells that miss, construction overruns and fuel price swings shift the real cost. Our [power-cost model](https://noumenaenergy.com/confidence/) draws 2,000 combinations of them.
 
 07 / Questions
 
@@ -143,9 +143,9 @@ Yes. It runs in your browser, needs no account and stores nothing. The text and 
 3. National Laboratory of the Rockies, [Annual Technology Baseline 2025: geothermal](https://atb.nlr.gov/electricity/2025/2023/geothermal), read 27 November 2026 (power purchase agreements).
 4. US Department of Energy, [Enhanced Geothermal Shot](https://www.energy.gov/articles/doe-launches-new-energy-earthshot-slash-cost-geothermal-power), 8 September 2022.
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the calculator code is MIT. Cite as: Toni Zemani, "LCOE calculator", Zemanium, 27 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the calculator code is MIT. Cite as: Toni Zemani, "LCOE calculator", Noumena Energy, 27 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/lcoe-calculator
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/lcoe-calculator
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

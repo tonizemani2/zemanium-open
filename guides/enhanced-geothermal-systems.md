@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 20 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 20 November 2026
 
 # Enhanced geothermal systems: how they work and what limits them.
 
 An enhanced geothermal system (EGS) makes a geothermal reservoir where nature left hot rock without enough water or cracks. Engineers drill into the rock, open fractures in it, and circulate water through them to carry the heat to a power plant.
 
-Figures from companies are their own statements. Figures marked SIMULATED come from Zemanium's models. The field data we show from Utah FORGE was measured and published by others.
+Figures from companies are their own statements. Figures marked SIMULATED come from Noumena Energy's models. The field data we show from Utah FORGE was measured and published by others.
 
 01 / In brief
 
@@ -25,7 +25,7 @@ Figures from companies are their own statements. Figures marked SIMULATED come f
 4. Circulate water from one well to the other. It heats up as it crosses the fractures.
 5. Bring the hot water to the surface, pass its heat to a power plant, and inject the cooled water again.
 
-The water runs in a loop, so the plant delivers power around the clock in any weather. The US Department of Energy also counts two related approaches as next-generation geothermal. Closed-loop systems circulate fluid through sealed pipes in the rock and use no fractures. [Superhot systems](https://zemanium.com/guides/superhot-rock-geothermal) go after rock above 375 °C.
+The water runs in a loop, so the plant delivers power around the clock in any weather. The US Department of Energy also counts two related approaches as next-generation geothermal. Closed-loop systems circulate fluid through sealed pipes in the rock and use no fractures. [Superhot systems](https://noumenaenergy.com/guides/superhot-rock-geothermal) go after rock above 375 °C.
 
 03 / Status
 
@@ -51,7 +51,7 @@ Injected water is cold. It cools the fracture faces first and the rock behind th
 
 ### Uneven flow
 
-Fractures do not share flow equally. In one published Utah FORGE production log, the interpretation could not resolve how inflow was distributed below 9,240 ft and reported it as a single aggregate. You can [inspect that profile](https://zemanium.com/confidence/#field) in our field replay. The Department of Energy funds work on reversible ways to change fracture permeability for this reason. Our answer is [passive flow control](https://zemanium.com/geothermal-flow-control): a sub on each stage that holds back the fracture running cold.
+Fractures do not share flow equally. In one published Utah FORGE production log, the interpretation could not resolve how inflow was distributed below 9,240 ft and reported it as a single aggregate. You can [inspect that profile](https://noumenaenergy.com/confidence/#field) in our field replay. The Department of Energy funds work on reversible ways to change fracture permeability for this reason. Our answer is [passive flow control](https://noumenaenergy.com/geothermal-flow-control): a sub on each stage that holds back the fracture running cold.
 
 ### Wells that survive
 
@@ -59,17 +59,17 @@ Casing and cement expand when the well heats and contract when cold water goes d
 
 ### Cost
 
-The Department of Energy target is $45 per megawatt-hour by 2035. Our guide to [geothermal electricity cost](https://zemanium.com/guides/geothermal-electricity-cost) shows which inputs move that number.
+The Department of Energy target is $45 per megawatt-hour by 2035. Our guide to [geothermal electricity cost](https://noumenaenergy.com/guides/geothermal-electricity-cost) shows which inputs move that number.
 
 05 / Tools
 
 ## Public data and tools.
 
-- [Reservoir explorer](https://zemanium.com/demo/): a 3D model where you change flow, well spacing and rock temperature and watch thermal decline and pumping respond. SIMULATED, illustrative.
-- [Utah FORGE field replay](https://zemanium.com/confidence/#field): 518 rows of a published production-log interpretation by SLB and the University of Utah, with attribution and the gaps left visible. CC BY 4.0, DOI 10.15121/2473673.
-- [Power-cost model](https://zemanium.com/confidence/): the cost per megawatt-hour of a simulated EGS plant under your assumptions.
+- [Reservoir explorer](https://noumenaenergy.com/demo/): a 3D model where you change flow, well spacing and rock temperature and watch thermal decline and pumping respond. SIMULATED, illustrative.
+- [Utah FORGE field replay](https://noumenaenergy.com/confidence/#field): 518 rows of a published production-log interpretation by SLB and the University of Utah, with attribution and the gaps left visible. CC BY 4.0, DOI 10.15121/2473673.
+- [Power-cost model](https://noumenaenergy.com/confidence/): the cost per megawatt-hour of a simulated EGS plant under your assumptions.
 
-We build models and hardware for this problem and review forecasts for others. Write to [toni@zemanium.com](mailto:toni@zemanium.com).
+We build models and hardware for this problem and review forecasts for others. Write to [toni@noumenaenergy.com](mailto:toni@noumenaenergy.com).
 
 06 / Questions
 
@@ -89,7 +89,7 @@ It uses hydraulic stimulation. Water is injected under controlled pressure to cr
 
 ### How deep are enhanced geothermal wells?
 
-Current commercial wells are several kilometres long. Fervo Energy's Sawtooth 7 well in Utah reached 19,448 feet of measured depth, about 5.9 km, including a 7,500 foot horizontal section. How hot the rock is at that depth depends on the local [geothermal gradient](https://zemanium.com/guides/geothermal-gradient).
+Current commercial wells are several kilometres long. Fervo Energy's Sawtooth 7 well in Utah reached 19,448 feet of measured depth, about 5.9 km, including a 7,500 foot horizontal section. How hot the rock is at that depth depends on the local [geothermal gradient](https://noumenaenergy.com/guides/geothermal-gradient).
 
 ### How hot is the rock in an enhanced geothermal system?
 
@@ -112,9 +112,9 @@ It depends on how much fracture area the circulating water touches. Wide, even s
 7. SLB and University of Utah for Utah FORGE, production log interpretation, Geothermal Data Repository submission 1668, [doi:10.15121/2473673](https://doi.org/10.15121/2473673), CC BY 4.0.
 8. US Department of Energy, [Enhanced Geothermal Shot announcement](https://www.energy.gov/articles/doe-launches-new-energy-earthshot-slash-cost-geothermal-power), 8 September 2022.
 
-Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Enhanced geothermal systems: how they work and what limits them", Zemanium, 20 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and figures on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "Enhanced geothermal systems: how they work and what limits them", Noumena Energy, 20 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/enhanced-geothermal-systems
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/enhanced-geothermal-systems
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.

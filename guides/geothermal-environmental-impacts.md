@@ -1,10 +1,10 @@
-Guide · [Toni Zemani](https://zemanium.com/about#toni-zemani) · 28 November 2026
+Guide · [Toni Zemani](https://noumenaenergy.com/about#toni-zemani) · 28 November 2026
 
 # The environmental impacts of geothermal energy, measured.
 
 Geothermal power has one of the smallest environmental footprints of any electricity source. Over its whole life it emits a median 37 grams of CO2-equivalent per kilowatt-hour, against 486 for natural gas and 1,001 for coal, by the 2021 review of the National Laboratory of the Rockies. Its local impacts are gases carried up in the fluid, water use, small induced earthquakes and, where fluid is drawn out and not replaced, sinking ground. Each has a working control: scrubbers, reinjection, dry cooling and seismic monitoring.
 
-Figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, formerly NREL), the World Bank's ESMAP programme, the USGS, peer-reviewed papers and company statements, each named where it appears. Work-per-kilogram figures are Zemanium model results, labelled [MODEL].
+Figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, formerly NREL), the World Bank's ESMAP programme, the USGS, peer-reviewed papers and company statements, each named where it appears. Work-per-kilogram figures are Noumena Energy model results, labelled [MODEL].
 
 01 / Summary
 
@@ -19,7 +19,7 @@ Figures are quoted from the EIA, the National Laboratory of the Rockies (NLR, fo
 | Sinking ground | pressure falls when fluid is drawn out and not replaced | about 15 m at the centre of the Wairakei bowl, New Zealand, by 2009 | reinjection to hold reservoir pressure |
 | Natural features | drawing on the same hot water that feeds geysers and hot springs | site-specific | legal protection at places such as Yellowstone (EIA) |
 
-Direct use of geothermal heat and geothermal heat pumps have almost no negative effects on the environment, by the EIA's account. The impacts in this guide are those of geothermal power plants. Whether the heat itself runs out is answered in [is geothermal energy renewable](https://zemanium.com/guides/is-geothermal-energy-renewable).
+Direct use of geothermal heat and geothermal heat pumps have almost no negative effects on the environment, by the EIA's account. The impacts in this guide are those of geothermal power plants. Whether the heat itself runs out is answered in [is geothermal energy renewable](https://noumenaenergy.com/guides/is-geothermal-energy-renewable).
 
 02 / Emissions
 
@@ -86,19 +86,19 @@ Yes, where fluid is drawn out faster than it is replaced and reservoir pressure 
 
 ## Geothermal heat pumps and the environment.
 
-Geothermal heat pumps move heat between a building and the ground through sealed loops of pipe. They can use 25% to 50% less energy than air-source heat pumps, by the US Department of Energy's guide, and the EIA counts them among the geothermal uses with almost no negative effects on the environment. Our guide to [closed-loop geothermal](https://zemanium.com/guides/closed-loop-geothermal) explains the loop types.
+Geothermal heat pumps move heat between a building and the ground through sealed loops of pipe. They can use 25% to 50% less energy than air-source heat pumps, by the US Department of Energy's guide, and the EIA counts them among the geothermal uses with almost no negative effects on the environment. Our guide to [closed-loop geothermal](https://noumenaenergy.com/guides/closed-loop-geothermal) explains the loop types.
 
 08 / New designs
 
 ## How newer geothermal designs change the footprint.
 
 - Closed-loop systems circulate their own fluid through sealed wells and exchange no water with the rock by design. At Geretsried, Germany, Eavor's first loop lost 0.5% to 2% of its circulating fluid to the rock, and the company expects about 0.1% in deeper, tighter basement rock.
-- Enhanced systems open fractures in hot dry rock, which raises water use and calls for seismic monitoring. More in our [enhanced geothermal guide](https://zemanium.com/guides/enhanced-geothermal-systems).
-- Hotter fluid does more work per kilogram. At 400 °C a kilogram of fluid can deliver 566 to 617 kJ of work, against 172 kJ at 200 °C, so a plant on 400 °C fluid lifts and reinjects less than a third as much fluid for the same work. That is the case for [superhot rock geothermal](https://zemanium.com/guides/superhot-rock-geothermal).
+- Enhanced systems open fractures in hot dry rock, which raises water use and calls for seismic monitoring. More in our [enhanced geothermal guide](https://noumenaenergy.com/guides/enhanced-geothermal-systems).
+- Hotter fluid does more work per kilogram. At 400 °C a kilogram of fluid can deliver 566 to 617 kJ of work, against 172 kJ at 200 °C, so a plant on 400 °C fluid lifts and reinjects less than a third as much fluid for the same work. That is the case for [superhot rock geothermal](https://noumenaenergy.com/guides/superhot-rock-geothermal).
 
 [MODEL] · IAPWS water properties · 27 November 2026
 
-Where these resources lie is on our [geothermal map](https://zemanium.com/guides/geothermal-map), and the trade-offs beyond the environment are in our guide to [geothermal energy pros and cons](https://zemanium.com/guides/geothermal-energy-pros-and-cons).
+Where these resources lie is on our [geothermal map](https://noumenaenergy.com/guides/geothermal-map), and the trade-offs beyond the environment are in our guide to [geothermal energy pros and cons](https://noumenaenergy.com/guides/geothermal-energy-pros-and-cons).
 
 09 / Questions
 
@@ -126,7 +126,7 @@ From about 5 gallons per MWh for a dry-cooled flash plant to 505 for an enhanced
 
 ### What are the problems with geothermal energy?
 
-For the environment: gases in the steam, water use, induced earthquakes and sinking ground, controlled by scrubbers, dry cooling, monitoring and reinjection. For the business: high upfront drilling cost and the risk of dry wells, both covered in our [pros and cons guide](https://zemanium.com/guides/geothermal-energy-pros-and-cons).
+For the environment: gases in the steam, water use, induced earthquakes and sinking ground, controlled by scrubbers, dry cooling, monitoring and reinjection. For the business: high upfront drilling cost and the risk of dry wells, both covered in our [pros and cons guide](https://noumenaenergy.com/guides/geothermal-energy-pros-and-cons).
 
 10 / Sources
 
@@ -142,11 +142,11 @@ For the environment: gases in the steam, water use, induced earthquakes and sink
 8. K. Brockbank and colleagues, [Overview of the Wairakei-Tauhara subsidence investigation program](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/brockbank.pdf), Stanford Geothermal Workshop, 2011.
 9. US Department of Energy, [Guide to Geothermal Heat Pumps](https://www.energy.gov/sites/prod/files/guide_to_geothermal_heat_pumps.pdf), DOE/EE-0385.
 10. Eavor Technologies, [Technical update from Geretsried](https://eavor.com/blog/technical-update-from-geretsried-what-we-built-what-we-learned-and-what-comes-next/), read 27 November 2026. Company statement.
-11. Zemanium, physics of deep geothermal power, flow exergy on IAPWS water properties, registered and time-stamped before the run, 27 November 2026. [MODEL].
+11. Noumena Energy, physics of deep geothermal power, flow exergy on IAPWS water properties, registered and time-stamped before the run, 27 November 2026. [MODEL].
 
-Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The environmental impacts of geothermal energy, measured", Zemanium, 28 November 2026. [All open models, records and drawings ](https://zemanium.com/open/)
+Text and tables on this page are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite as: Toni Zemani, "The environmental impacts of geothermal energy, measured", Noumena Energy, 28 November 2026. [All open models, records and drawings ](https://noumenaenergy.com/open/)
 
 ---
-Source: https://zemanium.com/guides/geothermal-environmental-impacts
-Publisher: Zemanium (https://zemanium.com/). Contact: toni@zemanium.com
+Source: https://noumenaenergy.com/guides/geothermal-environmental-impacts
+Publisher: Noumena Energy (https://noumenaenergy.com/). Contact: toni@noumenaenergy.com
 Licence: text and figures CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); code MIT.
